@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:53:08.612763804+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:53:08.612779034+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_175308-g8icuntu/logs/debug-core.log"}
+{"time":"2024-10-11T17:53:08.628394783+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:53:08.63131952+05:30","level":"INFO","msg":"created new stream","id":"g8icuntu"}
+{"time":"2024-10-11T17:53:08.631337051+05:30","level":"INFO","msg":"stream: started","id":"g8icuntu"}
+{"time":"2024-10-11T17:53:08.631358125+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"g8icuntu"}}
+{"time":"2024-10-11T17:53:08.631415479+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"g8icuntu"}}
+{"time":"2024-10-11T17:53:08.631454884+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"g8icuntu"}}
+{"time":"2024-10-11T17:53:08.994534064+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:53:08.994986901+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:53:12.090534778+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:53:12.090591379+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:53:14.016063987+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:53:15.533502774+05:30","level":"INFO","msg":"stream: closing","id":"g8icuntu"}
+{"time":"2024-10-11T17:53:15.533515167+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"g8icuntu"}}
+{"time":"2024-10-11T17:53:15.53353336+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"g8icuntu"}}
+{"time":"2024-10-11T17:53:15.53358429+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"g8icuntu"}}
+{"time":"2024-10-11T17:53:15.53360403+05:30","level":"INFO","msg":"stream: closed","id":"g8icuntu"}

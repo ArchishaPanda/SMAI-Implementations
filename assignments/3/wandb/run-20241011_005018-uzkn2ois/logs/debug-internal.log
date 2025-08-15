@@ -1,0 +1,18 @@
+{"time":"2024-10-11T00:50:18.116193123+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T00:50:18.116200789+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_005018-uzkn2ois/logs/debug-core.log"}
+{"time":"2024-10-11T00:50:18.123459536+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T00:50:18.126651953+05:30","level":"INFO","msg":"created new stream","id":"uzkn2ois"}
+{"time":"2024-10-11T00:50:18.126664566+05:30","level":"INFO","msg":"stream: started","id":"uzkn2ois"}
+{"time":"2024-10-11T00:50:18.126680531+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"uzkn2ois"}}
+{"time":"2024-10-11T00:50:18.126730787+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"uzkn2ois"}}
+{"time":"2024-10-11T00:50:18.126728365+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"uzkn2ois"}}
+{"time":"2024-10-11T00:50:18.47310734+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T00:50:18.473447047+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T00:50:31.883649649+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T00:50:31.883710508+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T00:50:33.763978582+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T00:50:35.150839218+05:30","level":"INFO","msg":"stream: closing","id":"uzkn2ois"}
+{"time":"2024-10-11T00:50:35.150859635+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"uzkn2ois"}}
+{"time":"2024-10-11T00:50:35.15087609+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"uzkn2ois"}}
+{"time":"2024-10-11T00:50:35.15093522+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"uzkn2ois"}}
+{"time":"2024-10-11T00:50:35.150945718+05:30","level":"INFO","msg":"stream: closed","id":"uzkn2ois"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:29:30.616101169+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:29:30.616123344+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_032930-nldc9ipd/logs/debug-core.log"}
+{"time":"2024-10-11T03:29:30.62279545+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:29:30.6287439+05:30","level":"INFO","msg":"created new stream","id":"nldc9ipd"}
+{"time":"2024-10-11T03:29:30.628769143+05:30","level":"INFO","msg":"stream: started","id":"nldc9ipd"}
+{"time":"2024-10-11T03:29:30.628795274+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"nldc9ipd"}}
+{"time":"2024-10-11T03:29:30.628874279+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"nldc9ipd"}}
+{"time":"2024-10-11T03:29:30.629005284+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"nldc9ipd"}}
+{"time":"2024-10-11T03:29:31.04145874+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:29:31.042968582+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:29:34.548376438+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:29:34.548427383+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:29:35.758820087+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:29:37.155493336+05:30","level":"INFO","msg":"stream: closing","id":"nldc9ipd"}
+{"time":"2024-10-11T03:29:37.155508389+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"nldc9ipd"}}
+{"time":"2024-10-11T03:29:37.155536184+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"nldc9ipd"}}
+{"time":"2024-10-11T03:29:37.155608934+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"nldc9ipd"}}
+{"time":"2024-10-11T03:29:37.155618482+05:30","level":"INFO","msg":"stream: closed","id":"nldc9ipd"}

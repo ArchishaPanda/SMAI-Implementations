@@ -1,0 +1,32 @@
+{
+  "os":  "Linux-6.8.0-45-generic-x86_64-with-glibc2.35",
+  "python":  "3.10.12",
+  "startedAt":  "2024-10-11T11:16:21.249810Z",
+  "program":  "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_multiclass.py",
+  "codePath":  "assignments/3/a3_multiclass.py",
+  "git":  {
+    "remote":  "https://github.com/smai-monsoon-24/smai-m24-assignments-ArchishaPanda.git",
+    "commit":  "a23e4f1ade4056ecb453745ff05982b8fd5d9cdc"
+  },
+  "email":  "panda.archisha@gmail.com",
+  "root":  "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3",
+  "host":  "archijr",
+  "username":  "archisha",
+  "executable":  "/usr/bin/python3",
+  "codePathLocal":  "a3_multiclass.py",
+  "cpu_count":  14,
+  "cpu_count_logical":  20,
+  "disk":  {
+    "/":  {
+      "total":  "78151184384",
+      "used":  "21919301632"
+    }
+  },
+  "memory":  {
+    "total":  "16464351232"
+  },
+  "cpu":  {
+    "count":  14,
+    "countLogical":  20
+  }
+}

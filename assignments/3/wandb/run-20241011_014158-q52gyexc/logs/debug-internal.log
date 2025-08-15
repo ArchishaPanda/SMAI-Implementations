@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:41:58.884647594+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:41:58.884673945+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_014158-q52gyexc/logs/debug-core.log"}
+{"time":"2024-10-11T01:41:58.892246614+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:41:58.895405317+05:30","level":"INFO","msg":"created new stream","id":"q52gyexc"}
+{"time":"2024-10-11T01:41:58.895427225+05:30","level":"INFO","msg":"stream: started","id":"q52gyexc"}
+{"time":"2024-10-11T01:41:58.89545171+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"q52gyexc"}}
+{"time":"2024-10-11T01:41:58.895518719+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"q52gyexc"}}
+{"time":"2024-10-11T01:41:58.895569427+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"q52gyexc"}}
+{"time":"2024-10-11T01:41:59.302109401+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:41:59.302426468+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:41:59.885626695+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:41:59.885670577+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:42:02.637108458+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:42:04.069881138+05:30","level":"INFO","msg":"stream: closing","id":"q52gyexc"}
+{"time":"2024-10-11T01:42:04.069890587+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"q52gyexc"}}
+{"time":"2024-10-11T01:42:04.06990197+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"q52gyexc"}}
+{"time":"2024-10-11T01:42:04.069944194+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"q52gyexc"}}
+{"time":"2024-10-11T01:42:04.06994732+05:30","level":"INFO","msg":"stream: closed","id":"q52gyexc"}

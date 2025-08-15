@@ -1,0 +1,17 @@
+{"time":"2024-10-31T23:16:02.437018273+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T23:16:02.437036873+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_231602-dol53eyi/logs/debug-core.log"}
+{"time":"2024-10-31T23:16:02.553658119+05:30","level":"INFO","msg":"created new stream","id":"dol53eyi"}
+{"time":"2024-10-31T23:16:02.553745732+05:30","level":"INFO","msg":"stream: started","id":"dol53eyi"}
+{"time":"2024-10-31T23:16:02.553853082+05:30","level":"INFO","msg":"sender: started","stream_id":"dol53eyi"}
+{"time":"2024-10-31T23:16:02.553778592+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"dol53eyi"}}
+{"time":"2024-10-31T23:16:02.553864155+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"dol53eyi"}}
+{"time":"2024-10-31T23:16:02.98323784+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T23:16:32.023307571+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T23:16:32.024587962+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T23:16:33.023826808+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.702396692},{"desc":"uploading config.yaml","runtime_seconds":0.378999277,"progress":"703B/703B"}],"total_operations":2}}
+{"time":"2024-10-31T23:16:33.276730132+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T23:16:34.64746321+05:30","level":"INFO","msg":"stream: closing","id":"dol53eyi"}
+{"time":"2024-10-31T23:16:34.64750375+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"dol53eyi"}}
+{"time":"2024-10-31T23:16:34.647530513+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"dol53eyi"}}
+{"time":"2024-10-31T23:16:34.647567086+05:30","level":"INFO","msg":"sender: closed","stream_id":"dol53eyi"}
+{"time":"2024-10-31T23:16:34.648303111+05:30","level":"INFO","msg":"stream: closed","id":"dol53eyi"}

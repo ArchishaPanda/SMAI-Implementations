@@ -1,0 +1,18 @@
+{"time":"2024-10-11T00:51:39.378649737+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T00:51:39.378656572+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_005139-uwfstlbg/logs/debug-core.log"}
+{"time":"2024-10-11T00:51:39.388172541+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T00:51:39.391731216+05:30","level":"INFO","msg":"created new stream","id":"uwfstlbg"}
+{"time":"2024-10-11T00:51:39.391748858+05:30","level":"INFO","msg":"stream: started","id":"uwfstlbg"}
+{"time":"2024-10-11T00:51:39.39176932+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"uwfstlbg"}}
+{"time":"2024-10-11T00:51:39.391816932+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"uwfstlbg"}}
+{"time":"2024-10-11T00:51:39.391860518+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"uwfstlbg"}}
+{"time":"2024-10-11T00:51:39.804541974+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T00:51:39.805001172+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T00:51:53.627118037+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T00:51:53.627176215+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T00:51:56.763727429+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T00:51:58.138490023+05:30","level":"INFO","msg":"stream: closing","id":"uwfstlbg"}
+{"time":"2024-10-11T00:51:58.138502124+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"uwfstlbg"}}
+{"time":"2024-10-11T00:51:58.13852406+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"uwfstlbg"}}
+{"time":"2024-10-11T00:51:58.138550512+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"uwfstlbg"}}
+{"time":"2024-10-11T00:51:58.138573529+05:30","level":"INFO","msg":"stream: closed","id":"uwfstlbg"}

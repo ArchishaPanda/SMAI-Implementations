@@ -1,0 +1,17 @@
+{"time":"2024-11-02T15:26:55.052498573+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T15:26:55.052527049+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_152655-hcci36df/logs/debug-core.log"}
+{"time":"2024-11-02T15:26:55.167623615+05:30","level":"INFO","msg":"created new stream","id":"hcci36df"}
+{"time":"2024-11-02T15:26:55.167695991+05:30","level":"INFO","msg":"stream: started","id":"hcci36df"}
+{"time":"2024-11-02T15:26:55.167801477+05:30","level":"INFO","msg":"sender: started","stream_id":"hcci36df"}
+{"time":"2024-11-02T15:26:55.167736018+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hcci36df"}}
+{"time":"2024-11-02T15:26:55.167794754+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hcci36df"}}
+{"time":"2024-11-02T15:26:55.612165886+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T15:27:57.783166066+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T15:27:57.784405325+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T15:27:58.745639871+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.378069606},{"desc":"uploading wandb-summary.json","runtime_seconds":0.342492886,"progress":"318B/318B"},{"desc":"uploading output.log","runtime_seconds":0.054801056,"progress":"124B/124B"},{"desc":"uploading config.yaml","runtime_seconds":0.054779009,"progress":"702B/702B"}],"total_operations":4}}
+{"time":"2024-11-02T15:27:59.29945751+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T15:28:00.732433908+05:30","level":"INFO","msg":"stream: closing","id":"hcci36df"}
+{"time":"2024-11-02T15:28:00.732487568+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hcci36df"}}
+{"time":"2024-11-02T15:28:00.732522938+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hcci36df"}}
+{"time":"2024-11-02T15:28:00.732697528+05:30","level":"INFO","msg":"sender: closed","stream_id":"hcci36df"}
+{"time":"2024-11-02T15:28:00.733467234+05:30","level":"INFO","msg":"stream: closed","id":"hcci36df"}

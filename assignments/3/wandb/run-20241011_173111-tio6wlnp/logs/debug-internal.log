@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:31:11.881811541+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:31:11.881831067+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_173111-tio6wlnp/logs/debug-core.log"}
+{"time":"2024-10-11T17:31:11.889371415+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:31:11.898300046+05:30","level":"INFO","msg":"created new stream","id":"tio6wlnp"}
+{"time":"2024-10-11T17:31:11.898337277+05:30","level":"INFO","msg":"stream: started","id":"tio6wlnp"}
+{"time":"2024-10-11T17:31:11.898350887+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"tio6wlnp"}}
+{"time":"2024-10-11T17:31:11.898364722+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"tio6wlnp"}}
+{"time":"2024-10-11T17:31:11.898402535+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"tio6wlnp"}}
+{"time":"2024-10-11T17:31:12.294152777+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:31:12.295080346+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:31:18.255380779+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:31:18.255441888+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:31:20.212901662+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:31:21.582257176+05:30","level":"INFO","msg":"stream: closing","id":"tio6wlnp"}
+{"time":"2024-10-11T17:31:21.582267358+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"tio6wlnp"}}
+{"time":"2024-10-11T17:31:21.582286234+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"tio6wlnp"}}
+{"time":"2024-10-11T17:31:21.582312044+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"tio6wlnp"}}
+{"time":"2024-10-11T17:31:21.582345717+05:30","level":"INFO","msg":"stream: closed","id":"tio6wlnp"}

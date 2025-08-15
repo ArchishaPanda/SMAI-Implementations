@@ -1,0 +1,17 @@
+{"time":"2024-10-30T19:52:05.438619409+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:52:05.438644477+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_195205-0xgiomge/logs/debug-core.log"}
+{"time":"2024-10-30T19:52:05.554922155+05:30","level":"INFO","msg":"created new stream","id":"0xgiomge"}
+{"time":"2024-10-30T19:52:05.554991391+05:30","level":"INFO","msg":"stream: started","id":"0xgiomge"}
+{"time":"2024-10-30T19:52:05.555098678+05:30","level":"INFO","msg":"sender: started","stream_id":"0xgiomge"}
+{"time":"2024-10-30T19:52:05.555034295+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"0xgiomge"}}
+{"time":"2024-10-30T19:52:05.555090981+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"0xgiomge"}}
+{"time":"2024-10-30T19:52:05.965955176+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:52:34.934881928+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:52:34.935872096+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:52:35.935411614+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.694986923},{"desc":"uploading config.yaml","runtime_seconds":0.369804464,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-10-30T19:52:36.180527233+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:52:37.569339549+05:30","level":"INFO","msg":"stream: closing","id":"0xgiomge"}
+{"time":"2024-10-30T19:52:37.569378963+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"0xgiomge"}}
+{"time":"2024-10-30T19:52:37.569407192+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"0xgiomge"}}
+{"time":"2024-10-30T19:52:37.569420569+05:30","level":"INFO","msg":"sender: closed","stream_id":"0xgiomge"}
+{"time":"2024-10-30T19:52:37.570171384+05:30","level":"INFO","msg":"stream: closed","id":"0xgiomge"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-30T19:40:44.837816506+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:40:44.837848996+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_194044-al83dr56/logs/debug-core.log"}
+{"time":"2024-10-30T19:40:44.957283885+05:30","level":"INFO","msg":"created new stream","id":"al83dr56"}
+{"time":"2024-10-30T19:40:44.957358369+05:30","level":"INFO","msg":"stream: started","id":"al83dr56"}
+{"time":"2024-10-30T19:40:44.957459928+05:30","level":"INFO","msg":"sender: started","stream_id":"al83dr56"}
+{"time":"2024-10-30T19:40:44.957433038+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"al83dr56"}}
+{"time":"2024-10-30T19:40:44.957522502+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"al83dr56"}}
+{"time":"2024-10-30T19:40:45.366267123+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:41:02.197054211+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:41:02.198207126+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:41:03.197621515+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.711951929},{"desc":"uploading config.yaml","runtime_seconds":0.387870556,"progress":"703B/703B"}],"total_operations":2}}
+{"time":"2024-10-30T19:41:06.787193413+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:41:08.190308741+05:30","level":"INFO","msg":"stream: closing","id":"al83dr56"}
+{"time":"2024-10-30T19:41:08.190353321+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"al83dr56"}}
+{"time":"2024-10-30T19:41:08.190383547+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"al83dr56"}}
+{"time":"2024-10-30T19:41:08.19041744+05:30","level":"INFO","msg":"sender: closed","stream_id":"al83dr56"}
+{"time":"2024-10-30T19:41:08.191201629+05:30","level":"INFO","msg":"stream: closed","id":"al83dr56"}

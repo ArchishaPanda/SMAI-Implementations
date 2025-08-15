@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:24:19.355385751+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:24:19.355407181+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_092419-gmgox4jt/logs/debug-core.log"}
+{"time":"2024-10-31T09:24:19.472854298+05:30","level":"INFO","msg":"created new stream","id":"gmgox4jt"}
+{"time":"2024-10-31T09:24:19.472935751+05:30","level":"INFO","msg":"stream: started","id":"gmgox4jt"}
+{"time":"2024-10-31T09:24:19.473046761+05:30","level":"INFO","msg":"sender: started","stream_id":"gmgox4jt"}
+{"time":"2024-10-31T09:24:19.472987307+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"gmgox4jt"}}
+{"time":"2024-10-31T09:24:19.472969115+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"gmgox4jt"}}
+{"time":"2024-10-31T09:24:19.894683868+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:25:17.523719682+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:25:17.5248272+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:25:18.524283557+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.705685756},{"desc":"uploading output.log","runtime_seconds":0.383156061,"progress":"125B/125B"},{"desc":"uploading config.yaml","runtime_seconds":0.383142198,"progress":"703B/703B"}],"total_operations":3}}
+{"time":"2024-10-31T09:25:18.931490739+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:25:20.314221904+05:30","level":"INFO","msg":"stream: closing","id":"gmgox4jt"}
+{"time":"2024-10-31T09:25:20.314255584+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"gmgox4jt"}}
+{"time":"2024-10-31T09:25:20.314281464+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"gmgox4jt"}}
+{"time":"2024-10-31T09:25:20.314307344+05:30","level":"INFO","msg":"sender: closed","stream_id":"gmgox4jt"}
+{"time":"2024-10-31T09:25:20.315211088+05:30","level":"INFO","msg":"stream: closed","id":"gmgox4jt"}

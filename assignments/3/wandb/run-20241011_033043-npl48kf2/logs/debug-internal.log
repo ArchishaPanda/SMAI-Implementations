@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:30:43.518859962+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:30:43.518877664+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_033043-npl48kf2/logs/debug-core.log"}
+{"time":"2024-10-11T03:30:43.534620575+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:30:43.53867339+05:30","level":"INFO","msg":"created new stream","id":"npl48kf2"}
+{"time":"2024-10-11T03:30:43.538694595+05:30","level":"INFO","msg":"stream: started","id":"npl48kf2"}
+{"time":"2024-10-11T03:30:43.538718217+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"npl48kf2"}}
+{"time":"2024-10-11T03:30:43.538798281+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"npl48kf2"}}
+{"time":"2024-10-11T03:30:43.538808599+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"npl48kf2"}}
+{"time":"2024-10-11T03:30:43.886977769+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:30:43.887270581+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:30:47.661040783+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:30:47.661082059+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:30:49.56785284+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:30:50.998723171+05:30","level":"INFO","msg":"stream: closing","id":"npl48kf2"}
+{"time":"2024-10-11T03:30:50.998733152+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"npl48kf2"}}
+{"time":"2024-10-11T03:30:50.998757988+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"npl48kf2"}}
+{"time":"2024-10-11T03:30:50.998803558+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"npl48kf2"}}
+{"time":"2024-10-11T03:30:50.998807025+05:30","level":"INFO","msg":"stream: closed","id":"npl48kf2"}

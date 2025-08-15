@@ -1,0 +1,17 @@
+{"time":"2024-10-31T19:42:29.038915553+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T19:42:29.03894721+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_194229-irhuf615/logs/debug-core.log"}
+{"time":"2024-10-31T19:42:29.15580944+05:30","level":"INFO","msg":"created new stream","id":"irhuf615"}
+{"time":"2024-10-31T19:42:29.15589037+05:30","level":"INFO","msg":"stream: started","id":"irhuf615"}
+{"time":"2024-10-31T19:42:29.15602425+05:30","level":"INFO","msg":"sender: started","stream_id":"irhuf615"}
+{"time":"2024-10-31T19:42:29.15596801+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"irhuf615"}}
+{"time":"2024-10-31T19:42:29.156068073+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"irhuf615"}}
+{"time":"2024-10-31T19:42:29.562453183+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T19:43:00.246978517+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T19:43:00.249271989+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T19:43:01.208535826+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.374628919},{"desc":"uploading wandb-summary.json","runtime_seconds":0.320227157,"progress":"171B/171B"},{"desc":"uploading config.yaml","runtime_seconds":0.052123019,"progress":"732B/732B"},{"desc":"uploading output.log","runtime_seconds":0.052108602,"progress":"128B/128B"}],"total_operations":4}}
+{"time":"2024-10-31T19:43:01.834093519+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T19:43:03.222805527+05:30","level":"INFO","msg":"stream: closing","id":"irhuf615"}
+{"time":"2024-10-31T19:43:03.222840019+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"irhuf615"}}
+{"time":"2024-10-31T19:43:03.222867412+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"irhuf615"}}
+{"time":"2024-10-31T19:43:03.222875877+05:30","level":"INFO","msg":"sender: closed","stream_id":"irhuf615"}
+{"time":"2024-10-31T19:43:03.223841278+05:30","level":"INFO","msg":"stream: closed","id":"irhuf615"}

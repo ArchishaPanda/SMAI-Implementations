@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:18:51.129901716+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:18:51.129922752+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_091851-xdt5qfcm/logs/debug-core.log"}
+{"time":"2024-10-31T09:18:51.247009581+05:30","level":"INFO","msg":"created new stream","id":"xdt5qfcm"}
+{"time":"2024-10-31T09:18:51.247096961+05:30","level":"INFO","msg":"stream: started","id":"xdt5qfcm"}
+{"time":"2024-10-31T09:18:51.247196837+05:30","level":"INFO","msg":"sender: started","stream_id":"xdt5qfcm"}
+{"time":"2024-10-31T09:18:51.247136121+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"xdt5qfcm"}}
+{"time":"2024-10-31T09:18:51.247193711+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"xdt5qfcm"}}
+{"time":"2024-10-31T09:18:51.676774668+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:19:20.717823804+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:19:20.719041365+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:19:21.7182924+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.669836328},{"desc":"uploading config.yaml","runtime_seconds":0.344630813,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.3446181,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T09:19:22.191898272+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:19:23.579373692+05:30","level":"INFO","msg":"stream: closing","id":"xdt5qfcm"}
+{"time":"2024-10-31T09:19:23.579406882+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"xdt5qfcm"}}
+{"time":"2024-10-31T09:19:23.579431978+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"xdt5qfcm"}}
+{"time":"2024-10-31T09:19:23.579501705+05:30","level":"INFO","msg":"sender: closed","stream_id":"xdt5qfcm"}
+{"time":"2024-10-31T09:19:23.580302947+05:30","level":"INFO","msg":"stream: closed","id":"xdt5qfcm"}

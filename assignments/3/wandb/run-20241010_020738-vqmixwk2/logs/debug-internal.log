@@ -1,0 +1,18 @@
+{"time":"2024-10-10T02:07:38.907615339+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T02:07:38.907621513+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_020738-vqmixwk2/logs/debug-core.log"}
+{"time":"2024-10-10T02:07:38.907685104+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T02:07:38.908792729+05:30","level":"INFO","msg":"created new stream","id":"vqmixwk2"}
+{"time":"2024-10-10T02:07:38.908801307+05:30","level":"INFO","msg":"stream: started","id":"vqmixwk2"}
+{"time":"2024-10-10T02:07:38.908815374+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vqmixwk2"}}
+{"time":"2024-10-10T02:07:38.908831402+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vqmixwk2"}}
+{"time":"2024-10-10T02:07:38.908858046+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vqmixwk2"}}
+{"time":"2024-10-10T02:07:39.311345478+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T02:07:39.311470181+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T02:07:47.797544342+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T02:07:47.797585133+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T02:07:49.746687483+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T02:07:51.254171961+05:30","level":"INFO","msg":"stream: closing","id":"vqmixwk2"}
+{"time":"2024-10-10T02:07:51.254182271+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vqmixwk2"}}
+{"time":"2024-10-10T02:07:51.254192928+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vqmixwk2"}}
+{"time":"2024-10-10T02:07:51.254234742+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"vqmixwk2"}}
+{"time":"2024-10-10T02:07:51.254242249+05:30","level":"INFO","msg":"stream: closed","id":"vqmixwk2"}

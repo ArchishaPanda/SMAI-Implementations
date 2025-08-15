@@ -1,0 +1,2 @@
+Running with config: {'activation': 'relu', 'epochs': 100, 'layers': [11, 16, 32, 16, 6], 'learning_rate': 0.01, 'optimizer': 'sgd'}
+Cost at epoch 0: 24.098214877259956

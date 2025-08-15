@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:02:05.778922349+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:02:05.778938704+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_010205-jpwd4lnr/logs/debug-core.log"}
+{"time":"2024-10-11T01:02:05.7925359+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:02:05.801166426+05:30","level":"INFO","msg":"created new stream","id":"jpwd4lnr"}
+{"time":"2024-10-11T01:02:05.801191381+05:30","level":"INFO","msg":"stream: started","id":"jpwd4lnr"}
+{"time":"2024-10-11T01:02:05.801219938+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"jpwd4lnr"}}
+{"time":"2024-10-11T01:02:05.801300144+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"jpwd4lnr"}}
+{"time":"2024-10-11T01:02:05.80144672+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"jpwd4lnr"}}
+{"time":"2024-10-11T01:02:06.16487807+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:02:06.16623883+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:02:07.070497842+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:02:07.070533223+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:02:09.408568931+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:02:10.834543155+05:30","level":"INFO","msg":"stream: closing","id":"jpwd4lnr"}
+{"time":"2024-10-11T01:02:10.834560882+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"jpwd4lnr"}}
+{"time":"2024-10-11T01:02:10.834578419+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"jpwd4lnr"}}
+{"time":"2024-10-11T01:02:10.834619285+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"jpwd4lnr"}}
+{"time":"2024-10-11T01:02:10.834623929+05:30","level":"INFO","msg":"stream: closed","id":"jpwd4lnr"}

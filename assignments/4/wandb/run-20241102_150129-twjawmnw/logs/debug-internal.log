@@ -1,0 +1,17 @@
+{"time":"2024-11-02T15:01:29.129996507+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T15:01:29.130015722+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_150129-twjawmnw/logs/debug-core.log"}
+{"time":"2024-11-02T15:01:29.245495618+05:30","level":"INFO","msg":"created new stream","id":"twjawmnw"}
+{"time":"2024-11-02T15:01:29.245584058+05:30","level":"INFO","msg":"stream: started","id":"twjawmnw"}
+{"time":"2024-11-02T15:01:29.245688948+05:30","level":"INFO","msg":"sender: started","stream_id":"twjawmnw"}
+{"time":"2024-11-02T15:01:29.245648828+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"twjawmnw"}}
+{"time":"2024-11-02T15:01:29.245741291+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"twjawmnw"}}
+{"time":"2024-11-02T15:01:29.71525305+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T15:02:32.387055422+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T15:02:32.388065185+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T15:02:33.34921033+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.385284148},{"desc":"uploading wandb-summary.json","runtime_seconds":0.358164842,"progress":"334B/334B"},{"desc":"uploading config.yaml","runtime_seconds":0.060613486,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.060583633,"progress":"125B/125B"}],"total_operations":4}}
+{"time":"2024-11-02T15:02:34.002575441+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T15:02:35.396474474+05:30","level":"INFO","msg":"stream: closing","id":"twjawmnw"}
+{"time":"2024-11-02T15:02:35.396523164+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"twjawmnw"}}
+{"time":"2024-11-02T15:02:35.396554401+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"twjawmnw"}}
+{"time":"2024-11-02T15:02:35.396582007+05:30","level":"INFO","msg":"sender: closed","stream_id":"twjawmnw"}
+{"time":"2024-11-02T15:02:35.39755207+05:30","level":"INFO","msg":"stream: closed","id":"twjawmnw"}

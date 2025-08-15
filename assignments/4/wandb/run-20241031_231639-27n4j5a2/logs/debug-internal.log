@@ -1,0 +1,17 @@
+{"time":"2024-10-31T23:16:39.506892626+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T23:16:39.506912249+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_231639-27n4j5a2/logs/debug-core.log"}
+{"time":"2024-10-31T23:16:39.622655455+05:30","level":"INFO","msg":"created new stream","id":"27n4j5a2"}
+{"time":"2024-10-31T23:16:39.622713468+05:30","level":"INFO","msg":"stream: started","id":"27n4j5a2"}
+{"time":"2024-10-31T23:16:39.622816991+05:30","level":"INFO","msg":"sender: started","stream_id":"27n4j5a2"}
+{"time":"2024-10-31T23:16:39.622800144+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"27n4j5a2"}}
+{"time":"2024-10-31T23:16:39.622872093+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"27n4j5a2"}}
+{"time":"2024-10-31T23:16:40.216333669+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T23:17:09.004127836+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T23:17:09.005046032+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T23:17:10.00467019+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":0.998483944}],"total_operations":1}}
+{"time":"2024-10-31T23:17:10.944805455+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T23:17:12.702407809+05:30","level":"INFO","msg":"stream: closing","id":"27n4j5a2"}
+{"time":"2024-10-31T23:17:12.702465502+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"27n4j5a2"}}
+{"time":"2024-10-31T23:17:12.702528898+05:30","level":"INFO","msg":"sender: closed","stream_id":"27n4j5a2"}
+{"time":"2024-10-31T23:17:12.702509525+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"27n4j5a2"}}
+{"time":"2024-10-31T23:17:12.703488142+05:30","level":"INFO","msg":"stream: closed","id":"27n4j5a2"}

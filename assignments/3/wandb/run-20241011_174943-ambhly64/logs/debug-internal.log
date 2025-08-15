@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:49:43.177215248+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:49:43.177237218+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_174943-ambhly64/logs/debug-core.log"}
+{"time":"2024-10-11T17:49:43.290939173+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:49:43.298329196+05:30","level":"INFO","msg":"created new stream","id":"ambhly64"}
+{"time":"2024-10-11T17:49:43.298359782+05:30","level":"INFO","msg":"stream: started","id":"ambhly64"}
+{"time":"2024-10-11T17:49:43.298393549+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ambhly64"}}
+{"time":"2024-10-11T17:49:43.298382053+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ambhly64"}}
+{"time":"2024-10-11T17:49:43.29839977+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ambhly64"}}
+{"time":"2024-10-11T17:49:43.696473364+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:49:43.698521332+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:49:51.413702465+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:49:51.413759744+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:49:52.635931286+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:49:54.007168784+05:30","level":"INFO","msg":"stream: closing","id":"ambhly64"}
+{"time":"2024-10-11T17:49:54.007192271+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ambhly64"}}
+{"time":"2024-10-11T17:49:54.007221068+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ambhly64"}}
+{"time":"2024-10-11T17:49:54.007290729+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ambhly64"}}
+{"time":"2024-10-11T17:49:54.007298261+05:30","level":"INFO","msg":"stream: closed","id":"ambhly64"}

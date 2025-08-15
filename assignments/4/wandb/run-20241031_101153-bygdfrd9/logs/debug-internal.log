@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:11:53.079117998+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:11:53.079138702+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_101153-bygdfrd9/logs/debug-core.log"}
+{"time":"2024-10-31T10:11:53.194011207+05:30","level":"INFO","msg":"created new stream","id":"bygdfrd9"}
+{"time":"2024-10-31T10:11:53.194072557+05:30","level":"INFO","msg":"stream: started","id":"bygdfrd9"}
+{"time":"2024-10-31T10:11:53.194133737+05:30","level":"INFO","msg":"sender: started","stream_id":"bygdfrd9"}
+{"time":"2024-10-31T10:11:53.194113437+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bygdfrd9"}}
+{"time":"2024-10-31T10:11:53.194133267+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bygdfrd9"}}
+{"time":"2024-10-31T10:11:53.609676417+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:12:22.523484252+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:12:22.524581735+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:12:23.524002759+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.680408428},{"desc":"uploading output.log","runtime_seconds":0.36066797,"progress":"125B/125B"},{"desc":"uploading config.yaml","runtime_seconds":0.360650261,"progress":"703B/703B"}],"total_operations":3}}
+{"time":"2024-10-31T10:12:23.7567721+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:12:25.139800276+05:30","level":"INFO","msg":"stream: closing","id":"bygdfrd9"}
+{"time":"2024-10-31T10:12:25.139842193+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"bygdfrd9"}}
+{"time":"2024-10-31T10:12:25.139868349+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"bygdfrd9"}}
+{"time":"2024-10-31T10:12:25.139908009+05:30","level":"INFO","msg":"sender: closed","stream_id":"bygdfrd9"}
+{"time":"2024-10-31T10:12:25.140732862+05:30","level":"INFO","msg":"stream: closed","id":"bygdfrd9"}

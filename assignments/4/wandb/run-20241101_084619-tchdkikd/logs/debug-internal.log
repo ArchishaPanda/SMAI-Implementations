@@ -1,0 +1,17 @@
+{"time":"2024-11-01T08:46:19.268715412+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T08:46:19.268736509+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_084619-tchdkikd/logs/debug-core.log"}
+{"time":"2024-11-01T08:46:19.386633945+05:30","level":"INFO","msg":"created new stream","id":"tchdkikd"}
+{"time":"2024-11-01T08:46:19.386711081+05:30","level":"INFO","msg":"stream: started","id":"tchdkikd"}
+{"time":"2024-11-01T08:46:19.386833008+05:30","level":"INFO","msg":"sender: started","stream_id":"tchdkikd"}
+{"time":"2024-11-01T08:46:19.386745731+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"tchdkikd"}}
+{"time":"2024-11-01T08:46:19.386843484+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"tchdkikd"}}
+{"time":"2024-11-01T08:46:19.803750461+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T08:47:17.419159135+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T08:47:17.420349643+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T08:47:18.419737559+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.529755367},{"desc":"uploading output.log","runtime_seconds":0.200533242,"progress":"125B/125B"},{"desc":"uploading config.yaml","runtime_seconds":0.200518959,"progress":"703B/703B"}],"total_operations":3}}
+{"time":"2024-11-01T08:47:18.80776011+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T08:47:20.240107364+05:30","level":"INFO","msg":"stream: closing","id":"tchdkikd"}
+{"time":"2024-11-01T08:47:20.240152337+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"tchdkikd"}}
+{"time":"2024-11-01T08:47:20.24019045+05:30","level":"INFO","msg":"sender: closed","stream_id":"tchdkikd"}
+{"time":"2024-11-01T08:47:20.240184897+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"tchdkikd"}}
+{"time":"2024-11-01T08:47:20.241286439+05:30","level":"INFO","msg":"stream: closed","id":"tchdkikd"}

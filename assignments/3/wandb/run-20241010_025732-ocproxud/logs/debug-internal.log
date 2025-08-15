@@ -1,0 +1,18 @@
+{"time":"2024-10-10T02:57:32.663841796+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T02:57:32.663847556+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_025732-ocproxud/logs/debug-core.log"}
+{"time":"2024-10-10T02:57:32.66391398+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T02:57:32.665191433+05:30","level":"INFO","msg":"created new stream","id":"ocproxud"}
+{"time":"2024-10-10T02:57:32.665200852+05:30","level":"INFO","msg":"stream: started","id":"ocproxud"}
+{"time":"2024-10-10T02:57:32.665213093+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ocproxud"}}
+{"time":"2024-10-10T02:57:32.665229421+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ocproxud"}}
+{"time":"2024-10-10T02:57:32.665260779+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ocproxud"}}
+{"time":"2024-10-10T02:57:33.057608492+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T02:57:33.057744225+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T02:57:43.063436322+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T02:57:43.063511039+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T02:57:45.030034346+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T02:57:46.430246129+05:30","level":"INFO","msg":"stream: closing","id":"ocproxud"}
+{"time":"2024-10-10T02:57:46.430256355+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ocproxud"}}
+{"time":"2024-10-10T02:57:46.430267912+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ocproxud"}}
+{"time":"2024-10-10T02:57:46.43029894+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ocproxud"}}
+{"time":"2024-10-10T02:57:46.430319172+05:30","level":"INFO","msg":"stream: closed","id":"ocproxud"}

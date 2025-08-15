@@ -1,0 +1,17 @@
+{"time":"2024-11-01T08:48:26.409206072+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T08:48:26.409227695+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_084826-qwj3cvu5/logs/debug-core.log"}
+{"time":"2024-11-01T08:48:26.525450206+05:30","level":"INFO","msg":"created new stream","id":"qwj3cvu5"}
+{"time":"2024-11-01T08:48:26.525525256+05:30","level":"INFO","msg":"stream: started","id":"qwj3cvu5"}
+{"time":"2024-11-01T08:48:26.525607938+05:30","level":"INFO","msg":"sender: started","stream_id":"qwj3cvu5"}
+{"time":"2024-11-01T08:48:26.525606695+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"qwj3cvu5"}}
+{"time":"2024-11-01T08:48:26.525638225+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"qwj3cvu5"}}
+{"time":"2024-11-01T08:48:26.956682795+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T08:49:24.577061116+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T08:49:24.578215711+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T08:49:25.577639998+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.106765423}],"total_operations":1}}
+{"time":"2024-11-01T08:49:26.402486254+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T08:49:27.792872031+05:30","level":"INFO","msg":"stream: closing","id":"qwj3cvu5"}
+{"time":"2024-11-01T08:49:27.792909854+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"qwj3cvu5"}}
+{"time":"2024-11-01T08:49:27.792959613+05:30","level":"INFO","msg":"sender: closed","stream_id":"qwj3cvu5"}
+{"time":"2024-11-01T08:49:27.792941711+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"qwj3cvu5"}}
+{"time":"2024-11-01T08:49:27.794022699+05:30","level":"INFO","msg":"stream: closed","id":"qwj3cvu5"}

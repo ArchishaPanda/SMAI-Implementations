@@ -1,0 +1,49 @@
+Running with config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 2, 'optimizer': 'adam'}
+[34m[1mwandb[0m: [32m[41mERROR[0m Run c2qfpr9c errored:
+[34m[1mwandb[0m: [32m[41mERROR[0m Traceback (most recent call last):
+[34m[1mwandb[0m: [32m[41mERROR[0m   File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/agents/pyagent.py", line 306, in _run_job
+[34m[1mwandb[0m: [32m[41mERROR[0m     self._function()
+[34m[1mwandb[0m: [32m[41mERROR[0m   File "/tmp/ipykernel_25193/4018156133.py", line 123, in train_model
+[34m[1mwandb[0m: [32m[41mERROR[0m     wandb.log({
+[34m[1mwandb[0m: [32m[41mERROR[0m   File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 452, in wrapper
+[34m[1mwandb[0m: [32m[41mERROR[0m     return func(self, *args, **kwargs)
+[34m[1mwandb[0m: [32m[41mERROR[0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[34m[1mwandb[0m: [32m[41mERROR[0m   File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 413, in wrapper_fn
+[34m[1mwandb[0m: [32m[41mERROR[0m     raise errors.UsageError(resolved_message)
+[34m[1mwandb[0m: [32m[41mERROR[0m wandb.errors.errors.UsageError: Run (2ifdlidn) is finished. The call to `log` will be ignored. Please make sure that you are using an active run.
+[34m[1mwandb[0m: [32m[41mERROR[0m
+Exception in threading.excepthook:
+Exception ignored in thread started by: <bound method Thread._bootstrap of <Thread(Thread-89 (_run_job), stopped 140339180459776)>>
+Traceback (most recent call last):
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self._invoke_excepthook(self)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/threading.py", line 1389, in invoke_excepthook
+    local_print("Exception in threading.excepthook:",
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/iostream.py", line 604, in flush
+    self.pub_thread.schedule(self._flush)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/iostream.py", line 267, in schedule
+    self._event_pipe.send(b"")
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/zmq/sugar/socket.py", line 696, in send
+    return super().send(data, flags=flags, copy=copy, track=track)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "zmq/backend/cython/socket.pyx", line 742, in zmq.backend.cython.socket.Socket.send
+  File "zmq/backend/cython/socket.pyx", line 783, in zmq.backend.cython.socket.Socket.send
+  File "zmq/backend/cython/socket.pyx", line 138, in zmq.backend.cython.socket._check_closed
+zmq.error.ZMQError: Socket operation on non-socket
+Exception ignored in sys.unraisablehook: <built-in function unraisablehook>
+Traceback (most recent call last):
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/iostream.py", line 604, in flush
+    self.pub_thread.schedule(self._flush)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/iostream.py", line 267, in schedule
+    self._event_pipe.send(b"")
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/zmq/sugar/socket.py", line 696, in send
+    return super().send(data, flags=flags, copy=copy, track=track)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "zmq/backend/cython/socket.pyx", line 742, in zmq.backend.cython.socket.Socket.send
+  File "zmq/backend/cython/socket.pyx", line 783, in zmq.backend.cython.socket.Socket.send
+  File "zmq/backend/cython/socket.pyx", line 138, in zmq.backend.cython.socket._check_closed
+zmq.error.ZMQError: Socket operation on non-socket
+[34m[1mwandb[0m: Sweep Agent: Waiting for job.
+[34m[1mwandb[0m: Job received.

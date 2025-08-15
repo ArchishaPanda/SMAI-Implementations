@@ -1,0 +1,18 @@
+{"time":"2024-10-09T02:03:07.139912149+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T02:03:07.139918632+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_020307-aiwuokax/logs/debug-core.log"}
+{"time":"2024-10-09T02:03:07.139976677+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T02:03:07.14117726+05:30","level":"INFO","msg":"created new stream","id":"aiwuokax"}
+{"time":"2024-10-09T02:03:07.141186605+05:30","level":"INFO","msg":"stream: started","id":"aiwuokax"}
+{"time":"2024-10-09T02:03:07.141196147+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"aiwuokax"}}
+{"time":"2024-10-09T02:03:07.141211368+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"aiwuokax"}}
+{"time":"2024-10-09T02:03:07.141231113+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"aiwuokax"}}
+{"time":"2024-10-09T02:03:07.499220091+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T02:03:07.499348942+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T02:03:24.779562199+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T02:03:24.779590731+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T02:03:26.656618111+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T02:03:28.011480559+05:30","level":"INFO","msg":"stream: closing","id":"aiwuokax"}
+{"time":"2024-10-09T02:03:28.011497223+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"aiwuokax"}}
+{"time":"2024-10-09T02:03:28.011515508+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"aiwuokax"}}
+{"time":"2024-10-09T02:03:28.011579236+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"aiwuokax"}}
+{"time":"2024-10-09T02:03:28.011635846+05:30","level":"INFO","msg":"stream: closed","id":"aiwuokax"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-30T19:45:21.38659343+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:45:21.386623083+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_194521-v150vjdy/logs/debug-core.log"}
+{"time":"2024-10-30T19:45:21.502885722+05:30","level":"INFO","msg":"created new stream","id":"v150vjdy"}
+{"time":"2024-10-30T19:45:21.502958902+05:30","level":"INFO","msg":"stream: started","id":"v150vjdy"}
+{"time":"2024-10-30T19:45:21.503078455+05:30","level":"INFO","msg":"sender: started","stream_id":"v150vjdy"}
+{"time":"2024-10-30T19:45:21.503006661+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"v150vjdy"}}
+{"time":"2024-10-30T19:45:21.503101271+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"v150vjdy"}}
+{"time":"2024-10-30T19:45:22.107291681+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:45:47.494549676+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:45:47.495441608+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:45:48.495105499+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.711840681},{"desc":"uploading output.log","runtime_seconds":0.383691956,"progress":"123B/123B"}],"total_operations":2}}
+{"time":"2024-10-30T19:45:48.686096297+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:45:50.08266087+05:30","level":"INFO","msg":"stream: closing","id":"v150vjdy"}
+{"time":"2024-10-30T19:45:50.082703333+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"v150vjdy"}}
+{"time":"2024-10-30T19:45:50.082731673+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"v150vjdy"}}
+{"time":"2024-10-30T19:45:50.08275329+05:30","level":"INFO","msg":"sender: closed","stream_id":"v150vjdy"}
+{"time":"2024-10-30T19:45:50.083633088+05:30","level":"INFO","msg":"stream: closed","id":"v150vjdy"}

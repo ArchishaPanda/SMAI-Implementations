@@ -1,0 +1,11 @@
+Running with config: {'activation': 'sigmoid', 'epochs': 1000, 'layers': [10, 64, 32, 8], 'learning_rate': 0.01, 'optimizer': 'mini_batch_gd'}
+Cost at epoch 0: 139.12091482515308
+Cost at epoch 100: 124.36387715739103
+Cost at epoch 200: 124.3267203431347
+Cost at epoch 300: 124.28799320376284
+Cost at epoch 400: 124.24710383593703
+Cost at epoch 500: 124.2034594907254
+Cost at epoch 600: 124.15647188204576
+Cost at epoch 700: 124.10556643551679
+Cost at epoch 800: 124.05019242344683
+Cost at epoch 900: 123.98983064535962

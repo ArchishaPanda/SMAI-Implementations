@@ -1,0 +1,17 @@
+{"time":"2024-10-31T23:22:58.359932458+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T23:22:58.359954131+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_232258-hbo5qv72/logs/debug-core.log"}
+{"time":"2024-10-31T23:22:58.476401354+05:30","level":"INFO","msg":"created new stream","id":"hbo5qv72"}
+{"time":"2024-10-31T23:22:58.476483877+05:30","level":"INFO","msg":"stream: started","id":"hbo5qv72"}
+{"time":"2024-10-31T23:22:58.476522717+05:30","level":"INFO","msg":"sender: started","stream_id":"hbo5qv72"}
+{"time":"2024-10-31T23:22:58.476511205+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hbo5qv72"}}
+{"time":"2024-10-31T23:22:58.476585487+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hbo5qv72"}}
+{"time":"2024-10-31T23:22:58.889882402+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T23:23:27.807672452+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T23:23:27.808795907+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T23:23:28.808133856+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.708959352},{"desc":"uploading config.yaml","runtime_seconds":0.379384609,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-10-31T23:23:29.0142638+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T23:23:30.37897547+05:30","level":"INFO","msg":"stream: closing","id":"hbo5qv72"}
+{"time":"2024-10-31T23:23:30.37901257+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hbo5qv72"}}
+{"time":"2024-10-31T23:23:30.379047787+05:30","level":"INFO","msg":"sender: closed","stream_id":"hbo5qv72"}
+{"time":"2024-10-31T23:23:30.37903875+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hbo5qv72"}}
+{"time":"2024-10-31T23:23:30.379906599+05:30","level":"INFO","msg":"stream: closed","id":"hbo5qv72"}

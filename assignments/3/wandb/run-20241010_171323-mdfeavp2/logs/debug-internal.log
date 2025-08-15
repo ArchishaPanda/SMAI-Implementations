@@ -1,0 +1,18 @@
+{"time":"2024-10-10T17:13:23.693364883+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T17:13:23.693389552+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_171323-mdfeavp2/logs/debug-core.log"}
+{"time":"2024-10-10T17:13:23.717375242+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T17:13:23.724603432+05:30","level":"INFO","msg":"created new stream","id":"mdfeavp2"}
+{"time":"2024-10-10T17:13:23.724639679+05:30","level":"INFO","msg":"stream: started","id":"mdfeavp2"}
+{"time":"2024-10-10T17:13:23.724681855+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mdfeavp2"}}
+{"time":"2024-10-10T17:13:23.724760276+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mdfeavp2"}}
+{"time":"2024-10-10T17:13:23.724782702+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mdfeavp2"}}
+{"time":"2024-10-10T17:13:24.305426745+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T17:13:24.306201102+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T17:13:26.569232855+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T17:13:26.569275626+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T17:13:31.64470749+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T17:13:33.681629051+05:30","level":"INFO","msg":"stream: closing","id":"mdfeavp2"}
+{"time":"2024-10-10T17:13:33.681641388+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mdfeavp2"}}
+{"time":"2024-10-10T17:13:33.681663352+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mdfeavp2"}}
+{"time":"2024-10-10T17:13:33.681683967+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mdfeavp2"}}
+{"time":"2024-10-10T17:13:33.681716451+05:30","level":"INFO","msg":"stream: closed","id":"mdfeavp2"}

@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:05:44.046548964+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:05:44.046579658+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_160544-b6373alm/logs/debug-core.log"}
+{"time":"2024-11-02T16:05:44.162809129+05:30","level":"INFO","msg":"created new stream","id":"b6373alm"}
+{"time":"2024-11-02T16:05:44.162903095+05:30","level":"INFO","msg":"stream: started","id":"b6373alm"}
+{"time":"2024-11-02T16:05:44.162953738+05:30","level":"INFO","msg":"sender: started","stream_id":"b6373alm"}
+{"time":"2024-11-02T16:05:44.16292241+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"b6373alm"}}
+{"time":"2024-11-02T16:05:44.162966531+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"b6373alm"}}
+{"time":"2024-11-02T16:05:44.569120763+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:06:04.417524379+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:06:04.418556105+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:06:05.418249183+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.697206784},{"desc":"uploading config.yaml","runtime_seconds":0.369607111,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.369590217,"progress":"125B/125B"}],"total_operations":3}}
+{"time":"2024-11-02T16:06:05.648153726+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:06:07.039616611+05:30","level":"INFO","msg":"stream: closing","id":"b6373alm"}
+{"time":"2024-11-02T16:06:07.039665047+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"b6373alm"}}
+{"time":"2024-11-02T16:06:07.039697149+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"b6373alm"}}
+{"time":"2024-11-02T16:06:07.039732435+05:30","level":"INFO","msg":"sender: closed","stream_id":"b6373alm"}
+{"time":"2024-11-02T16:06:07.040462015+05:30","level":"INFO","msg":"stream: closed","id":"b6373alm"}

@@ -1,0 +1,15 @@
+wandb_version: 1
+
+activation:
+  value: sigmoid
+epochs:
+  value: 1000
+layers:
+  value:
+  - 11
+  - 16
+  - 6
+learning_rate:
+  value: 0.1
+optimizer:
+  value: batch_gd

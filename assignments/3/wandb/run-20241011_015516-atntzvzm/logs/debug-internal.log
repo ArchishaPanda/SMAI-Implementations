@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:55:16.020991081+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:55:16.021007816+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_015516-atntzvzm/logs/debug-core.log"}
+{"time":"2024-10-11T01:55:16.03169501+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:55:16.038540331+05:30","level":"INFO","msg":"created new stream","id":"atntzvzm"}
+{"time":"2024-10-11T01:55:16.038630593+05:30","level":"INFO","msg":"stream: started","id":"atntzvzm"}
+{"time":"2024-10-11T01:55:16.038670418+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"atntzvzm"}}
+{"time":"2024-10-11T01:55:16.038663016+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"atntzvzm"}}
+{"time":"2024-10-11T01:55:16.038778285+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"atntzvzm"}}
+{"time":"2024-10-11T01:55:16.574535324+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:55:16.576468654+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:55:19.940729263+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:55:19.94077587+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:55:21.876903637+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:55:23.238978416+05:30","level":"INFO","msg":"stream: closing","id":"atntzvzm"}
+{"time":"2024-10-11T01:55:23.238990807+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"atntzvzm"}}
+{"time":"2024-10-11T01:55:23.23900256+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"atntzvzm"}}
+{"time":"2024-10-11T01:55:23.239011055+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"atntzvzm"}}
+{"time":"2024-10-11T01:55:23.239043036+05:30","level":"INFO","msg":"stream: closed","id":"atntzvzm"}

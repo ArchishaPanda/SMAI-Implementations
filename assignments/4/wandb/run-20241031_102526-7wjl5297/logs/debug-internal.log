@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:25:26.175697951+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:25:26.175719341+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_102526-7wjl5297/logs/debug-core.log"}
+{"time":"2024-10-31T10:25:26.292183916+05:30","level":"INFO","msg":"created new stream","id":"7wjl5297"}
+{"time":"2024-10-31T10:25:26.29224816+05:30","level":"INFO","msg":"stream: started","id":"7wjl5297"}
+{"time":"2024-10-31T10:25:26.292301144+05:30","level":"INFO","msg":"sender: started","stream_id":"7wjl5297"}
+{"time":"2024-10-31T10:25:26.292348372+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"7wjl5297"}}
+{"time":"2024-10-31T10:25:26.292293854+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"7wjl5297"}}
+{"time":"2024-10-31T10:25:26.71663849+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:26:24.056359494+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:26:24.057605333+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:26:25.057006608+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.712642204},{"desc":"uploading config.yaml","runtime_seconds":0.388647518,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-10-31T10:26:25.272641005+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:26:26.641385355+05:30","level":"INFO","msg":"stream: closing","id":"7wjl5297"}
+{"time":"2024-10-31T10:26:26.641420365+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"7wjl5297"}}
+{"time":"2024-10-31T10:26:26.641454585+05:30","level":"INFO","msg":"sender: closed","stream_id":"7wjl5297"}
+{"time":"2024-10-31T10:26:26.641446128+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"7wjl5297"}}
+{"time":"2024-10-31T10:26:26.642534539+05:30","level":"INFO","msg":"stream: closed","id":"7wjl5297"}

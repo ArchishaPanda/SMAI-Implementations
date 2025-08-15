@@ -1,0 +1,18 @@
+{"time":"2024-11-02T16:06:10.579111042+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:06:10.579127968+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_160610-i2v1c368/logs/debug-core.log"}
+{"time":"2024-11-02T16:06:10.694467065+05:30","level":"INFO","msg":"created new stream","id":"i2v1c368"}
+{"time":"2024-11-02T16:06:10.694564911+05:30","level":"INFO","msg":"stream: started","id":"i2v1c368"}
+{"time":"2024-11-02T16:06:10.694657964+05:30","level":"INFO","msg":"sender: started","stream_id":"i2v1c368"}
+{"time":"2024-11-02T16:06:10.694636594+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"i2v1c368"}}
+{"time":"2024-11-02T16:06:10.69474981+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"i2v1c368"}}
+{"time":"2024-11-02T16:06:40.696787517+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-11-02T16:06:43.123601939+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:07:02.370991737+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:07:02.372195369+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:07:03.371645898+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.709103252},{"desc":"uploading config.yaml","runtime_seconds":0.390070784,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-11-02T16:07:03.553820416+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:07:04.962554447+05:30","level":"INFO","msg":"stream: closing","id":"i2v1c368"}
+{"time":"2024-11-02T16:07:04.96260742+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"i2v1c368"}}
+{"time":"2024-11-02T16:07:04.962652706+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"i2v1c368"}}
+{"time":"2024-11-02T16:07:04.962682111+05:30","level":"INFO","msg":"sender: closed","stream_id":"i2v1c368"}
+{"time":"2024-11-02T16:07:04.96344202+05:30","level":"INFO","msg":"stream: closed","id":"i2v1c368"}

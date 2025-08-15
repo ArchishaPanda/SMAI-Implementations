@@ -1,0 +1,19 @@
+{"time":"2024-10-10T19:29:40.166266969+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T19:29:40.166273217+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_192940-veuud3lc/logs/debug-core.log"}
+{"time":"2024-10-10T19:29:40.189840114+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T19:29:40.197031964+05:30","level":"INFO","msg":"created new stream","id":"veuud3lc"}
+{"time":"2024-10-10T19:29:40.197063014+05:30","level":"INFO","msg":"stream: started","id":"veuud3lc"}
+{"time":"2024-10-10T19:29:40.197096642+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"veuud3lc"}}
+{"time":"2024-10-10T19:29:40.197185193+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"veuud3lc"}}
+{"time":"2024-10-10T19:29:40.197175146+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"veuud3lc"}}
+{"time":"2024-10-10T19:29:40.685555269+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T19:29:40.686110752+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T19:29:41.212230411+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T19:29:41.217774329+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T19:29:41.807211666+05:30","level":"INFO","msg":"stream: closing","id":"veuud3lc"}
+{"time":"2024-10-10T19:29:41.897271007+05:30","level":"ERROR","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2024-10-10T19:29:43.944212076+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T19:29:44.354095895+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"veuud3lc"}}
+{"time":"2024-10-10T19:29:44.354177362+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"veuud3lc"}}
+{"time":"2024-10-10T19:29:44.354251309+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"veuud3lc"}}
+{"time":"2024-10-10T19:29:44.35432277+05:30","level":"INFO","msg":"stream: closed","id":"veuud3lc"}

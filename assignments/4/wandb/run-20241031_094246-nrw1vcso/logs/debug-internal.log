@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:42:46.4065955+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:42:46.406616933+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094246-nrw1vcso/logs/debug-core.log"}
+{"time":"2024-10-31T09:42:46.521431858+05:30","level":"INFO","msg":"created new stream","id":"nrw1vcso"}
+{"time":"2024-10-31T09:42:46.521519011+05:30","level":"INFO","msg":"stream: started","id":"nrw1vcso"}
+{"time":"2024-10-31T09:42:46.52163466+05:30","level":"INFO","msg":"sender: started","stream_id":"nrw1vcso"}
+{"time":"2024-10-31T09:42:46.521595674+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"nrw1vcso"}}
+{"time":"2024-10-31T09:42:46.52163698+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"nrw1vcso"}}
+{"time":"2024-10-31T09:42:46.934101986+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:43:16.324030683+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:43:16.32521582+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:43:17.324567096+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.712369821},{"desc":"uploading config.yaml","runtime_seconds":0.383974788,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.383960168,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T09:43:18.250985772+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:43:19.606009726+05:30","level":"INFO","msg":"stream: closing","id":"nrw1vcso"}
+{"time":"2024-10-31T09:43:19.606044393+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"nrw1vcso"}}
+{"time":"2024-10-31T09:43:19.606071189+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"nrw1vcso"}}
+{"time":"2024-10-31T09:43:19.606111626+05:30","level":"INFO","msg":"sender: closed","stream_id":"nrw1vcso"}
+{"time":"2024-10-31T09:43:19.60696828+05:30","level":"INFO","msg":"stream: closed","id":"nrw1vcso"}

@@ -1,0 +1,10 @@
+Running with config: {'epochs': 10, 'kernel_size': 3, 'learning_rate': 0.0001, 'num_filters': [32, 64, 128], 'optimizer': 'adam'}
+Training on cuda
+Epoch [1/10], Train Loss: 0.0166, Validation Loss: 0.0092
+Epoch [2/10], Train Loss: 0.0077, Validation Loss: 0.0073
+Epoch [3/10], Train Loss: 0.0063, Validation Loss: 0.0058
+Epoch [4/10], Train Loss: 0.0053, Validation Loss: 0.0052
+Epoch [5/10], Train Loss: 0.0048, Validation Loss: 0.0046
+Epoch [6/10], Train Loss: 0.0044, Validation Loss: 0.0043
+Epoch [7/10], Train Loss: 0.0040, Validation Loss: 0.0047
+Epoch [8/10], Train Loss: 0.0038, Validation Loss: 0.0042

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:43:23.498512709+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:43:23.498533939+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094323-mqt58472/logs/debug-core.log"}
+{"time":"2024-10-31T09:43:23.615326717+05:30","level":"INFO","msg":"created new stream","id":"mqt58472"}
+{"time":"2024-10-31T09:43:23.615392482+05:30","level":"INFO","msg":"stream: started","id":"mqt58472"}
+{"time":"2024-10-31T09:43:23.615475035+05:30","level":"INFO","msg":"sender: started","stream_id":"mqt58472"}
+{"time":"2024-10-31T09:43:23.615425851+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mqt58472"}}
+{"time":"2024-10-31T09:43:23.615479378+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mqt58472"}}
+{"time":"2024-10-31T09:43:24.027639404+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:43:53.200999777+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:43:53.202132193+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:43:54.201512953+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.697577313},{"desc":"uploading config.yaml","runtime_seconds":0.369079644,"progress":"701B/701B"},{"desc":"uploading output.log","runtime_seconds":0.369064817,"progress":"123B/123B"}],"total_operations":3}}
+{"time":"2024-10-31T09:43:54.850209171+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:43:56.476917967+05:30","level":"INFO","msg":"stream: closing","id":"mqt58472"}
+{"time":"2024-10-31T09:43:56.476960453+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mqt58472"}}
+{"time":"2024-10-31T09:43:56.476991537+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mqt58472"}}
+{"time":"2024-10-31T09:43:56.47702506+05:30","level":"INFO","msg":"sender: closed","stream_id":"mqt58472"}
+{"time":"2024-10-31T09:43:56.477903932+05:30","level":"INFO","msg":"stream: closed","id":"mqt58472"}

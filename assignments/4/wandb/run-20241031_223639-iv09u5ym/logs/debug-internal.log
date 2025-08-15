@@ -1,0 +1,13 @@
+{"time":"2024-10-31T22:36:39.229260644+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T22:36:39.229293194+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_223639-iv09u5ym/logs/debug-core.log"}
+{"time":"2024-10-31T22:36:39.347439899+05:30","level":"INFO","msg":"created new stream","id":"iv09u5ym"}
+{"time":"2024-10-31T22:36:39.347523526+05:30","level":"INFO","msg":"stream: started","id":"iv09u5ym"}
+{"time":"2024-10-31T22:36:39.347582663+05:30","level":"INFO","msg":"sender: started","stream_id":"iv09u5ym"}
+{"time":"2024-10-31T22:36:39.347561606+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"iv09u5ym"}}
+{"time":"2024-10-31T22:36:39.347631099+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"iv09u5ym"}}
+{"time":"2024-10-31T22:36:39.752331172+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T22:36:54.9019806+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2024-10-31T22:37:08.654480836+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T22:37:08.655547198+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T22:37:09.655145385+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.678260112},{"desc":"uploading config.yaml","runtime_seconds":0.353953504,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.353936362,"progress":"180B/180B"}],"total_operations":3}}
+{"time":"2024-10-31T22:37:13.310384126+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}

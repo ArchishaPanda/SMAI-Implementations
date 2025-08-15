@@ -1,0 +1,17 @@
+{"time":"2024-10-30T19:46:30.741844768+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:46:30.741869997+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_194630-zt591gvm/logs/debug-core.log"}
+{"time":"2024-10-30T19:46:30.858825558+05:30","level":"INFO","msg":"created new stream","id":"zt591gvm"}
+{"time":"2024-10-30T19:46:30.858916355+05:30","level":"INFO","msg":"stream: started","id":"zt591gvm"}
+{"time":"2024-10-30T19:46:30.859018171+05:30","level":"INFO","msg":"sender: started","stream_id":"zt591gvm"}
+{"time":"2024-10-30T19:46:30.859001715+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zt591gvm"}}
+{"time":"2024-10-30T19:46:30.859089201+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zt591gvm"}}
+{"time":"2024-10-30T19:46:31.277523245+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:47:00.142816109+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:47:00.143879467+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:47:01.143332269+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.692621075},{"desc":"uploading config.yaml","runtime_seconds":0.366695685,"progress":"701B/701B"},{"desc":"uploading output.log","runtime_seconds":0.366683119,"progress":"123B/123B"}],"total_operations":3}}
+{"time":"2024-10-30T19:47:01.645826972+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:47:03.057836665+05:30","level":"INFO","msg":"stream: closing","id":"zt591gvm"}
+{"time":"2024-10-30T19:47:03.057877735+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zt591gvm"}}
+{"time":"2024-10-30T19:47:03.057903682+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zt591gvm"}}
+{"time":"2024-10-30T19:47:03.057973588+05:30","level":"INFO","msg":"sender: closed","stream_id":"zt591gvm"}
+{"time":"2024-10-30T19:47:03.058632787+05:30","level":"INFO","msg":"stream: closed","id":"zt591gvm"}

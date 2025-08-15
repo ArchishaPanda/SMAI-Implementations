@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:26:30.656325979+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:26:30.656357762+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_162630-508tds1x/logs/debug-core.log"}
+{"time":"2024-11-02T16:26:30.771471976+05:30","level":"INFO","msg":"created new stream","id":"508tds1x"}
+{"time":"2024-11-02T16:26:30.771548169+05:30","level":"INFO","msg":"stream: started","id":"508tds1x"}
+{"time":"2024-11-02T16:26:30.771597536+05:30","level":"INFO","msg":"sender: started","stream_id":"508tds1x"}
+{"time":"2024-11-02T16:26:30.771576523+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"508tds1x"}}
+{"time":"2024-11-02T16:26:30.771606372+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"508tds1x"}}
+{"time":"2024-11-02T16:26:31.189080825+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:26:59.323414862+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:26:59.324607784+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:27:00.323987034+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.708465112}],"total_operations":1}}
+{"time":"2024-11-02T16:27:00.536388811+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:27:01.918692298+05:30","level":"INFO","msg":"stream: closing","id":"508tds1x"}
+{"time":"2024-11-02T16:27:01.918727565+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"508tds1x"}}
+{"time":"2024-11-02T16:27:01.918756548+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"508tds1x"}}
+{"time":"2024-11-02T16:27:01.918790725+05:30","level":"INFO","msg":"sender: closed","stream_id":"508tds1x"}
+{"time":"2024-11-02T16:27:01.919609391+05:30","level":"INFO","msg":"stream: closed","id":"508tds1x"}

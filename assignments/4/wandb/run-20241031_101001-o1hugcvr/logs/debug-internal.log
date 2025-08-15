@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:10:01.499020158+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:10:01.499040304+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_101001-o1hugcvr/logs/debug-core.log"}
+{"time":"2024-10-31T10:10:01.615246075+05:30","level":"INFO","msg":"created new stream","id":"o1hugcvr"}
+{"time":"2024-10-31T10:10:01.615306353+05:30","level":"INFO","msg":"stream: started","id":"o1hugcvr"}
+{"time":"2024-10-31T10:10:01.615417889+05:30","level":"INFO","msg":"sender: started","stream_id":"o1hugcvr"}
+{"time":"2024-10-31T10:10:01.615350706+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"o1hugcvr"}}
+{"time":"2024-10-31T10:10:01.615417453+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"o1hugcvr"}}
+{"time":"2024-10-31T10:10:02.026892226+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:10:30.494442312+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:10:30.495552938+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:10:31.495015558+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.71241985},{"desc":"uploading config.yaml","runtime_seconds":0.386402286,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.386387835,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T10:10:31.812203728+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:10:33.201722497+05:30","level":"INFO","msg":"stream: closing","id":"o1hugcvr"}
+{"time":"2024-10-31T10:10:33.201758611+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"o1hugcvr"}}
+{"time":"2024-10-31T10:10:33.201784481+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"o1hugcvr"}}
+{"time":"2024-10-31T10:10:33.201827127+05:30","level":"INFO","msg":"sender: closed","stream_id":"o1hugcvr"}
+{"time":"2024-10-31T10:10:33.202651247+05:30","level":"INFO","msg":"stream: closed","id":"o1hugcvr"}

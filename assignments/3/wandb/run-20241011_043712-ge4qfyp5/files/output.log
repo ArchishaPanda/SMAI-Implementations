@@ -1,0 +1,5 @@
+Running with config: {'activation': 'tanh', 'epochs': 1000, 'layers': [10, 16, 8], 'learning_rate': 0.1, 'optimizer': 'sgd'}
+Cost at epoch 0: 119.92306701261238
+Cost at epoch 100: 113.70479890564522
+Cost at epoch 200: 107.4519762641624
+Early stopping at epoch 203

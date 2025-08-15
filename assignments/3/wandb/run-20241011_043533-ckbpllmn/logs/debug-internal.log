@@ -1,0 +1,18 @@
+{"time":"2024-10-11T04:35:33.017255757+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T04:35:33.017271824+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_043533-ckbpllmn/logs/debug-core.log"}
+{"time":"2024-10-11T04:35:33.023608452+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T04:35:33.026543305+05:30","level":"INFO","msg":"created new stream","id":"ckbpllmn"}
+{"time":"2024-10-11T04:35:33.026555777+05:30","level":"INFO","msg":"stream: started","id":"ckbpllmn"}
+{"time":"2024-10-11T04:35:33.026569377+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ckbpllmn"}}
+{"time":"2024-10-11T04:35:33.026605122+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ckbpllmn"}}
+{"time":"2024-10-11T04:35:33.02660177+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ckbpllmn"}}
+{"time":"2024-10-11T04:35:33.394152979+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T04:35:33.395708987+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T04:36:10.647227621+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T04:36:10.647265577+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T04:36:13.442065595+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T04:36:15.061170123+05:30","level":"INFO","msg":"stream: closing","id":"ckbpllmn"}
+{"time":"2024-10-11T04:36:15.061184645+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ckbpllmn"}}
+{"time":"2024-10-11T04:36:15.061210844+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ckbpllmn"}}
+{"time":"2024-10-11T04:36:15.061245702+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ckbpllmn"}}
+{"time":"2024-10-11T04:36:15.06128154+05:30","level":"INFO","msg":"stream: closed","id":"ckbpllmn"}

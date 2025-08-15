@@ -1,0 +1,19 @@
+{"time":"2024-10-09T00:46:23.47616328+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T00:46:23.476173058+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_004623-zdbt1n1g/logs/debug-core.log"}
+{"time":"2024-10-09T00:46:23.476282707+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T00:46:23.47818325+05:30","level":"INFO","msg":"created new stream","id":"zdbt1n1g"}
+{"time":"2024-10-09T00:46:23.478206901+05:30","level":"INFO","msg":"stream: started","id":"zdbt1n1g"}
+{"time":"2024-10-09T00:46:23.478230105+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zdbt1n1g"}}
+{"time":"2024-10-09T00:46:23.47828274+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zdbt1n1g"}}
+{"time":"2024-10-09T00:46:23.478276863+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zdbt1n1g"}}
+{"time":"2024-10-09T00:46:23.869791962+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T00:46:23.869938251+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T00:48:22.904856021+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T00:48:22.90493873+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T00:48:25.01108629+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T00:49:24.941122036+05:30","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/MLP-Hyperparameter-Tuning/zdbt1n1g/file_stream"}
+{"time":"2024-10-09T00:49:28.847629534+05:30","level":"INFO","msg":"stream: closing","id":"zdbt1n1g"}
+{"time":"2024-10-09T00:49:28.847639075+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zdbt1n1g"}}
+{"time":"2024-10-09T00:49:28.84765507+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zdbt1n1g"}}
+{"time":"2024-10-09T00:49:28.847692786+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zdbt1n1g"}}
+{"time":"2024-10-09T00:49:28.847695885+05:30","level":"INFO","msg":"stream: closed","id":"zdbt1n1g"}

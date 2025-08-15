@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:32:10.414384597+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:32:10.414419992+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_163210-wga4321m/logs/debug-core.log"}
+{"time":"2024-11-02T16:32:10.530484471+05:30","level":"INFO","msg":"created new stream","id":"wga4321m"}
+{"time":"2024-11-02T16:32:10.530571677+05:30","level":"INFO","msg":"stream: started","id":"wga4321m"}
+{"time":"2024-11-02T16:32:10.530668787+05:30","level":"INFO","msg":"sender: started","stream_id":"wga4321m"}
+{"time":"2024-11-02T16:32:10.530647461+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"wga4321m"}}
+{"time":"2024-11-02T16:32:10.530704951+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"wga4321m"}}
+{"time":"2024-11-02T16:32:10.951844554+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:32:42.527155733+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:32:42.528093912+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:32:43.490268651+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.41347961},{"desc":"uploading wandb-summary.json","runtime_seconds":0.378948735,"progress":"317B/317B"},{"desc":"uploading config.yaml","runtime_seconds":0.079613667,"progress":"701B/701B"},{"desc":"uploading output.log","runtime_seconds":0.079591797,"progress":"123B/123B"}],"total_operations":4}}
+{"time":"2024-11-02T16:32:44.035710743+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:32:45.410830686+05:30","level":"INFO","msg":"stream: closing","id":"wga4321m"}
+{"time":"2024-11-02T16:32:45.410864773+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"wga4321m"}}
+{"time":"2024-11-02T16:32:45.410896328+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"wga4321m"}}
+{"time":"2024-11-02T16:32:45.41095742+05:30","level":"INFO","msg":"sender: closed","stream_id":"wga4321m"}
+{"time":"2024-11-02T16:32:45.411722443+05:30","level":"INFO","msg":"stream: closed","id":"wga4321m"}

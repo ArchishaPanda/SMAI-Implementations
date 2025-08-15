@@ -1,0 +1,19 @@
+{"time":"2024-10-09T00:41:29.285625587+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T00:41:29.285650214+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_004129-o22tnwij/logs/debug-core.log"}
+{"time":"2024-10-09T00:41:29.285825789+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T00:41:29.287916275+05:30","level":"INFO","msg":"created new stream","id":"o22tnwij"}
+{"time":"2024-10-09T00:41:29.287937706+05:30","level":"INFO","msg":"stream: started","id":"o22tnwij"}
+{"time":"2024-10-09T00:41:29.287962366+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"o22tnwij"}}
+{"time":"2024-10-09T00:41:29.2879597+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"o22tnwij"}}
+{"time":"2024-10-09T00:41:29.287964861+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"o22tnwij"}}
+{"time":"2024-10-09T00:41:29.849641179+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T00:41:29.849857584+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T00:41:33.321648511+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T00:41:33.32168669+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T00:41:34.848698893+05:30","level":"ERROR","msg":"open /home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_004129-o22tnwij/files/requirements.txt: no such file or directory","task":"DefaultUploadTask{FileKind: 1, Path: /home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_004129-o22tnwij/files/requirements.txt, Name: requirements.txt, Url: https://storage.googleapis.com/wandb-production.appspot.com/panda-archisha-iiit-hyderabad/MLP-Hyperparameter-Tuning/o22tnwij/requirements.txt?Expires=1728501094&GoogleAccessId=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com&Signature=voRZc63542urfDk6A%2F050BLVb2UDjbj%2FW6NboJV6DhBYkgDtb5kCj2%2B4b7VtTCg%2BV65pSiB5JvHdY7PXWdJyCwnGh4ZNQ0DTEL3Pj4E%2B1WoMhY%2B1aYXIxf5rCpUoAGge0v5%2FkaQjRfBBIPR9nPHhcgp7003I2Oiq58dKR599UT2h5aDpI7c3IIlcOGYU2Ol7mh4tacKzPBvTZarr%2BFjkiE1%2Fj%2FJkW8f%2BIh%2B4PShXp23%2BAP8R3V%2B0%2Bh8EJIfQTyLeEHvbiK8zN8I0VSD4E9rq7r1srw6SEFPHOcwgnZ5uMVAY7PSYo3KIgT3%2Bde3rTtrj8xYLOvMybNg2An%2B0tMIZag%3D%3D, Size: 0}"}
+{"time":"2024-10-09T00:41:34.849600823+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T00:41:37.143270467+05:30","level":"INFO","msg":"stream: closing","id":"o22tnwij"}
+{"time":"2024-10-09T00:41:37.143290231+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"o22tnwij"}}
+{"time":"2024-10-09T00:41:37.143317739+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"o22tnwij"}}
+{"time":"2024-10-09T00:41:37.143316622+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"o22tnwij"}}
+{"time":"2024-10-09T00:41:37.143442417+05:30","level":"INFO","msg":"stream: closed","id":"o22tnwij"}

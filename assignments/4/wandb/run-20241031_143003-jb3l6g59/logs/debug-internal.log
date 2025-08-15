@@ -1,0 +1,17 @@
+{"time":"2024-10-31T14:30:03.270294746+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T14:30:03.270314152+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_143003-jb3l6g59/logs/debug-core.log"}
+{"time":"2024-10-31T14:30:03.410535983+05:30","level":"INFO","msg":"created new stream","id":"jb3l6g59"}
+{"time":"2024-10-31T14:30:03.410621029+05:30","level":"INFO","msg":"stream: started","id":"jb3l6g59"}
+{"time":"2024-10-31T14:30:03.410807275+05:30","level":"INFO","msg":"sender: started","stream_id":"jb3l6g59"}
+{"time":"2024-10-31T14:30:03.410693912+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"jb3l6g59"}}
+{"time":"2024-10-31T14:30:03.410744176+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"jb3l6g59"}}
+{"time":"2024-10-31T14:30:03.866891517+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T14:30:34.036993629+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T14:30:34.037661388+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T14:30:35.037580494+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.70159038}],"total_operations":1}}
+{"time":"2024-10-31T14:30:35.269053392+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T14:30:36.64602815+05:30","level":"INFO","msg":"stream: closing","id":"jb3l6g59"}
+{"time":"2024-10-31T14:30:36.646250059+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"jb3l6g59"}}
+{"time":"2024-10-31T14:30:36.646297786+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"jb3l6g59"}}
+{"time":"2024-10-31T14:30:36.646313029+05:30","level":"INFO","msg":"sender: closed","stream_id":"jb3l6g59"}
+{"time":"2024-10-31T14:30:36.647304647+05:30","level":"INFO","msg":"stream: closed","id":"jb3l6g59"}

@@ -1,0 +1,17 @@
+{"time":"2024-11-02T14:53:26.248676766+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T14:53:26.248695689+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_145326-hnmgedco/logs/debug-core.log"}
+{"time":"2024-11-02T14:53:26.363542244+05:30","level":"INFO","msg":"created new stream","id":"hnmgedco"}
+{"time":"2024-11-02T14:53:26.363611756+05:30","level":"INFO","msg":"stream: started","id":"hnmgedco"}
+{"time":"2024-11-02T14:53:26.363666203+05:30","level":"INFO","msg":"sender: started","stream_id":"hnmgedco"}
+{"time":"2024-11-02T14:53:26.36364847+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hnmgedco"}}
+{"time":"2024-11-02T14:53:26.36364419+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hnmgedco"}}
+{"time":"2024-11-02T14:53:26.761765605+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T14:53:58.079000228+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T14:53:58.080099619+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T14:53:59.044216696+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.658935834},{"desc":"uploading config.yaml","runtime_seconds":0.325153985,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.325137916,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-11-02T14:53:59.271095138+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T14:54:00.651451487+05:30","level":"INFO","msg":"stream: closing","id":"hnmgedco"}
+{"time":"2024-11-02T14:54:00.651491434+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hnmgedco"}}
+{"time":"2024-11-02T14:54:00.6515415+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hnmgedco"}}
+{"time":"2024-11-02T14:54:00.65156074+05:30","level":"INFO","msg":"sender: closed","stream_id":"hnmgedco"}
+{"time":"2024-11-02T14:54:00.652333567+05:30","level":"INFO","msg":"stream: closed","id":"hnmgedco"}

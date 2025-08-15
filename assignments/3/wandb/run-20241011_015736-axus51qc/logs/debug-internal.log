@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:57:36.30841134+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:57:36.30841931+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_015736-axus51qc/logs/debug-core.log"}
+{"time":"2024-10-11T01:57:36.327919556+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:57:36.330208635+05:30","level":"INFO","msg":"created new stream","id":"axus51qc"}
+{"time":"2024-10-11T01:57:36.330222109+05:30","level":"INFO","msg":"stream: started","id":"axus51qc"}
+{"time":"2024-10-11T01:57:36.330229854+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"axus51qc"}}
+{"time":"2024-10-11T01:57:36.330255301+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"axus51qc"}}
+{"time":"2024-10-11T01:57:36.330238792+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"axus51qc"}}
+{"time":"2024-10-11T01:57:36.739056715+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:57:36.740254565+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:57:39.526044322+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:57:39.526086145+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:57:40.924705206+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:57:42.478514937+05:30","level":"INFO","msg":"stream: closing","id":"axus51qc"}
+{"time":"2024-10-11T01:57:42.478541614+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"axus51qc"}}
+{"time":"2024-10-11T01:57:42.478585838+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"axus51qc"}}
+{"time":"2024-10-11T01:57:42.478657868+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"axus51qc"}}
+{"time":"2024-10-11T01:57:42.478665404+05:30","level":"INFO","msg":"stream: closed","id":"axus51qc"}

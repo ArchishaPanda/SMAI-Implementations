@@ -1,0 +1,18 @@
+{"time":"2024-10-11T10:39:40.79934198+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T10:39:40.799354085+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_103940-ps2vhyta/logs/debug-core.log"}
+{"time":"2024-10-11T10:39:40.806011581+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T10:39:40.809315438+05:30","level":"INFO","msg":"created new stream","id":"ps2vhyta"}
+{"time":"2024-10-11T10:39:40.809340771+05:30","level":"INFO","msg":"stream: started","id":"ps2vhyta"}
+{"time":"2024-10-11T10:39:40.809358877+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ps2vhyta"}}
+{"time":"2024-10-11T10:39:40.809353829+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ps2vhyta"}}
+{"time":"2024-10-11T10:39:40.809369276+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ps2vhyta"}}
+{"time":"2024-10-11T10:39:41.145810844+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T10:39:41.146179926+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T10:39:42.193120988+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T10:39:42.193143518+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T10:39:44.113634841+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T10:39:45.483652524+05:30","level":"INFO","msg":"stream: closing","id":"ps2vhyta"}
+{"time":"2024-10-11T10:39:45.483672004+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ps2vhyta"}}
+{"time":"2024-10-11T10:39:45.483706179+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ps2vhyta"}}
+{"time":"2024-10-11T10:39:45.48375134+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ps2vhyta"}}
+{"time":"2024-10-11T10:39:45.483849506+05:30","level":"INFO","msg":"stream: closed","id":"ps2vhyta"}

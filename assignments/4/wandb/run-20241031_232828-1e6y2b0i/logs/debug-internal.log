@@ -1,0 +1,8 @@
+{"time":"2024-10-31T23:28:28.664830389+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T23:28:28.664862969+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_232828-1e6y2b0i/logs/debug-core.log"}
+{"time":"2024-10-31T23:28:28.781882082+05:30","level":"INFO","msg":"created new stream","id":"1e6y2b0i"}
+{"time":"2024-10-31T23:28:28.78195746+05:30","level":"INFO","msg":"stream: started","id":"1e6y2b0i"}
+{"time":"2024-10-31T23:28:28.782100933+05:30","level":"INFO","msg":"sender: started","stream_id":"1e6y2b0i"}
+{"time":"2024-10-31T23:28:28.782007006+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"1e6y2b0i"}}
+{"time":"2024-10-31T23:28:28.782001316+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"1e6y2b0i"}}
+{"time":"2024-10-31T23:28:29.202638492+05:30","level":"INFO","msg":"Starting system monitor"}

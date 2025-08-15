@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:22:57.630480112+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:22:57.630489996+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_172257-hebl6pnl/logs/debug-core.log"}
+{"time":"2024-10-11T17:22:57.840879971+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:22:57.845100666+05:30","level":"INFO","msg":"created new stream","id":"hebl6pnl"}
+{"time":"2024-10-11T17:22:57.845126425+05:30","level":"INFO","msg":"stream: started","id":"hebl6pnl"}
+{"time":"2024-10-11T17:22:57.845135784+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hebl6pnl"}}
+{"time":"2024-10-11T17:22:57.845144893+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hebl6pnl"}}
+{"time":"2024-10-11T17:22:57.845155356+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hebl6pnl"}}
+{"time":"2024-10-11T17:22:58.283677267+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:22:58.284207653+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:23:27.171545054+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:23:27.171598484+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:23:29.107505015+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:23:30.475630387+05:30","level":"INFO","msg":"stream: closing","id":"hebl6pnl"}
+{"time":"2024-10-11T17:23:30.475649702+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hebl6pnl"}}
+{"time":"2024-10-11T17:23:30.475685783+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hebl6pnl"}}
+{"time":"2024-10-11T17:23:30.475794156+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hebl6pnl"}}
+{"time":"2024-10-11T17:23:30.475801848+05:30","level":"INFO","msg":"stream: closed","id":"hebl6pnl"}

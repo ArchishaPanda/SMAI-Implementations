@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:35:51.765492998+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:35:51.765514071+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_103551-osyg11dd/logs/debug-core.log"}
+{"time":"2024-10-31T10:35:51.880672934+05:30","level":"INFO","msg":"created new stream","id":"osyg11dd"}
+{"time":"2024-10-31T10:35:51.880760404+05:30","level":"INFO","msg":"stream: started","id":"osyg11dd"}
+{"time":"2024-10-31T10:35:51.880828337+05:30","level":"INFO","msg":"sender: started","stream_id":"osyg11dd"}
+{"time":"2024-10-31T10:35:51.88079646+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"osyg11dd"}}
+{"time":"2024-10-31T10:35:51.880825764+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"osyg11dd"}}
+{"time":"2024-10-31T10:35:52.293281497+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:36:21.352212495+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:36:21.353360807+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:36:22.352721413+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.709240912},{"desc":"uploading config.yaml","runtime_seconds":0.388831885,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.388818812,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T10:36:22.559837872+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:36:24.013767321+05:30","level":"INFO","msg":"stream: closing","id":"osyg11dd"}
+{"time":"2024-10-31T10:36:24.013798379+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"osyg11dd"}}
+{"time":"2024-10-31T10:36:24.013823938+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"osyg11dd"}}
+{"time":"2024-10-31T10:36:24.013869778+05:30","level":"INFO","msg":"sender: closed","stream_id":"osyg11dd"}
+{"time":"2024-10-31T10:36:24.014689204+05:30","level":"INFO","msg":"stream: closed","id":"osyg11dd"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T14:36:51.340702515+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T14:36:51.340723542+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_143651-d19m7fxr/logs/debug-core.log"}
+{"time":"2024-10-31T14:36:51.456892627+05:30","level":"INFO","msg":"created new stream","id":"d19m7fxr"}
+{"time":"2024-10-31T14:36:51.456977563+05:30","level":"INFO","msg":"stream: started","id":"d19m7fxr"}
+{"time":"2024-10-31T14:36:51.457071113+05:30","level":"INFO","msg":"sender: started","stream_id":"d19m7fxr"}
+{"time":"2024-10-31T14:36:51.45705653+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"d19m7fxr"}}
+{"time":"2024-10-31T14:36:51.457124313+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"d19m7fxr"}}
+{"time":"2024-10-31T14:36:51.94271006+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T14:37:20.561937941+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T14:37:20.563027581+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T14:37:21.562555409+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.705686131},{"desc":"uploading config.yaml","runtime_seconds":0.386725345,"progress":"701B/701B"}],"total_operations":2}}
+{"time":"2024-10-31T14:37:21.7921708+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T14:37:23.157049165+05:30","level":"INFO","msg":"stream: closing","id":"d19m7fxr"}
+{"time":"2024-10-31T14:37:23.157085502+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"d19m7fxr"}}
+{"time":"2024-10-31T14:37:23.157110968+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"d19m7fxr"}}
+{"time":"2024-10-31T14:37:23.157195238+05:30","level":"INFO","msg":"sender: closed","stream_id":"d19m7fxr"}
+{"time":"2024-10-31T14:37:23.157967952+05:30","level":"INFO","msg":"stream: closed","id":"d19m7fxr"}

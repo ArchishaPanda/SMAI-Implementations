@@ -1,0 +1,13 @@
+{"time":"2024-10-30T19:34:30.533198894+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:34:30.533238827+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_193430-34g1mb79/logs/debug-core.log"}
+{"time":"2024-10-30T19:34:30.646055532+05:30","level":"INFO","msg":"created new stream","id":"34g1mb79"}
+{"time":"2024-10-30T19:34:30.646112595+05:30","level":"INFO","msg":"stream: started","id":"34g1mb79"}
+{"time":"2024-10-30T19:34:30.646143967+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"34g1mb79"}}
+{"time":"2024-10-30T19:34:30.646164081+05:30","level":"INFO","msg":"sender: started","stream_id":"34g1mb79"}
+{"time":"2024-10-30T19:34:30.646195783+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"34g1mb79"}}
+{"time":"2024-10-30T19:36:23.852635147+05:30","level":"INFO","msg":"stream: closing","id":"34g1mb79"}
+{"time":"2024-10-30T19:36:23.85289475+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"34g1mb79"}}
+{"time":"2024-10-30T19:36:23.85293445+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"34g1mb79"}}
+{"time":"2024-10-30T19:36:23.852956813+05:30","level":"ERROR","msg":"runwork: ignoring record after close","work":{"Record":{"RecordType":{"Request":{"RequestType":{"Defer":{"state":2}}}},"control":{"always_send":true}}}}
+{"time":"2024-10-30T19:36:23.855302573+05:30","level":"INFO","msg":"sender: closed","stream_id":"34g1mb79"}
+{"time":"2024-10-30T19:36:23.855331976+05:30","level":"INFO","msg":"stream: closed","id":"34g1mb79"}

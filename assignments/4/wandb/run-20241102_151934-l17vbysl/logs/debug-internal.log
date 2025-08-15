@@ -1,0 +1,17 @@
+{"time":"2024-11-02T15:19:34.407461329+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T15:19:34.407480535+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_151934-l17vbysl/logs/debug-core.log"}
+{"time":"2024-11-02T15:19:34.523081373+05:30","level":"INFO","msg":"created new stream","id":"l17vbysl"}
+{"time":"2024-11-02T15:19:34.523168773+05:30","level":"INFO","msg":"stream: started","id":"l17vbysl"}
+{"time":"2024-11-02T15:19:34.52322031+05:30","level":"INFO","msg":"sender: started","stream_id":"l17vbysl"}
+{"time":"2024-11-02T15:19:34.523222586+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"l17vbysl"}}
+{"time":"2024-11-02T15:19:34.523211687+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"l17vbysl"}}
+{"time":"2024-11-02T15:19:34.927163176+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T15:20:07.051023924+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T15:20:07.051717869+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T15:20:08.011527306+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.659893857},{"desc":"uploading config.yaml","runtime_seconds":0.340202628,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.340181545,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-11-02T15:20:08.262253017+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T15:20:09.67751181+05:30","level":"INFO","msg":"stream: closing","id":"l17vbysl"}
+{"time":"2024-11-02T15:20:09.677545756+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"l17vbysl"}}
+{"time":"2024-11-02T15:20:09.677575046+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"l17vbysl"}}
+{"time":"2024-11-02T15:20:09.677609803+05:30","level":"INFO","msg":"sender: closed","stream_id":"l17vbysl"}
+{"time":"2024-11-02T15:20:09.678455549+05:30","level":"INFO","msg":"stream: closed","id":"l17vbysl"}

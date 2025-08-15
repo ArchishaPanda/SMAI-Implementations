@@ -1,0 +1,7 @@
+Running with config: {'activation': 'tanh', 'epochs': 1000, 'layers': [10, 16, 8], 'learning_rate': 0.01, 'optimizer': 'mini_batch_gd'}
+Cost at epoch 0: 5.837339447061952
+Cost at epoch 100: 5.127131852033503
+Cost at epoch 200: 5.079763981068582
+Cost at epoch 300: 5.05607336436486
+Cost at epoch 400: 5.041601905777777
+Early stopping at epoch 499

@@ -1,0 +1,1 @@
+{"train_loss":0.029753230887036474,"epoch":20,"train_hamming_acc":0.9898015873015873,"train_exact_match_acc":0.9046825170516968,"_runtime":57.74959431,"val_loss":0.002718336851646503,"_timestamp":1.7303504558782823e+09,"_step":19,"val_exact_match_acc":0.5993333458900452,"val_hamming_acc":0.9484333333333334,"_wandb":{"runtime":57}}

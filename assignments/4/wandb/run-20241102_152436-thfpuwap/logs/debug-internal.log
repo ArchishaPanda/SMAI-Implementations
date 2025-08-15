@@ -1,0 +1,17 @@
+{"time":"2024-11-02T15:24:36.966478264+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T15:24:36.966496679+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_152436-thfpuwap/logs/debug-core.log"}
+{"time":"2024-11-02T15:24:37.082691931+05:30","level":"INFO","msg":"created new stream","id":"thfpuwap"}
+{"time":"2024-11-02T15:24:37.082800494+05:30","level":"INFO","msg":"stream: started","id":"thfpuwap"}
+{"time":"2024-11-02T15:24:37.082944467+05:30","level":"INFO","msg":"sender: started","stream_id":"thfpuwap"}
+{"time":"2024-11-02T15:24:37.082882357+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"thfpuwap"}}
+{"time":"2024-11-02T15:24:37.082852804+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"thfpuwap"}}
+{"time":"2024-11-02T15:24:37.506800772+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T15:25:39.606981631+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T15:25:39.608079798+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T15:25:40.569576865+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":0.29051612}],"total_operations":1}}
+{"time":"2024-11-02T15:25:41.523461469+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T15:25:42.905408892+05:30","level":"INFO","msg":"stream: closing","id":"thfpuwap"}
+{"time":"2024-11-02T15:25:42.905458585+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"thfpuwap"}}
+{"time":"2024-11-02T15:25:42.905528755+05:30","level":"INFO","msg":"sender: closed","stream_id":"thfpuwap"}
+{"time":"2024-11-02T15:25:42.905495972+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"thfpuwap"}}
+{"time":"2024-11-02T15:25:42.906539146+05:30","level":"INFO","msg":"stream: closed","id":"thfpuwap"}

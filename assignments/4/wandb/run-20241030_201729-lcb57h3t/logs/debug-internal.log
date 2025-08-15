@@ -1,0 +1,17 @@
+{"time":"2024-10-30T20:17:29.461171461+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T20:17:29.461198958+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_201729-lcb57h3t/logs/debug-core.log"}
+{"time":"2024-10-30T20:17:29.57735+05:30","level":"INFO","msg":"created new stream","id":"lcb57h3t"}
+{"time":"2024-10-30T20:17:29.577422827+05:30","level":"INFO","msg":"stream: started","id":"lcb57h3t"}
+{"time":"2024-10-30T20:17:29.577565733+05:30","level":"INFO","msg":"sender: started","stream_id":"lcb57h3t"}
+{"time":"2024-10-30T20:17:29.577500426+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lcb57h3t"}}
+{"time":"2024-10-30T20:17:29.5775+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lcb57h3t"}}
+{"time":"2024-10-30T20:17:29.985367442+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T20:17:30.335222789+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T20:17:30.336068497+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T20:17:31.314094091+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.333221975}],"total_operations":1}}
+{"time":"2024-10-30T20:17:32.589809582+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T20:17:33.978003607+05:30","level":"INFO","msg":"stream: closing","id":"lcb57h3t"}
+{"time":"2024-10-30T20:17:33.978037017+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lcb57h3t"}}
+{"time":"2024-10-30T20:17:33.97806467+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lcb57h3t"}}
+{"time":"2024-10-30T20:17:33.978098317+05:30","level":"INFO","msg":"sender: closed","stream_id":"lcb57h3t"}
+{"time":"2024-10-30T20:17:33.978763149+05:30","level":"INFO","msg":"stream: closed","id":"lcb57h3t"}

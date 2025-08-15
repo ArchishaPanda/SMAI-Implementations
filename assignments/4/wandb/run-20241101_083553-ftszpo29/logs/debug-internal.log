@@ -1,0 +1,17 @@
+{"time":"2024-11-01T08:35:53.109483746+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T08:35:53.109512216+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_083553-ftszpo29/logs/debug-core.log"}
+{"time":"2024-11-01T08:35:53.225695022+05:30","level":"INFO","msg":"created new stream","id":"ftszpo29"}
+{"time":"2024-11-01T08:35:53.225783169+05:30","level":"INFO","msg":"stream: started","id":"ftszpo29"}
+{"time":"2024-11-01T08:35:53.225831117+05:30","level":"INFO","msg":"sender: started","stream_id":"ftszpo29"}
+{"time":"2024-11-01T08:35:53.225805169+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ftszpo29"}}
+{"time":"2024-11-01T08:35:53.225897918+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ftszpo29"}}
+{"time":"2024-11-01T08:35:53.647669234+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T08:36:22.664271415+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T08:36:22.665664449+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T08:36:23.664822596+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.692826929},{"desc":"uploading wandb-summary.json","runtime_seconds":0.672285525,"progress":"320B/320B"},{"desc":"uploading output.log","runtime_seconds":0.366625495,"progress":"125B/125B"},{"desc":"uploading config.yaml","runtime_seconds":0.366610318,"progress":"703B/703B"}],"total_operations":4}}
+{"time":"2024-11-01T08:36:24.605538047+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T08:36:26.590757367+05:30","level":"INFO","msg":"stream: closing","id":"ftszpo29"}
+{"time":"2024-11-01T08:36:26.59081367+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ftszpo29"}}
+{"time":"2024-11-01T08:36:26.590845987+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ftszpo29"}}
+{"time":"2024-11-01T08:36:26.590870413+05:30","level":"INFO","msg":"sender: closed","stream_id":"ftszpo29"}
+{"time":"2024-11-01T08:36:26.59181273+05:30","level":"INFO","msg":"stream: closed","id":"ftszpo29"}

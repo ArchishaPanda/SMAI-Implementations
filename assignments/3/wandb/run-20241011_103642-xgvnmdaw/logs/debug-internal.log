@@ -1,0 +1,18 @@
+{"time":"2024-10-11T10:36:42.81900253+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T10:36:42.819012762+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_103642-xgvnmdaw/logs/debug-core.log"}
+{"time":"2024-10-11T10:36:42.831961356+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T10:36:42.834135221+05:30","level":"INFO","msg":"created new stream","id":"xgvnmdaw"}
+{"time":"2024-10-11T10:36:42.834149316+05:30","level":"INFO","msg":"stream: started","id":"xgvnmdaw"}
+{"time":"2024-10-11T10:36:42.834182891+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"xgvnmdaw"}}
+{"time":"2024-10-11T10:36:42.834209398+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"xgvnmdaw"}}
+{"time":"2024-10-11T10:36:42.834242832+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"xgvnmdaw"}}
+{"time":"2024-10-11T10:36:43.334747736+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T10:36:43.335082457+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T10:36:45.20788608+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T10:36:45.208034029+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T10:36:46.904912365+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T10:36:48.292934594+05:30","level":"INFO","msg":"stream: closing","id":"xgvnmdaw"}
+{"time":"2024-10-11T10:36:48.292948289+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"xgvnmdaw"}}
+{"time":"2024-10-11T10:36:48.29296057+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"xgvnmdaw"}}
+{"time":"2024-10-11T10:36:48.293012901+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"xgvnmdaw"}}
+{"time":"2024-10-11T10:36:48.293036098+05:30","level":"INFO","msg":"stream: closed","id":"xgvnmdaw"}

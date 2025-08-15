@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:13:16.617882832+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:13:16.61790046+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_091316-ny6altwh/logs/debug-core.log"}
+{"time":"2024-10-31T09:13:16.732919326+05:30","level":"INFO","msg":"created new stream","id":"ny6altwh"}
+{"time":"2024-10-31T09:13:16.732990222+05:30","level":"INFO","msg":"stream: started","id":"ny6altwh"}
+{"time":"2024-10-31T09:13:16.733084652+05:30","level":"INFO","msg":"sender: started","stream_id":"ny6altwh"}
+{"time":"2024-10-31T09:13:16.733024872+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ny6altwh"}}
+{"time":"2024-10-31T09:13:16.733021766+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ny6altwh"}}
+{"time":"2024-10-31T09:13:17.215568135+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:13:45.870659864+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:13:45.871858704+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:13:46.871202728+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.714267662},{"desc":"uploading config.yaml","runtime_seconds":0.391385689,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-10-31T09:13:47.110869147+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:13:48.492268741+05:30","level":"INFO","msg":"stream: closing","id":"ny6altwh"}
+{"time":"2024-10-31T09:13:48.492303103+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ny6altwh"}}
+{"time":"2024-10-31T09:13:48.492341021+05:30","level":"INFO","msg":"sender: closed","stream_id":"ny6altwh"}
+{"time":"2024-10-31T09:13:48.492331407+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ny6altwh"}}
+{"time":"2024-10-31T09:13:48.492987247+05:30","level":"INFO","msg":"stream: closed","id":"ny6altwh"}

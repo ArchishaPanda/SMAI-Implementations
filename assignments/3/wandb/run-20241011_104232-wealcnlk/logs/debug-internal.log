@@ -1,0 +1,18 @@
+{"time":"2024-10-11T10:42:32.700827823+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T10:42:32.700839489+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_104232-wealcnlk/logs/debug-core.log"}
+{"time":"2024-10-11T10:42:32.70894099+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T10:42:32.711061932+05:30","level":"INFO","msg":"created new stream","id":"wealcnlk"}
+{"time":"2024-10-11T10:42:32.71107224+05:30","level":"INFO","msg":"stream: started","id":"wealcnlk"}
+{"time":"2024-10-11T10:42:32.711078487+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"wealcnlk"}}
+{"time":"2024-10-11T10:42:32.711095376+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"wealcnlk"}}
+{"time":"2024-10-11T10:42:32.711083739+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"wealcnlk"}}
+{"time":"2024-10-11T10:42:33.072743081+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T10:42:33.073372836+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T10:42:33.398333584+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T10:42:33.398362165+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T10:42:35.204549683+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T10:42:36.560149688+05:30","level":"INFO","msg":"stream: closing","id":"wealcnlk"}
+{"time":"2024-10-11T10:42:36.560166083+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"wealcnlk"}}
+{"time":"2024-10-11T10:42:36.560186446+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"wealcnlk"}}
+{"time":"2024-10-11T10:42:36.560230216+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"wealcnlk"}}
+{"time":"2024-10-11T10:42:36.560254925+05:30","level":"INFO","msg":"stream: closed","id":"wealcnlk"}

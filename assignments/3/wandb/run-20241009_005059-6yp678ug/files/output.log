@@ -1,0 +1,20 @@
+Validation cost at epoch 0: 33.89024382010214
+Cost at epoch 0: 33.884597304405375
+Validation cost at epoch 100: 21.51890565553531
+Cost at epoch 100: 25.952010974524303
+Validation cost at epoch 200: 19.19628983384954
+Cost at epoch 200: 22.6875929438673
+Validation cost at epoch 300: 18.913516885632504
+Cost at epoch 300: 21.438983828720314
+Validation cost at epoch 400: 18.8142902751809
+Cost at epoch 400: 20.84062769507836
+Validation cost at epoch 500: 18.705553658257077
+Cost at epoch 500: 20.470522989992453
+Validation cost at epoch 600: 18.59633256549996
+Cost at epoch 600: 20.201526912368593
+Validation cost at epoch 700: 18.507288880143886
+Cost at epoch 700: 19.984721159600422
+Validation cost at epoch 800: 18.445972160377043
+Cost at epoch 800: 19.800513674145787
+Validation cost at epoch 900: 18.409837239708754
+Cost at epoch 900: 19.640609853261036

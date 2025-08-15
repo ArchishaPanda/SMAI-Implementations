@@ -1,0 +1,18 @@
+{"time":"2024-10-09T02:08:38.508362342+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T02:08:38.508374311+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_020838-hplgjjci/logs/debug-core.log"}
+{"time":"2024-10-09T02:08:38.508470283+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T02:08:38.510393694+05:30","level":"INFO","msg":"created new stream","id":"hplgjjci"}
+{"time":"2024-10-09T02:08:38.510411147+05:30","level":"INFO","msg":"stream: started","id":"hplgjjci"}
+{"time":"2024-10-09T02:08:38.510429807+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hplgjjci"}}
+{"time":"2024-10-09T02:08:38.510453007+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hplgjjci"}}
+{"time":"2024-10-09T02:08:38.510459042+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hplgjjci"}}
+{"time":"2024-10-09T02:08:38.869420915+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T02:08:38.869619388+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T02:08:40.024886317+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T02:08:40.024915722+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T02:08:41.915580942+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T02:08:43.261739307+05:30","level":"INFO","msg":"stream: closing","id":"hplgjjci"}
+{"time":"2024-10-09T02:08:43.261768517+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hplgjjci"}}
+{"time":"2024-10-09T02:08:43.261793438+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hplgjjci"}}
+{"time":"2024-10-09T02:08:43.261881069+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hplgjjci"}}
+{"time":"2024-10-09T02:08:43.261897236+05:30","level":"INFO","msg":"stream: closed","id":"hplgjjci"}

@@ -1,0 +1,3 @@
+Running with config: {'layers': [10, 64, 32, 8], 'learning_rate': 0.1, 'epochs': 100, 'batch_size': 32, 'activation': 'sigmoid', 'optimizer': 'sgd'}
+Validation cost at epoch 0: 124.52568501588905
+Early stopping at epoch 68

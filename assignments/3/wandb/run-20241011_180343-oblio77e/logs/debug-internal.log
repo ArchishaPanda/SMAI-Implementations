@@ -1,0 +1,18 @@
+{"time":"2024-10-11T18:03:43.5017661+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T18:03:43.50178092+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_180343-oblio77e/logs/debug-core.log"}
+{"time":"2024-10-11T18:03:43.509582647+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T18:03:43.513482828+05:30","level":"INFO","msg":"created new stream","id":"oblio77e"}
+{"time":"2024-10-11T18:03:43.513513739+05:30","level":"INFO","msg":"stream: started","id":"oblio77e"}
+{"time":"2024-10-11T18:03:43.513540772+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"oblio77e"}}
+{"time":"2024-10-11T18:03:43.513564404+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"oblio77e"}}
+{"time":"2024-10-11T18:03:43.513583707+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"oblio77e"}}
+{"time":"2024-10-11T18:03:43.862371866+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T18:03:43.863692284+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T18:03:47.842668234+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T18:03:47.842716231+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T18:03:49.217970173+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T18:03:50.564373453+05:30","level":"INFO","msg":"stream: closing","id":"oblio77e"}
+{"time":"2024-10-11T18:03:50.564392652+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"oblio77e"}}
+{"time":"2024-10-11T18:03:50.564417612+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"oblio77e"}}
+{"time":"2024-10-11T18:03:50.564454238+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"oblio77e"}}
+{"time":"2024-10-11T18:03:50.564480823+05:30","level":"INFO","msg":"stream: closed","id":"oblio77e"}

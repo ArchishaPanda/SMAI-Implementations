@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:03:23.474189642+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:03:23.474201952+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_170323-crcn41jb/logs/debug-core.log"}
+{"time":"2024-10-11T17:03:23.488839101+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:03:23.491729959+05:30","level":"INFO","msg":"created new stream","id":"crcn41jb"}
+{"time":"2024-10-11T17:03:23.49174822+05:30","level":"INFO","msg":"stream: started","id":"crcn41jb"}
+{"time":"2024-10-11T17:03:23.491783556+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"crcn41jb"}}
+{"time":"2024-10-11T17:03:23.491806848+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"crcn41jb"}}
+{"time":"2024-10-11T17:03:23.491845596+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"crcn41jb"}}
+{"time":"2024-10-11T17:03:23.880373662+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:03:23.882155+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:03:35.173666586+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:03:35.173778131+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:03:39.644366341+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:03:42.928485965+05:30","level":"INFO","msg":"stream: closing","id":"crcn41jb"}
+{"time":"2024-10-11T17:03:42.928498011+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"crcn41jb"}}
+{"time":"2024-10-11T17:03:42.928516036+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"crcn41jb"}}
+{"time":"2024-10-11T17:03:42.9285558+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"crcn41jb"}}
+{"time":"2024-10-11T17:03:42.928559595+05:30","level":"INFO","msg":"stream: closed","id":"crcn41jb"}

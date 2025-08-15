@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:29:40.22096087+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:29:40.220986285+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_102940-ziey2ohq/logs/debug-core.log"}
+{"time":"2024-10-31T10:29:40.336836528+05:30","level":"INFO","msg":"created new stream","id":"ziey2ohq"}
+{"time":"2024-10-31T10:29:40.336924451+05:30","level":"INFO","msg":"stream: started","id":"ziey2ohq"}
+{"time":"2024-10-31T10:29:40.336981534+05:30","level":"INFO","msg":"sender: started","stream_id":"ziey2ohq"}
+{"time":"2024-10-31T10:29:40.336959941+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ziey2ohq"}}
+{"time":"2024-10-31T10:29:40.337027947+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ziey2ohq"}}
+{"time":"2024-10-31T10:29:40.745126466+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:30:09.374153493+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:30:09.375348485+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:30:10.37471951+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.715690787},{"desc":"uploading config.yaml","runtime_seconds":0.393335355,"progress":"703B/703B"}],"total_operations":2}}
+{"time":"2024-10-31T10:30:10.565129471+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:30:11.982747094+05:30","level":"INFO","msg":"stream: closing","id":"ziey2ohq"}
+{"time":"2024-10-31T10:30:11.98280962+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ziey2ohq"}}
+{"time":"2024-10-31T10:30:11.982837993+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ziey2ohq"}}
+{"time":"2024-10-31T10:30:11.982861257+05:30","level":"INFO","msg":"sender: closed","stream_id":"ziey2ohq"}
+{"time":"2024-10-31T10:30:11.983665008+05:30","level":"INFO","msg":"stream: closed","id":"ziey2ohq"}

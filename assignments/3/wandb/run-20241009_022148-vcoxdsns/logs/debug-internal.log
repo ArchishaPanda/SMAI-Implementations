@@ -1,0 +1,18 @@
+{"time":"2024-10-09T02:21:48.454484584+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T02:21:48.454490313+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_022148-vcoxdsns/logs/debug-core.log"}
+{"time":"2024-10-09T02:21:48.454552153+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T02:21:48.455911795+05:30","level":"INFO","msg":"created new stream","id":"vcoxdsns"}
+{"time":"2024-10-09T02:21:48.455921731+05:30","level":"INFO","msg":"stream: started","id":"vcoxdsns"}
+{"time":"2024-10-09T02:21:48.455936601+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vcoxdsns"}}
+{"time":"2024-10-09T02:21:48.455953046+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vcoxdsns"}}
+{"time":"2024-10-09T02:21:48.45596527+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vcoxdsns"}}
+{"time":"2024-10-09T02:21:48.817432438+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T02:21:48.817665228+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T02:21:59.02649332+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T02:21:59.026626667+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T02:22:00.898458344+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T02:22:02.294345734+05:30","level":"INFO","msg":"stream: closing","id":"vcoxdsns"}
+{"time":"2024-10-09T02:22:02.294355512+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vcoxdsns"}}
+{"time":"2024-10-09T02:22:02.294367952+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vcoxdsns"}}
+{"time":"2024-10-09T02:22:02.294406041+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"vcoxdsns"}}
+{"time":"2024-10-09T02:22:02.294446625+05:30","level":"INFO","msg":"stream: closed","id":"vcoxdsns"}

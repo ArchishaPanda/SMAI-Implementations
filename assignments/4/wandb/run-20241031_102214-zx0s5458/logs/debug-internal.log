@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:22:14.587108484+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:22:14.587130345+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_102214-zx0s5458/logs/debug-core.log"}
+{"time":"2024-10-31T10:22:14.703280401+05:30","level":"INFO","msg":"created new stream","id":"zx0s5458"}
+{"time":"2024-10-31T10:22:14.703338696+05:30","level":"INFO","msg":"stream: started","id":"zx0s5458"}
+{"time":"2024-10-31T10:22:14.703394761+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zx0s5458"}}
+{"time":"2024-10-31T10:22:14.703462097+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zx0s5458"}}
+{"time":"2024-10-31T10:22:14.703516904+05:30","level":"INFO","msg":"sender: started","stream_id":"zx0s5458"}
+{"time":"2024-10-31T10:22:15.112064595+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:23:12.116986844+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:23:12.118016854+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:23:13.11768293+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.695449052},{"desc":"uploading config.yaml","runtime_seconds":0.369829207,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-10-31T10:23:13.347573289+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:23:14.71034501+05:30","level":"INFO","msg":"stream: closing","id":"zx0s5458"}
+{"time":"2024-10-31T10:23:14.71037884+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zx0s5458"}}
+{"time":"2024-10-31T10:23:14.710403917+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zx0s5458"}}
+{"time":"2024-10-31T10:23:14.710437499+05:30","level":"INFO","msg":"sender: closed","stream_id":"zx0s5458"}
+{"time":"2024-10-31T10:23:14.711580921+05:30","level":"INFO","msg":"stream: closed","id":"zx0s5458"}

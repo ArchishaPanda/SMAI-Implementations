@@ -1,0 +1,454 @@
+2024-10-31 09:45:52,825 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:45:52,825 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:45:52,825 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:45:52,825 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:45:52,825 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': 'c2qfpr9c', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-c2qfpr9c.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:45:52,825 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:45:52,826 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:45:52,826 INFO    Thread-133 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:45:52,826 INFO    Thread-133 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094552-c2qfpr9c/logs/debug.log
+2024-10-31 09:45:52,826 INFO    Thread-133 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094552-c2qfpr9c/logs/debug-internal.log
+2024-10-31 09:45:52,826 INFO    Thread-133 (_run_job):25193 [wandb_init.py:_jupyter_setup():480] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x7fa3787fb7a0>
+2024-10-31 09:45:52,826 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:45:52,826 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 2, 'optimizer': 'adam'}
+config: {}
+2024-10-31 09:45:52,827 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:45:52,827 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:45:52,838 INFO    Thread-133 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:45:52,850 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:45:52,867 INFO    Thread-133 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 2, 'optimizer': 'adam'}
+2024-10-31 09:45:52,868 INFO    Thread-133 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:45:52,889 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:45:52,898 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:45:53,376 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:45:53,698 INFO    Thread-133 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:45:53,699 INFO    Thread-133 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:45:53,700 INFO    Thread-133 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:45:53,700 INFO    Thread-133 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:45:53,701 INFO    Thread-133 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:45:54,796 INFO    Thread-89 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:46:00,980 ERROR   Thread-89 (_run_job):25193 [wandb_init.py:init():1266] error in wandb.init()
+Traceback (most recent call last):
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_init.py", line 1256, in init
+    return wi.init()
+           ^^^^^^^^^
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_init.py", line 910, in init
+    run._on_start()
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 2491, in _on_start
+    self._header(settings=self._settings, printer=self._printer)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 3750, in _header
+    Run._header_wandb_version_info(settings=settings, printer=printer)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 3764, in _header_wandb_version_info
+    printer.display(f"Tracking run with wandb version {wandb.__version__}")
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/lib/printer.py", line 401, in display
+    self._display_fn_mapping(level)(text)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/lib/ipython.py", line 81, in display_html
+    return display(HTML(html))
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/IPython/core/display_functions.py", line 305, in display
+    publish_display_data(data=format_dict, metadata=md_dict, **kwargs)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/IPython/core/display_functions.py", line 93, in publish_display_data
+    display_pub.publish(
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_init.py", line 491, in publish
+    ipython.display_pub._orig_publish(data, metadata=metadata, **kwargs)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/zmqshell.py", line 103, in publish
+    self._flush_streams()
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/zmqshell.py", line 66, in _flush_streams
+    sys.stdout.flush()
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/iostream.py", line 604, in flush
+    self.pub_thread.schedule(self._flush)
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/ipykernel/iostream.py", line 267, in schedule
+    self._event_pipe.send(b"")
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/zmq/sugar/socket.py", line 696, in send
+    return super().send(data, flags=flags, copy=copy, track=track)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "zmq/backend/cython/socket.pyx", line 742, in zmq.backend.cython.socket.Socket.send
+  File "zmq/backend/cython/socket.pyx", line 783, in zmq.backend.cython.socket.Socket.send
+  File "zmq/backend/cython/socket.pyx", line 138, in zmq.backend.cython.socket._check_closed
+zmq.error.ZMQError: Socket operation on non-socket
+2024-10-31 09:46:01,144 INFO    Thread-89 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/2ifdlidn
+2024-10-31 09:46:01,145 INFO    Thread-89 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 1
+2024-10-31 09:46:01,145 INFO    Thread-89 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:46:01,145 INFO    Thread-89 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:46:02,662 INFO    Thread-133 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/2ifdlidn
+2024-10-31 09:46:02,665 ERROR   MainThread:25193 [pyagent.py:_run_jobs_from_queue():234] Run c2qfpr9c errored:
+Traceback (most recent call last):
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/agents/pyagent.py", line 306, in _run_job
+    self._function()
+  File "/tmp/ipykernel_25193/4018156133.py", line 123, in train_model
+    wandb.log({
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 452, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home2/archisha.panda/miniconda3/lib/python3.12/site-packages/wandb/sdk/wandb_run.py", line 413, in wrapper_fn
+    raise errors.UsageError(resolved_message)
+wandb.errors.errors.UsageError: Run (2ifdlidn) is finished. The call to `log` will be ignored. Please make sure that you are using an active run.
+
+2024-10-31 09:46:05,050 INFO    Thread-89 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:46:05,051 INFO    Thread-89 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:46:05,060 INFO    Thread-89 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:46:12,677 WARNING MsgRouterThr:25193 [router.py:message_loop():77] message_loop has been closed
+2024-10-31 09:46:15,537 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:46:15,537 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:46:15,537 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:46:15,537 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:46:15,537 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': '7gn43mum', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-7gn43mum.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:46:15,537 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:46:15,537 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:46:15,538 INFO    Thread-138 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:46:15,538 INFO    Thread-138 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094615-7gn43mum/logs/debug.log
+2024-10-31 09:46:15,538 INFO    Thread-138 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094615-7gn43mum/logs/debug-internal.log
+2024-10-31 09:46:15,538 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:46:15,538 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 2, 'optimizer': 'sgd'}
+config: {}
+2024-10-31 09:46:15,538 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:46:15,538 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:46:15,550 INFO    Thread-138 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:46:15,551 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:46:15,573 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 2, 'optimizer': 'sgd'}
+2024-10-31 09:46:15,578 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:46:15,597 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:46:15,613 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:46:16,070 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:46:16,452 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:46:16,453 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:46:16,454 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:46:16,455 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:46:16,456 INFO    Thread-138 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:47:13,483 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/7gn43mum
+2024-10-31 09:47:13,484 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:47:13,485 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:47:13,485 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:47:16,540 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:47:16,541 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:47:16,560 INFO    Thread-138 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:47:27,437 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:47:27,438 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:47:27,438 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:47:27,438 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:47:27,438 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': '5cpmujce', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-5cpmujce.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:47:27,438 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:47:27,438 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:47:27,438 INFO    Thread-141 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:47:27,439 INFO    Thread-141 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094727-5cpmujce/logs/debug.log
+2024-10-31 09:47:27,439 INFO    Thread-141 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094727-5cpmujce/logs/debug-internal.log
+2024-10-31 09:47:27,439 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:47:27,439 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 3, 'optimizer': 'adam'}
+config: {}
+2024-10-31 09:47:27,439 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:47:27,439 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:47:27,450 INFO    Thread-141 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:47:27,451 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:47:27,473 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 3, 'optimizer': 'adam'}
+2024-10-31 09:47:27,480 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:47:27,493 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:47:27,509 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:47:27,983 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:47:28,356 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:47:28,357 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:47:28,357 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:47:28,357 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:47:28,359 INFO    Thread-141 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:48:25,724 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/5cpmujce
+2024-10-31 09:48:25,725 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:48:25,726 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:48:25,726 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:48:28,301 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:48:28,302 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:48:28,321 INFO    Thread-141 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:48:31,764 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:48:31,764 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:48:31,764 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:48:31,764 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:48:31,764 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': 'mj4vkvzb', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-mj4vkvzb.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:48:31,765 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:48:31,765 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:48:31,765 INFO    Thread-144 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:48:31,765 INFO    Thread-144 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094831-mj4vkvzb/logs/debug.log
+2024-10-31 09:48:31,765 INFO    Thread-144 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094831-mj4vkvzb/logs/debug-internal.log
+2024-10-31 09:48:31,765 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:48:31,766 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 3, 'optimizer': 'sgd'}
+config: {}
+2024-10-31 09:48:31,766 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:48:31,766 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:48:31,778 INFO    Thread-144 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:48:31,779 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:48:31,800 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 3, 'optimizer': 'sgd'}
+2024-10-31 09:48:31,807 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:48:31,827 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:48:31,845 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:48:32,343 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:48:32,694 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:48:32,695 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:48:32,695 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:48:32,696 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:48:32,698 INFO    Thread-144 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:49:29,931 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/mj4vkvzb
+2024-10-31 09:49:29,932 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:49:29,933 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:49:29,934 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:49:32,559 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:49:32,560 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:49:32,579 INFO    Thread-144 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:49:35,254 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': '77ewnojv', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-77ewnojv.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094935-77ewnojv/logs/debug.log
+2024-10-31 09:49:35,255 INFO    Thread-147 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094935-77ewnojv/logs/debug-internal.log
+2024-10-31 09:49:35,256 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:49:35,256 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 1, 'optimizer': 'adam'}
+config: {}
+2024-10-31 09:49:35,256 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:49:35,256 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:49:35,269 INFO    Thread-147 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:49:35,269 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:49:35,291 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 1, 'optimizer': 'adam'}
+2024-10-31 09:49:35,297 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:49:35,318 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:49:35,336 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:49:36,504 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:49:36,842 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:49:36,843 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:49:36,844 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:49:36,844 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:49:36,845 INFO    Thread-147 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:50:34,174 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/77ewnojv
+2024-10-31 09:50:34,176 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:50:34,177 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:50:34,177 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:50:36,757 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:50:36,758 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:50:36,779 INFO    Thread-147 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': 'mfi2k6fa', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-mfi2k6fa.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:50:39,368 INFO    Thread-150 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:50:39,369 INFO    Thread-150 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095039-mfi2k6fa/logs/debug.log
+2024-10-31 09:50:39,369 INFO    Thread-150 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095039-mfi2k6fa/logs/debug-internal.log
+2024-10-31 09:50:39,369 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:50:39,369 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 1, 'optimizer': 'sgd'}
+config: {}
+2024-10-31 09:50:39,370 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:50:39,370 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:50:39,382 INFO    Thread-150 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:50:39,382 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:50:39,405 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 1, 'optimizer': 'sgd'}
+2024-10-31 09:50:39,411 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:50:39,431 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:50:39,449 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:50:39,918 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:50:40,308 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:50:40,309 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:50:40,309 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:50:40,310 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:50:40,311 INFO    Thread-150 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:51:38,219 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/mfi2k6fa
+2024-10-31 09:51:38,220 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:51:38,221 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:51:38,221 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:51:40,834 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:51:40,835 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:51:40,855 INFO    Thread-150 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:51:42,979 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:51:42,979 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:51:42,979 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:51:42,979 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:51:42,979 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': 'c8hbnnao', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-c8hbnnao.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:51:42,979 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095142-c8hbnnao/logs/debug.log
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095142-c8hbnnao/logs/debug-internal.log
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 2, 'optimizer': 'adam'}
+config: {}
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:51:42,980 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:51:42,992 INFO    Thread-153 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:51:42,993 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:51:43,015 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 2, 'optimizer': 'adam'}
+2024-10-31 09:51:43,020 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:51:43,035 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:51:43,052 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:51:43,708 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:51:44,095 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:51:44,096 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:51:44,097 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:51:44,097 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:51:44,099 INFO    Thread-153 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:52:41,562 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/c8hbnnao
+2024-10-31 09:52:41,563 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:52:41,564 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:52:41,564 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:52:44,868 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:52:44,869 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:52:44,889 INFO    Thread-153 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:52:46,497 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': 'gnr9amuj', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-aytxmy5k/config-gnr9amuj.yaml', 'sweep_id': 'aytxmy5k'}
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:52:46,498 INFO    Thread-156 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095246-gnr9amuj/logs/debug.log
+2024-10-31 09:52:46,499 INFO    Thread-156 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095246-gnr9amuj/logs/debug-internal.log
+2024-10-31 09:52:46,499 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:52:46,499 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 2, 'optimizer': 'sgd'}
+config: {}
+2024-10-31 09:52:46,499 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:52:46,499 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:52:46,512 INFO    Thread-156 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:52:46,512 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:52:46,532 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 2, 'optimizer': 'sgd'}
+2024-10-31 09:52:46,539 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:52:46,561 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:52:46,578 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:52:47,031 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:52:47,402 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:52:47,403 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:52:47,403 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:52:47,404 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:52:47,406 INFO    Thread-156 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:53:27,787 INFO    MainThread:25193 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2024-10-31 09:53:27,788 INFO    MainThread:25193 [wandb_init.py:_pause_backend():445] pausing backend
+2024-10-31 09:53:45,035 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/gnr9amuj
+2024-10-31 09:53:45,037 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:53:45,037 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:53:45,037 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:53:47,749 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:53:47,750 INFO    Thread-156 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:54:35,420 INFO    MainThread:25193 [wandb_init.py:_resume_backend():450] resuming backend
+2024-10-31 09:54:35,484 INFO    MainThread:25193 [wandb_settings.py:_apply_login():1972] Applying login settings: {}
+2024-10-31 09:54:36,001 INFO    MainThread:25193 [wandb_settings.py:_apply_login():1972] Applying login settings: {}
+2024-10-31 09:54:36,004 INFO    MainThread:25193 [pyagent.py:run():322] Starting sweep agent: entity=None, project=None, count=None
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'sweep_id': 't44an1c4', 'run_id': '3iyhi9yi', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-t44an1c4/config-3iyhi9yi.yaml'}
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:54:37,660 INFO    Thread-160 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:54:37,661 INFO    Thread-160 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095437-3iyhi9yi/logs/debug.log
+2024-10-31 09:54:37,661 INFO    Thread-160 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095437-3iyhi9yi/logs/debug-internal.log
+2024-10-31 09:54:37,661 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:54:37,661 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 10, 'learning_rate': 0.0001, 'num_conv_layers': 1, 'optimizer': 'adam'}
+config: {}
+2024-10-31 09:54:37,661 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:54:37,661 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:54:37,672 INFO    Thread-160 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:54:37,673 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:54:37,693 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 10, 'learning_rate': 0.0001, 'num_conv_layers': 1, 'optimizer': 'adam'}
+2024-10-31 09:54:37,698 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:54:37,717 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:54:37,736 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:54:38,181 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:54:38,597 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:54:38,598 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:54:38,598 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:54:38,599 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:54:38,601 INFO    Thread-160 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:55:07,323 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/3iyhi9yi
+2024-10-31 09:55:07,325 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:55:07,326 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:55:07,326 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:55:10,682 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:55:10,683 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:55:10,702 INFO    Thread-160 (_run_job):25193 [wandb_run.py:_footer_sync_info():3934] logging synced files
+2024-10-31 09:55:14,806 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:55:14,806 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:55:14,807 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:55:14,807 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:55:14,807 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'run_id': '1b00v36v', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-t44an1c4/config-1b00v36v.yaml', 'sweep_id': 't44an1c4'}
+2024-10-31 09:55:14,807 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:55:14,807 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:55:14,807 INFO    Thread-163 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:55:14,807 INFO    Thread-163 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095514-1b00v36v/logs/debug.log
+2024-10-31 09:55:14,808 INFO    Thread-163 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095514-1b00v36v/logs/debug-internal.log
+2024-10-31 09:55:14,808 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:55:14,808 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 10, 'learning_rate': 0.0001, 'num_conv_layers': 1, 'optimizer': 'sgd'}
+config: {}
+2024-10-31 09:55:14,808 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:55:14,809 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:55:14,821 INFO    Thread-163 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:55:14,821 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:55:14,842 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 10, 'learning_rate': 0.0001, 'num_conv_layers': 1, 'optimizer': 'sgd'}
+2024-10-31 09:55:14,847 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:55:14,863 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:55:14,876 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:55:15,428 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:55:15,759 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:55:15,760 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:55:15,760 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:55:15,761 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:55:15,763 INFO    Thread-163 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:55:41,028 INFO    MainThread:25193 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2024-10-31 09:55:41,030 INFO    MainThread:25193 [wandb_init.py:_pause_backend():445] pausing backend
+2024-10-31 09:55:44,730 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/1b00v36v
+2024-10-31 09:55:44,731 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:55:44,731 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:55:44,731 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:55:47,985 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:55:47,986 INFO    Thread-163 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:55:48,620 INFO    MainThread:25193 [wandb_init.py:_resume_backend():450] resuming backend
+2024-10-31 09:55:48,683 INFO    MainThread:25193 [wandb_settings.py:_apply_login():1972] Applying login settings: {}
+2024-10-31 09:55:49,269 INFO    MainThread:25193 [wandb_settings.py:_apply_login():1972] Applying login settings: {}
+2024-10-31 09:55:49,274 INFO    MainThread:25193 [pyagent.py:run():322] Starting sweep agent: entity=None, project=None, count=None
+2024-10-31 09:55:50,937 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Current SDK version is 0.18.5
+2024-10-31 09:55:50,937 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Configure stats pid to 25193
+2024-10-31 09:55:50,937 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/.config/wandb/settings
+2024-10-31 09:55:50,937 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/settings
+2024-10-31 09:55:50,938 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'CNN_Multi_Label_Classification', 'entity': 'panda-archisha-iiit-hyderabad', 'root_dir': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4', 'sweep_id': 'vp51uja9', 'run_id': 'yeysnks4', 'sweep_param_path': '/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/sweep-vp51uja9/config-yeysnks4.yaml'}
+2024-10-31 09:55:50,938 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-31 09:55:50,938 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program': '<python with no main file>'}
+2024-10-31 09:55:50,938 INFO    Thread-167 (_run_job):25193 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-31 09:55:50,938 INFO    Thread-167 (_run_job):25193 [wandb_init.py:_log_setup():534] Logging user logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095550-yeysnks4/logs/debug.log
+2024-10-31 09:55:50,938 INFO    Thread-167 (_run_job):25193 [wandb_init.py:_log_setup():535] Logging internal logs to /home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095550-yeysnks4/logs/debug-internal.log
+2024-10-31 09:55:50,939 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():621] calling init triggers
+2024-10-31 09:55:50,939 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():628] wandb.init called with sweep_config: {'dropout_rate': 0.2, 'epochs': 10, 'learning_rate': 0.0001, 'num_conv_layers': 1, 'optimizer': 'adam'}
+config: {}
+2024-10-31 09:55:50,939 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():671] starting backend
+2024-10-31 09:55:50,939 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():675] sending inform_init request
+2024-10-31 09:55:50,952 INFO    Thread-167 (_run_job):25193 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-31 09:55:50,952 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():688] backend started and connected
+2024-10-31 09:55:50,974 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_config_callback():1390] config_cb None None {'dropout_rate': 0.2, 'epochs': 10, 'learning_rate': 0.0001, 'num_conv_layers': 1, 'optimizer': 'adam'}
+2024-10-31 09:55:50,979 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_label_probe_notebook():1342] probe notebook
+2024-10-31 09:55:50,998 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():783] updated telemetry
+2024-10-31 09:55:51,015 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():816] communicating run to backend with 90.0 second timeout
+2024-10-31 09:55:51,482 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():867] starting run threads in backend
+2024-10-31 09:55:51,873 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_console_start():2463] atexit reg
+2024-10-31 09:55:51,875 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_redirect():2311] redirect: wrap_raw
+2024-10-31 09:55:51,875 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_redirect():2376] Wrapping output streams.
+2024-10-31 09:55:51,875 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_redirect():2401] Redirects installed.
+2024-10-31 09:55:51,876 INFO    Thread-167 (_run_job):25193 [wandb_init.py:init():911] run started, returning control to user process
+2024-10-31 09:56:00,500 INFO    MainThread:25193 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2024-10-31 09:56:00,502 INFO    MainThread:25193 [wandb_init.py:_pause_backend():445] pausing backend
+2024-10-31 09:56:20,701 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_finish():2158] finishing run panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/yeysnks4
+2024-10-31 09:56:20,703 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_atexit_cleanup():2426] got exitcode: 0
+2024-10-31 09:56:20,704 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_restore():2408] restore
+2024-10-31 09:56:20,704 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_restore():2414] restore done
+2024-10-31 09:56:24,469 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():3975] rendering history
+2024-10-31 09:56:24,470 INFO    Thread-167 (_run_job):25193 [wandb_run.py:_footer_history_summary_info():4007] rendering summary
+2024-10-31 09:57:17,096 INFO    MainThread:25193 [wandb_init.py:_resume_backend():450] resuming backend
+2024-10-31 09:57:17,159 INFO    MainThread:25193 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2024-10-31 09:57:17,159 INFO    MainThread:25193 [wandb_init.py:_pause_backend():445] pausing backend
+2024-10-31 09:58:26,457 INFO    MainThread:25193 [wandb_init.py:_resume_backend():450] resuming backend
+2024-10-31 09:58:26,519 INFO    MainThread:25193 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2024-10-31 09:58:26,520 INFO    MainThread:25193 [wandb_init.py:_pause_backend():445] pausing backend
+2024-10-31 09:59:15,386 INFO    MainThread:25193 [wandb_init.py:_resume_backend():450] resuming backend
+2024-10-31 09:59:15,449 INFO    MainThread:25193 [wandb_settings.py:_apply_login():1972] Applying login settings: {}
+2024-10-31 09:59:15,453 INFO    MainThread:25193 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2024-10-31 09:59:15,453 INFO    MainThread:25193 [wandb_init.py:_pause_backend():445] pausing backend
+2024-10-31 10:00:06,863 INFO    MainThread:25193 [wandb_init.py:_resume_backend():450] resuming backend
+2024-10-31 10:00:06,920 INFO    MainThread:25193 [jupyter.py:save_ipynb():387] not saving jupyter notebook
+2024-10-31 10:00:06,921 INFO    MainThread:25193 [wandb_init.py:_pause_backend():445] pausing backend

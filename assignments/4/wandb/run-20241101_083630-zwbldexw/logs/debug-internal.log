@@ -1,0 +1,17 @@
+{"time":"2024-11-01T08:36:30.189098349+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T08:36:30.189119546+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_083630-zwbldexw/logs/debug-core.log"}
+{"time":"2024-11-01T08:36:30.305254138+05:30","level":"INFO","msg":"created new stream","id":"zwbldexw"}
+{"time":"2024-11-01T08:36:30.305315285+05:30","level":"INFO","msg":"stream: started","id":"zwbldexw"}
+{"time":"2024-11-01T08:36:30.305452223+05:30","level":"INFO","msg":"sender: started","stream_id":"zwbldexw"}
+{"time":"2024-11-01T08:36:30.305340407+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zwbldexw"}}
+{"time":"2024-11-01T08:36:30.305410023+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zwbldexw"}}
+{"time":"2024-11-01T08:36:30.715959484+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T08:36:59.535941751+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T08:36:59.537033829+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T08:37:00.536477672+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.698733692},{"desc":"uploading config.yaml","runtime_seconds":0.373272859,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-11-01T08:37:00.776277601+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T08:37:02.245715746+05:30","level":"INFO","msg":"stream: closing","id":"zwbldexw"}
+{"time":"2024-11-01T08:37:02.245748883+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zwbldexw"}}
+{"time":"2024-11-01T08:37:02.245776126+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zwbldexw"}}
+{"time":"2024-11-01T08:37:02.245816267+05:30","level":"INFO","msg":"sender: closed","stream_id":"zwbldexw"}
+{"time":"2024-11-01T08:37:02.246635756+05:30","level":"INFO","msg":"stream: closed","id":"zwbldexw"}

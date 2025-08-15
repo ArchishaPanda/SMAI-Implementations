@@ -1,0 +1,19 @@
+{"time":"2024-11-02T14:55:17.673859468+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T14:55:17.673889818+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_145517-v1effjq2/logs/debug-core.log"}
+{"time":"2024-11-02T14:55:17.791132373+05:30","level":"INFO","msg":"created new stream","id":"v1effjq2"}
+{"time":"2024-11-02T14:55:17.791226516+05:30","level":"INFO","msg":"stream: started","id":"v1effjq2"}
+{"time":"2024-11-02T14:55:17.791299164+05:30","level":"INFO","msg":"sender: started","stream_id":"v1effjq2"}
+{"time":"2024-11-02T14:55:17.791293309+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"v1effjq2"}}
+{"time":"2024-11-02T14:55:17.791267666+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"v1effjq2"}}
+{"time":"2024-11-02T14:55:18.185740234+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T14:55:50.515085797+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T14:55:50.516226686+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T14:55:51.47622175+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.665912708},{"desc":"uploading config.yaml","runtime_seconds":0.340870762,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.340848456,"progress":"125B/125B"}],"total_operations":3}}
+{"time":"2024-11-02T14:55:51.814993331+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T14:56:51.512348465+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading history, summary","runtime_seconds":59.697160368}],"total_operations":1}}
+{"time":"2024-11-02T14:56:52.121922332+05:30","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/v1effjq2/file_stream"}
+{"time":"2024-11-02T14:56:55.701419043+05:30","level":"INFO","msg":"stream: closing","id":"v1effjq2"}
+{"time":"2024-11-02T14:56:55.701460103+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"v1effjq2"}}
+{"time":"2024-11-02T14:56:55.701491703+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"v1effjq2"}}
+{"time":"2024-11-02T14:56:55.701508033+05:30","level":"INFO","msg":"sender: closed","stream_id":"v1effjq2"}
+{"time":"2024-11-02T14:56:55.702403174+05:30","level":"INFO","msg":"stream: closed","id":"v1effjq2"}

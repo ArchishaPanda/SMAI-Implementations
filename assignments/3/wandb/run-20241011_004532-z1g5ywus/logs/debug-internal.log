@@ -1,0 +1,20 @@
+{"time":"2024-10-11T00:45:32.99420296+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T00:45:32.994208685+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_004532-z1g5ywus/logs/debug-core.log"}
+{"time":"2024-10-11T00:45:33.002936801+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T00:45:33.006409441+05:30","level":"INFO","msg":"created new stream","id":"z1g5ywus"}
+{"time":"2024-10-11T00:45:33.006422104+05:30","level":"INFO","msg":"stream: started","id":"z1g5ywus"}
+{"time":"2024-10-11T00:45:33.006444012+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"z1g5ywus"}}
+{"time":"2024-10-11T00:45:33.006489689+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"z1g5ywus"}}
+{"time":"2024-10-11T00:45:33.006483726+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"z1g5ywus"}}
+{"time":"2024-10-11T00:45:33.515285803+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T00:45:33.515694993+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T00:45:37.691906451+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T00:45:37.691938145+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T00:46:03.667003867+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T00:46:06.009423142+05:30","level":"ERROR","msg":"open /home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_004532-z1g5ywus/files/requirements.txt: no such file or directory","task":"DefaultUploadTask{FileKind: 1, Path: /home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_004532-z1g5ywus/files/requirements.txt, Name: requirements.txt, Url: https://storage.googleapis.com/wandb-production.appspot.com/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Multi_Label/z1g5ywus/requirements.txt?Expires=1728674165&GoogleAccessId=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com&Signature=rEzamYlPBGn4DJbTLvoEPMWK%2BAHO4KDB7XGicqJta8y%2BSHWn2u635fEkoJn6%2FZsZwAYzS8jnmmHcdKQX3igDx%2Fp%2F1kBeSm1bbQ5avFLXCUC4SK4p6lh8XRwbxy3BWx%2F2s5y6IJMWuBuEOQE6zkqHE6e2ZyD%2BO4f8neErIftitKPwTNGQAKyIvS0Ae9sJr2wAwYgFsjnJbHOlQwXE1PxTvPHAiOVLlmmBuJABH%2BlKYhOJ%2BH4TRuIi%2Frwvc4%2Fgbm7cvX6UZijyv%2F99i39ZtomeaRROpwjaVa%2Bb0P88hy1TcMmVOliJ%2FT8m5r5NPTCbBlcMmaXyxnycNQfDwPFrEsQuWA%3D%3D, Size: 0}"}
+{"time":"2024-10-11T00:46:06.010231513+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T00:46:07.402411661+05:30","level":"INFO","msg":"stream: closing","id":"z1g5ywus"}
+{"time":"2024-10-11T00:46:07.402424957+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"z1g5ywus"}}
+{"time":"2024-10-11T00:46:07.402455448+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"z1g5ywus"}}
+{"time":"2024-10-11T00:46:07.402500272+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"z1g5ywus"}}
+{"time":"2024-10-11T00:46:07.402508634+05:30","level":"INFO","msg":"stream: closed","id":"z1g5ywus"}

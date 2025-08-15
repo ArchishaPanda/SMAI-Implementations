@@ -1,0 +1,25 @@
+Validation cost at epoch 0: 17.934718242759455
+Cost at epoch 0: 18.35187964432166
+Early stopping at epoch 34
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 126, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 110, in hyperparameter_tuning
+    y_test = np.argmax(y_test, axis=1) + 3
+  File "<__array_function__ internals>", line 200, in argmax
+  File "/home/archisha/.local/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 1242, in argmax
+    return _wrapfunc(a, 'argmax', axis=axis, out=out, **kwds)
+  File "/home/archisha/.local/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 57, in _wrapfunc
+    return bound(*args, **kwds)
+numpy.AxisError: axis 1 is out of bounds for array of dimension 1
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 126, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 110, in hyperparameter_tuning
+    y_test = np.argmax(y_test, axis=1) + 3
+  File "<__array_function__ internals>", line 200, in argmax
+  File "/home/archisha/.local/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 1242, in argmax
+    return _wrapfunc(a, 'argmax', axis=axis, out=out, **kwds)
+  File "/home/archisha/.local/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 57, in _wrapfunc
+    return bound(*args, **kwds)
+numpy.AxisError: axis 1 is out of bounds for array of dimension 1

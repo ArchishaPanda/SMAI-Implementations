@@ -1,0 +1,5 @@
+Running with config: {'layers': [10, 64, 32, 8], 'learning_rate': 0.1, 'epochs': 1000, 'batch_size': 128, 'activation': 'relu', 'optimizer': 'mini_batch_gd'}
+Validation cost at epoch 0: 124.55734051496245
+Validation cost at epoch 100: 120.49470433329063
+Validation cost at epoch 200: 118.20893108997876
+Early stopping at epoch 223

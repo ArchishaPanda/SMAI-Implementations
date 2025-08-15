@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:40:04.972879727+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:40:04.972892905+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_014004-443c3wiz/logs/debug-core.log"}
+{"time":"2024-10-11T01:40:04.999544536+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:40:05.005773015+05:30","level":"INFO","msg":"created new stream","id":"443c3wiz"}
+{"time":"2024-10-11T01:40:05.00584929+05:30","level":"INFO","msg":"stream: started","id":"443c3wiz"}
+{"time":"2024-10-11T01:40:05.005892306+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"443c3wiz"}}
+{"time":"2024-10-11T01:40:05.005999999+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"443c3wiz"}}
+{"time":"2024-10-11T01:40:05.00598254+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"443c3wiz"}}
+{"time":"2024-10-11T01:40:05.445678851+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:40:05.446017048+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:40:07.211806662+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:40:07.211836063+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:40:08.521188107+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:40:09.920920101+05:30","level":"INFO","msg":"stream: closing","id":"443c3wiz"}
+{"time":"2024-10-11T01:40:09.920929637+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"443c3wiz"}}
+{"time":"2024-10-11T01:40:09.920946028+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"443c3wiz"}}
+{"time":"2024-10-11T01:40:09.920962908+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"443c3wiz"}}
+{"time":"2024-10-11T01:40:09.920982613+05:30","level":"INFO","msg":"stream: closed","id":"443c3wiz"}

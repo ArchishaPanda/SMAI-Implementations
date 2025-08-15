@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:13:53.343499498+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:13:53.343514859+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_031353-kdt5nrtp/logs/debug-core.log"}
+{"time":"2024-10-11T03:13:53.428558609+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:13:53.430908955+05:30","level":"INFO","msg":"created new stream","id":"kdt5nrtp"}
+{"time":"2024-10-11T03:13:53.430921072+05:30","level":"INFO","msg":"stream: started","id":"kdt5nrtp"}
+{"time":"2024-10-11T03:13:53.430938035+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"kdt5nrtp"}}
+{"time":"2024-10-11T03:13:53.430964456+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"kdt5nrtp"}}
+{"time":"2024-10-11T03:13:53.430971766+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kdt5nrtp"}}
+{"time":"2024-10-11T03:13:53.806644723+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:13:53.80720573+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:16:06.549466374+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:16:06.549535503+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:16:09.004219017+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:16:10.48679163+05:30","level":"INFO","msg":"stream: closing","id":"kdt5nrtp"}
+{"time":"2024-10-11T03:16:10.486803865+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"kdt5nrtp"}}
+{"time":"2024-10-11T03:16:10.486817592+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"kdt5nrtp"}}
+{"time":"2024-10-11T03:16:10.48687287+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"kdt5nrtp"}}
+{"time":"2024-10-11T03:16:10.486878343+05:30","level":"INFO","msg":"stream: closed","id":"kdt5nrtp"}

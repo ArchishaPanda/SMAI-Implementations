@@ -1,0 +1,21 @@
+Running with config: {'activation': 'relu', 'layers': [13, 16, 1], 'learning_rate': 0.1, 'optimizer': 'batch_gd'}
+Cost at epoch 0: 0.2006221666285021
+Validation cost at epoch 0: 0.2584991785792951
+Cost at epoch 10: 0.13334536978084618
+Validation cost at epoch 10: 0.1074119038273518
+Cost at epoch 20: 0.11045738852510932
+Validation cost at epoch 20: 0.07306932772711351
+Cost at epoch 30: 0.09779062906848854
+Validation cost at epoch 30: 0.056755545807459236
+Cost at epoch 40: 0.08997894116085578
+Validation cost at epoch 40: 0.04826021458284748
+Cost at epoch 50: 0.08470994878340335
+Validation cost at epoch 50: 0.04351892270931488
+Cost at epoch 60: 0.08076731010722707
+Validation cost at epoch 60: 0.040540902960595745
+Cost at epoch 70: 0.07797667286348887
+Validation cost at epoch 70: 0.03882914973706861
+Cost at epoch 80: 0.07592171654416924
+Validation cost at epoch 80: 0.037421110205530767
+Cost at epoch 90: 0.07447833544176592
+Validation cost at epoch 90: 0.03624530287748567

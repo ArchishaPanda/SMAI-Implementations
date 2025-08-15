@@ -1,0 +1,17 @@
+{"time":"2024-10-30T19:45:53.677655408+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:45:53.677688168+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_194553-dkizh82t/logs/debug-core.log"}
+{"time":"2024-10-30T19:45:53.793861421+05:30","level":"INFO","msg":"created new stream","id":"dkizh82t"}
+{"time":"2024-10-30T19:45:53.793944004+05:30","level":"INFO","msg":"stream: started","id":"dkizh82t"}
+{"time":"2024-10-30T19:45:53.79405552+05:30","level":"INFO","msg":"sender: started","stream_id":"dkizh82t"}
+{"time":"2024-10-30T19:45:53.793975487+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"dkizh82t"}}
+{"time":"2024-10-30T19:45:53.794011367+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"dkizh82t"}}
+{"time":"2024-10-30T19:45:54.206286761+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:46:23.171951952+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:46:23.17292842+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:46:24.175280805+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.710236664},{"desc":"uploading output.log","runtime_seconds":0.379727821,"progress":"124B/124B"}],"total_operations":2}}
+{"time":"2024-10-30T19:46:24.358463878+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:46:25.759018861+05:30","level":"INFO","msg":"stream: closing","id":"dkizh82t"}
+{"time":"2024-10-30T19:46:25.759054067+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"dkizh82t"}}
+{"time":"2024-10-30T19:46:25.759110054+05:30","level":"INFO","msg":"sender: closed","stream_id":"dkizh82t"}
+{"time":"2024-10-30T19:46:25.759083337+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"dkizh82t"}}
+{"time":"2024-10-30T19:46:25.759874476+05:30","level":"INFO","msg":"stream: closed","id":"dkizh82t"}

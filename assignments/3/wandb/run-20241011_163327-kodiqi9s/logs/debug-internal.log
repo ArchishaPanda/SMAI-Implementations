@@ -1,0 +1,18 @@
+{"time":"2024-10-11T16:33:27.801619127+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T16:33:27.801624824+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_163327-kodiqi9s/logs/debug-core.log"}
+{"time":"2024-10-11T16:33:27.842732764+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T16:33:27.850374+05:30","level":"INFO","msg":"created new stream","id":"kodiqi9s"}
+{"time":"2024-10-11T16:33:27.850402949+05:30","level":"INFO","msg":"stream: started","id":"kodiqi9s"}
+{"time":"2024-10-11T16:33:27.850441737+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"kodiqi9s"}}
+{"time":"2024-10-11T16:33:27.850556719+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kodiqi9s"}}
+{"time":"2024-10-11T16:33:27.850524716+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"kodiqi9s"}}
+{"time":"2024-10-11T16:33:28.326942831+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T16:33:28.327294621+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T16:33:44.956592905+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T16:33:44.956632073+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T16:33:46.375694508+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T16:33:47.815050309+05:30","level":"INFO","msg":"stream: closing","id":"kodiqi9s"}
+{"time":"2024-10-11T16:33:47.815060145+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"kodiqi9s"}}
+{"time":"2024-10-11T16:33:47.815076008+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"kodiqi9s"}}
+{"time":"2024-10-11T16:33:47.815103949+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"kodiqi9s"}}
+{"time":"2024-10-11T16:33:47.815107395+05:30","level":"INFO","msg":"stream: closed","id":"kodiqi9s"}

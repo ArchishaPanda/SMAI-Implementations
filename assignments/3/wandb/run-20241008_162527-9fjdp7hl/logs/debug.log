@@ -1,0 +1,33 @@
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Configure stats pid to 220953
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Loading settings from /home/archisha/.config/wandb/settings
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Loading settings from /home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/settings
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'assignments/3/a3_MLP.py', 'program_abspath': '/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py', 'program': '/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py'}
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_init.py:_log_setup():532] Logging user logs to /home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241008_162527-9fjdp7hl/logs/debug.log
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_init.py:_log_setup():533] Logging internal logs to /home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241008_162527-9fjdp7hl/logs/debug-internal.log
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_init.py:init():617] calling init triggers
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {'layers': [11, 10, 1], 'learning_rate': 0.01, 'epochs': 1000, 'batch_size': 32, 'activation': 'sigmoid', 'optimizer': 'sgd'}
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_init.py:init():667] starting backend
+2024-10-08 16:25:27,540 INFO    MainThread:220953 [wandb_init.py:init():671] sending inform_init request
+2024-10-08 16:25:27,541 INFO    MainThread:220953 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-08 16:25:27,541 INFO    MainThread:220953 [wandb_init.py:init():684] backend started and connected
+2024-10-08 16:25:27,543 INFO    MainThread:220953 [wandb_init.py:init():779] updated telemetry
+2024-10-08 16:25:27,545 INFO    MainThread:220953 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-08 16:25:28,257 INFO    MainThread:220953 [wandb_init.py:init():863] starting run threads in backend
+2024-10-08 16:25:28,362 INFO    MainThread:220953 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-08 16:25:28,362 INFO    MainThread:220953 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-08 16:25:28,362 INFO    MainThread:220953 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-08 16:25:28,362 INFO    MainThread:220953 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-08 16:25:28,364 INFO    MainThread:220953 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-08 16:25:28,367 INFO    MainThread:220953 [wandb_run.py:_config_callback():1394] config_cb None None {'layers': [11, 64, 32, 6], 'learning_rate': 0.01, 'epochs': 1000, 'batch_size': 32, 'activation': 'softmax', 'optimizer': 'sgd'}
+2024-10-08 16:27:03,165 INFO    MainThread:220953 [wandb_run.py:_finish():2164] finishing run panda-archisha-iiit-hyderabad/MLP-Hyperparameter-Tuning/9fjdp7hl
+2024-10-08 16:27:03,165 INFO    MainThread:220953 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-08 16:27:03,165 INFO    MainThread:220953 [wandb_run.py:_restore():2410] restore
+2024-10-08 16:27:03,165 INFO    MainThread:220953 [wandb_run.py:_restore():2416] restore done
+2024-10-08 16:27:07,754 INFO    MainThread:220953 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-08 16:27:07,755 INFO    MainThread:220953 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-08 16:27:07,760 INFO    MainThread:220953 [wandb_run.py:_footer_sync_info():4008] logging synced files

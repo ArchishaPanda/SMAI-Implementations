@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:41:31.691351428+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:41:31.691372713+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_094131-bndgonfd/logs/debug-core.log"}
+{"time":"2024-10-31T09:41:31.808805513+05:30","level":"INFO","msg":"created new stream","id":"bndgonfd"}
+{"time":"2024-10-31T09:41:31.808867265+05:30","level":"INFO","msg":"stream: started","id":"bndgonfd"}
+{"time":"2024-10-31T09:41:31.808981036+05:30","level":"INFO","msg":"sender: started","stream_id":"bndgonfd"}
+{"time":"2024-10-31T09:41:31.808979211+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bndgonfd"}}
+{"time":"2024-10-31T09:41:31.808955726+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bndgonfd"}}
+{"time":"2024-10-31T09:41:32.213979603+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:42:01.616939509+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:42:01.617995619+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:42:02.617497934+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.710228423},{"desc":"uploading config.yaml","runtime_seconds":0.388632879,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.388619509,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T09:42:03.523756437+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:42:04.897183009+05:30","level":"INFO","msg":"stream: closing","id":"bndgonfd"}
+{"time":"2024-10-31T09:42:04.897218749+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"bndgonfd"}}
+{"time":"2024-10-31T09:42:04.897245539+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"bndgonfd"}}
+{"time":"2024-10-31T09:42:04.897283532+05:30","level":"INFO","msg":"sender: closed","stream_id":"bndgonfd"}
+{"time":"2024-10-31T09:42:04.898015701+05:30","level":"INFO","msg":"stream: closed","id":"bndgonfd"}

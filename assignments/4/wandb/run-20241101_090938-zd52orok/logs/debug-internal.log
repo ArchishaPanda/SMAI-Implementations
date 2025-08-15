@@ -1,0 +1,17 @@
+{"time":"2024-11-01T09:09:38.728443831+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T09:09:38.728464757+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_090938-zd52orok/logs/debug-core.log"}
+{"time":"2024-11-01T09:09:38.84427089+05:30","level":"INFO","msg":"created new stream","id":"zd52orok"}
+{"time":"2024-11-01T09:09:38.84433518+05:30","level":"INFO","msg":"stream: started","id":"zd52orok"}
+{"time":"2024-11-01T09:09:38.844356853+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zd52orok"}}
+{"time":"2024-11-01T09:09:38.844437115+05:30","level":"INFO","msg":"sender: started","stream_id":"zd52orok"}
+{"time":"2024-11-01T09:09:38.844466842+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zd52orok"}}
+{"time":"2024-11-01T09:09:39.240456475+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T09:10:36.502899214+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T09:10:36.50389316+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T09:10:37.503495218+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.712855029},{"desc":"uploading config.yaml","runtime_seconds":0.385282209,"progress":"701B/701B"},{"desc":"uploading output.log","runtime_seconds":0.385263836,"progress":"123B/123B"}],"total_operations":3}}
+{"time":"2024-11-01T09:10:37.869039995+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T09:10:39.277687088+05:30","level":"INFO","msg":"stream: closing","id":"zd52orok"}
+{"time":"2024-11-01T09:10:39.277730148+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zd52orok"}}
+{"time":"2024-11-01T09:10:39.277757722+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zd52orok"}}
+{"time":"2024-11-01T09:10:39.277777772+05:30","level":"INFO","msg":"sender: closed","stream_id":"zd52orok"}
+{"time":"2024-11-01T09:10:39.279017944+05:30","level":"INFO","msg":"stream: closed","id":"zd52orok"}

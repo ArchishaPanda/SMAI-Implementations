@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:43:14.307961122+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:43:14.30796691+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_034314-epdbg4ye/logs/debug-core.log"}
+{"time":"2024-10-11T03:43:14.318529716+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:43:14.323713851+05:30","level":"INFO","msg":"created new stream","id":"epdbg4ye"}
+{"time":"2024-10-11T03:43:14.323744393+05:30","level":"INFO","msg":"stream: started","id":"epdbg4ye"}
+{"time":"2024-10-11T03:43:14.323780111+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"epdbg4ye"}}
+{"time":"2024-10-11T03:43:14.323786228+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"epdbg4ye"}}
+{"time":"2024-10-11T03:43:14.323791886+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"epdbg4ye"}}
+{"time":"2024-10-11T03:43:14.699412382+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:43:14.699724665+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:43:18.718017756+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:43:18.718046359+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:43:20.093020754+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:43:21.439267681+05:30","level":"INFO","msg":"stream: closing","id":"epdbg4ye"}
+{"time":"2024-10-11T03:43:21.439281043+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"epdbg4ye"}}
+{"time":"2024-10-11T03:43:21.439302588+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"epdbg4ye"}}
+{"time":"2024-10-11T03:43:21.439347367+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"epdbg4ye"}}
+{"time":"2024-10-11T03:43:21.439378019+05:30","level":"INFO","msg":"stream: closed","id":"epdbg4ye"}

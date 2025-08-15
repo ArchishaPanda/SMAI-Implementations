@@ -1,0 +1,19 @@
+{"time":"2024-10-11T00:34:06.779023887+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T00:34:06.779036692+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_003406-npkiynbp/logs/debug-core.log"}
+{"time":"2024-10-11T00:34:06.789738669+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T00:34:06.792789531+05:30","level":"INFO","msg":"created new stream","id":"npkiynbp"}
+{"time":"2024-10-11T00:34:06.79280941+05:30","level":"INFO","msg":"stream: started","id":"npkiynbp"}
+{"time":"2024-10-11T00:34:06.792824757+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"npkiynbp"}}
+{"time":"2024-10-11T00:34:06.792853254+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"npkiynbp"}}
+{"time":"2024-10-11T00:34:06.792857518+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"npkiynbp"}}
+{"time":"2024-10-11T00:34:07.176950498+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T00:34:07.177285126+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T00:34:07.510534952+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T00:34:07.510565382+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T00:34:08.807558596+05:30","level":"INFO","msg":"stream: closing","id":"npkiynbp"}
+{"time":"2024-10-11T00:34:09.741281009+05:30","level":"ERROR","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2024-10-11T00:34:10.211587083+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T00:34:10.554867396+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"npkiynbp"}}
+{"time":"2024-10-11T00:34:10.554929666+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"npkiynbp"}}
+{"time":"2024-10-11T00:34:10.554989186+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"npkiynbp"}}
+{"time":"2024-10-11T00:34:10.555030921+05:30","level":"INFO","msg":"stream: closed","id":"npkiynbp"}

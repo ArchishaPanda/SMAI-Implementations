@@ -1,0 +1,18 @@
+{"time":"2024-10-11T00:46:31.991982733+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T00:46:31.992002227+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_004631-fza90v56/logs/debug-core.log"}
+{"time":"2024-10-11T00:46:32.011533813+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T00:46:32.017316789+05:30","level":"INFO","msg":"created new stream","id":"fza90v56"}
+{"time":"2024-10-11T00:46:32.017348575+05:30","level":"INFO","msg":"stream: started","id":"fza90v56"}
+{"time":"2024-10-11T00:46:32.017406074+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"fza90v56"}}
+{"time":"2024-10-11T00:46:32.017393546+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"fza90v56"}}
+{"time":"2024-10-11T00:46:32.017372265+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"fza90v56"}}
+{"time":"2024-10-11T00:46:32.545882406+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T00:46:32.547449951+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T00:46:36.508314235+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T00:46:36.508337801+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T00:46:38.454648399+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T00:46:39.886576692+05:30","level":"INFO","msg":"stream: closing","id":"fza90v56"}
+{"time":"2024-10-11T00:46:39.886585174+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"fza90v56"}}
+{"time":"2024-10-11T00:46:39.886596178+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"fza90v56"}}
+{"time":"2024-10-11T00:46:39.886632466+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"fza90v56"}}
+{"time":"2024-10-11T00:46:39.886651137+05:30","level":"INFO","msg":"stream: closed","id":"fza90v56"}

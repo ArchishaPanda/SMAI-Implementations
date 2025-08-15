@@ -1,0 +1,1 @@
+Running with config: {'epochs': 10, 'kernel_size': 3, 'learning_rate': 0.001, 'num_filters': [8, 16, 32], 'optimizer': 'sgd'}

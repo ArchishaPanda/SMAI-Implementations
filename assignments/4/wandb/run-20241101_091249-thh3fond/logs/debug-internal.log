@@ -1,0 +1,17 @@
+{"time":"2024-11-01T09:12:49.375792315+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T09:12:49.375818307+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_091249-thh3fond/logs/debug-core.log"}
+{"time":"2024-11-01T09:12:49.49144901+05:30","level":"INFO","msg":"created new stream","id":"thh3fond"}
+{"time":"2024-11-01T09:12:49.491525717+05:30","level":"INFO","msg":"stream: started","id":"thh3fond"}
+{"time":"2024-11-01T09:12:49.491583327+05:30","level":"INFO","msg":"sender: started","stream_id":"thh3fond"}
+{"time":"2024-11-01T09:12:49.491570317+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"thh3fond"}}
+{"time":"2024-11-01T09:12:49.491678857+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"thh3fond"}}
+{"time":"2024-11-01T09:12:49.925884278+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T09:13:47.452574303+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T09:13:47.453645544+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T09:13:48.453095534+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.699640838},{"desc":"uploading config.yaml","runtime_seconds":0.367732692,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.367715885,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-11-01T09:13:48.688454464+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T09:13:50.269937686+05:30","level":"INFO","msg":"stream: closing","id":"thh3fond"}
+{"time":"2024-11-01T09:13:50.269972982+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"thh3fond"}}
+{"time":"2024-11-01T09:13:50.269999389+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"thh3fond"}}
+{"time":"2024-11-01T09:13:50.270010984+05:30","level":"INFO","msg":"sender: closed","stream_id":"thh3fond"}
+{"time":"2024-11-01T09:13:50.271120711+05:30","level":"INFO","msg":"stream: closed","id":"thh3fond"}

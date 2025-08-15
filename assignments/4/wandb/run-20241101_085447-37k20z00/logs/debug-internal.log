@@ -1,0 +1,17 @@
+{"time":"2024-11-01T08:54:47.566859936+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T08:54:47.566880627+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_085447-37k20z00/logs/debug-core.log"}
+{"time":"2024-11-01T08:54:47.68450809+05:30","level":"INFO","msg":"created new stream","id":"37k20z00"}
+{"time":"2024-11-01T08:54:47.684582136+05:30","level":"INFO","msg":"stream: started","id":"37k20z00"}
+{"time":"2024-11-01T08:54:47.684684119+05:30","level":"INFO","msg":"sender: started","stream_id":"37k20z00"}
+{"time":"2024-11-01T08:54:47.684615679+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"37k20z00"}}
+{"time":"2024-11-01T08:54:47.684706396+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"37k20z00"}}
+{"time":"2024-11-01T08:54:48.109105337+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T08:55:17.128087792+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T08:55:17.129263377+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T08:55:18.128617426+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.719395484},{"desc":"uploading output.log","runtime_seconds":0.40095939,"progress":"125B/125B"}],"total_operations":2}}
+{"time":"2024-11-01T08:55:18.321128284+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T08:55:19.743193042+05:30","level":"INFO","msg":"stream: closing","id":"37k20z00"}
+{"time":"2024-11-01T08:55:19.743229597+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"37k20z00"}}
+{"time":"2024-11-01T08:55:19.743261724+05:30","level":"INFO","msg":"sender: closed","stream_id":"37k20z00"}
+{"time":"2024-11-01T08:55:19.743253642+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"37k20z00"}}
+{"time":"2024-11-01T08:55:19.744163297+05:30","level":"INFO","msg":"stream: closed","id":"37k20z00"}

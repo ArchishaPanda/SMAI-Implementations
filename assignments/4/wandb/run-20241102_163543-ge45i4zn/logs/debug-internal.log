@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:35:43.993427427+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:35:43.993446852+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_163543-ge45i4zn/logs/debug-core.log"}
+{"time":"2024-11-02T16:35:44.108257045+05:30","level":"INFO","msg":"created new stream","id":"ge45i4zn"}
+{"time":"2024-11-02T16:35:44.108341182+05:30","level":"INFO","msg":"stream: started","id":"ge45i4zn"}
+{"time":"2024-11-02T16:35:44.108478765+05:30","level":"INFO","msg":"sender: started","stream_id":"ge45i4zn"}
+{"time":"2024-11-02T16:35:44.108385615+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ge45i4zn"}}
+{"time":"2024-11-02T16:35:44.108432839+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ge45i4zn"}}
+{"time":"2024-11-02T16:35:44.534880134+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:36:40.656065813+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:36:40.657019744+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:36:41.656741724+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.712821314},{"desc":"uploading config.yaml","runtime_seconds":0.381932139,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.381880772,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-11-02T16:36:41.90024847+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:36:43.275959395+05:30","level":"INFO","msg":"stream: closing","id":"ge45i4zn"}
+{"time":"2024-11-02T16:36:43.276009275+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ge45i4zn"}}
+{"time":"2024-11-02T16:36:43.276033586+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ge45i4zn"}}
+{"time":"2024-11-02T16:36:43.276054268+05:30","level":"INFO","msg":"sender: closed","stream_id":"ge45i4zn"}
+{"time":"2024-11-02T16:36:43.276875015+05:30","level":"INFO","msg":"stream: closed","id":"ge45i4zn"}

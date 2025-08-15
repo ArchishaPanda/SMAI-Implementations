@@ -1,0 +1,18 @@
+{"time":"2024-10-10T01:58:34.668885748+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T01:58:34.668892571+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_015834-vogs9vlb/logs/debug-core.log"}
+{"time":"2024-10-10T01:58:34.668960381+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T01:58:34.67013011+05:30","level":"INFO","msg":"created new stream","id":"vogs9vlb"}
+{"time":"2024-10-10T01:58:34.670141276+05:30","level":"INFO","msg":"stream: started","id":"vogs9vlb"}
+{"time":"2024-10-10T01:58:34.670155799+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vogs9vlb"}}
+{"time":"2024-10-10T01:58:34.670172396+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vogs9vlb"}}
+{"time":"2024-10-10T01:58:34.670191296+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vogs9vlb"}}
+{"time":"2024-10-10T01:58:35.156756325+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T01:58:35.156995234+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T01:58:42.607006241+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T01:58:42.607030946+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T01:58:44.523471391+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T01:58:46.258811214+05:30","level":"INFO","msg":"stream: closing","id":"vogs9vlb"}
+{"time":"2024-10-10T01:58:46.258820083+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vogs9vlb"}}
+{"time":"2024-10-10T01:58:46.258830973+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vogs9vlb"}}
+{"time":"2024-10-10T01:58:46.258858503+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"vogs9vlb"}}
+{"time":"2024-10-10T01:58:46.258861486+05:30","level":"INFO","msg":"stream: closed","id":"vogs9vlb"}

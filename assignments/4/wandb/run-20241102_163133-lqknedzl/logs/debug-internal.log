@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:31:33.27472563+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:31:33.274742238+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_163133-lqknedzl/logs/debug-core.log"}
+{"time":"2024-11-02T16:31:33.390603179+05:30","level":"INFO","msg":"created new stream","id":"lqknedzl"}
+{"time":"2024-11-02T16:31:33.390688806+05:30","level":"INFO","msg":"stream: started","id":"lqknedzl"}
+{"time":"2024-11-02T16:31:33.390734352+05:30","level":"INFO","msg":"sender: started","stream_id":"lqknedzl"}
+{"time":"2024-11-02T16:31:33.390725159+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lqknedzl"}}
+{"time":"2024-11-02T16:31:33.390810486+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lqknedzl"}}
+{"time":"2024-11-02T16:31:33.795602151+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:32:05.823104893+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:32:05.824339645+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:32:06.786045893+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.672933778},{"desc":"uploading config.yaml","runtime_seconds":0.351084754,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.351067208,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-11-02T16:32:07.091485152+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:32:08.485758425+05:30","level":"INFO","msg":"stream: closing","id":"lqknedzl"}
+{"time":"2024-11-02T16:32:08.485806912+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lqknedzl"}}
+{"time":"2024-11-02T16:32:08.485836205+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lqknedzl"}}
+{"time":"2024-11-02T16:32:08.485861042+05:30","level":"INFO","msg":"sender: closed","stream_id":"lqknedzl"}
+{"time":"2024-11-02T16:32:08.486572742+05:30","level":"INFO","msg":"stream: closed","id":"lqknedzl"}

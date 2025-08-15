@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:43:25.976172587+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:43:25.976183863+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_014325-vxt2cmdl/logs/debug-core.log"}
+{"time":"2024-10-11T01:43:25.98530298+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:43:25.98948871+05:30","level":"INFO","msg":"created new stream","id":"vxt2cmdl"}
+{"time":"2024-10-11T01:43:25.989521406+05:30","level":"INFO","msg":"stream: started","id":"vxt2cmdl"}
+{"time":"2024-10-11T01:43:25.989550627+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vxt2cmdl"}}
+{"time":"2024-10-11T01:43:25.98959527+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vxt2cmdl"}}
+{"time":"2024-10-11T01:43:25.989572472+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vxt2cmdl"}}
+{"time":"2024-10-11T01:43:26.418926444+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:43:26.419351654+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:43:26.614378455+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:43:26.614411972+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:43:29.532901562+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:43:30.963565279+05:30","level":"INFO","msg":"stream: closing","id":"vxt2cmdl"}
+{"time":"2024-10-11T01:43:30.963573797+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vxt2cmdl"}}
+{"time":"2024-10-11T01:43:30.963587306+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vxt2cmdl"}}
+{"time":"2024-10-11T01:43:30.963593279+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"vxt2cmdl"}}
+{"time":"2024-10-11T01:43:30.963620313+05:30","level":"INFO","msg":"stream: closed","id":"vxt2cmdl"}

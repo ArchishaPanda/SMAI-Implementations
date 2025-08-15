@@ -1,0 +1,17 @@
+{"time":"2024-11-01T08:34:38.925385684+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-01T08:34:38.925435617+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241101_083438-7mb960tp/logs/debug-core.log"}
+{"time":"2024-11-01T08:34:39.041860843+05:30","level":"INFO","msg":"created new stream","id":"7mb960tp"}
+{"time":"2024-11-01T08:34:39.04194421+05:30","level":"INFO","msg":"stream: started","id":"7mb960tp"}
+{"time":"2024-11-01T08:34:39.042016766+05:30","level":"INFO","msg":"sender: started","stream_id":"7mb960tp"}
+{"time":"2024-11-01T08:34:39.041979573+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"7mb960tp"}}
+{"time":"2024-11-01T08:34:39.042019713+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"7mb960tp"}}
+{"time":"2024-11-01T08:34:40.127245677+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-01T08:35:09.156968218+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-01T08:35:09.158089854+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-01T08:35:10.157470622+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":0.997568665}],"total_operations":1}}
+{"time":"2024-11-01T08:35:11.863448723+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-01T08:35:13.241649417+05:30","level":"INFO","msg":"stream: closing","id":"7mb960tp"}
+{"time":"2024-11-01T08:35:13.241685112+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"7mb960tp"}}
+{"time":"2024-11-01T08:35:13.241722342+05:30","level":"INFO","msg":"sender: closed","stream_id":"7mb960tp"}
+{"time":"2024-11-01T08:35:13.241712347+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"7mb960tp"}}
+{"time":"2024-11-01T08:35:13.242648256+05:30","level":"INFO","msg":"stream: closed","id":"7mb960tp"}

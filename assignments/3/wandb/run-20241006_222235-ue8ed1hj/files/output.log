@@ -1,0 +1,18 @@
+
+Cost at epoch 0: 10344.995025111566
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 52, in <module>
+    MLP_on_Wine_Quality_dataset()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 47, in MLP_on_Wine_Quality_dataset
+    mlp.fit(x_train, y_train, x_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 162, in fit
+    train_acc = Metrics.accuracy(y_train, y_train_pred)
+TypeError: Metrics.accuracy() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 52, in <module>
+    MLP_on_Wine_Quality_dataset()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 47, in MLP_on_Wine_Quality_dataset
+    mlp.fit(x_train, y_train, x_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 162, in fit
+    train_acc = Metrics.accuracy(y_train, y_train_pred)
+TypeError: Metrics.accuracy() takes 1 positional argument but 2 were given

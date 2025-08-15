@@ -1,0 +1,18 @@
+{"time":"2024-10-11T02:46:27.852463927+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T02:46:27.852473704+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_024627-g79rtfwm/logs/debug-core.log"}
+{"time":"2024-10-11T02:46:27.862489418+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T02:46:27.866528361+05:30","level":"INFO","msg":"created new stream","id":"g79rtfwm"}
+{"time":"2024-10-11T02:46:27.866563254+05:30","level":"INFO","msg":"stream: started","id":"g79rtfwm"}
+{"time":"2024-10-11T02:46:27.866561703+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"g79rtfwm"}}
+{"time":"2024-10-11T02:46:27.866569031+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"g79rtfwm"}}
+{"time":"2024-10-11T02:46:27.86657883+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"g79rtfwm"}}
+{"time":"2024-10-11T02:46:28.244233208+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T02:46:28.245852958+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T02:46:50.860850766+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T02:46:50.860911414+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T02:46:52.970368954+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T02:46:54.39877586+05:30","level":"INFO","msg":"stream: closing","id":"g79rtfwm"}
+{"time":"2024-10-11T02:46:54.398785433+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"g79rtfwm"}}
+{"time":"2024-10-11T02:46:54.398802818+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"g79rtfwm"}}
+{"time":"2024-10-11T02:46:54.398844505+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"g79rtfwm"}}
+{"time":"2024-10-11T02:46:54.398848587+05:30","level":"INFO","msg":"stream: closed","id":"g79rtfwm"}

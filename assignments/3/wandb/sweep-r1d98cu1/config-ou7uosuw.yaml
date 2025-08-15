@@ -1,0 +1,13 @@
+wandb_version: 1
+
+activation:
+  value: sigmoid
+layers:
+  value:
+  - 13
+  - 16
+  - 1
+learning_rate:
+  value: 0.01
+optimizer:
+  value: mini_batch_gd

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 142, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 109, in hyperparameter_tuning
+    wandb_init(layer, lr, epoch, batch_size, activation, optimizer)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 76, in wandb_init
+    wandb.run.name = f"{config['optimizer']}_{config['activation']}_{len(config['hidden_layers'])}_{config['learning_rate']}_{config['epochs']}_{config['batch_size']}"
+KeyError: 'hidden_layers'
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 142, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 109, in hyperparameter_tuning
+    wandb_init(layer, lr, epoch, batch_size, activation, optimizer)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 76, in wandb_init
+    wandb.run.name = f"{config['optimizer']}_{config['activation']}_{len(config['hidden_layers'])}_{config['learning_rate']}_{config['epochs']}_{config['batch_size']}"
+KeyError: 'hidden_layers'

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:26:59.876277752+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:26:59.876289381+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_032659-fjfgmepe/logs/debug-core.log"}
+{"time":"2024-10-11T03:26:59.884332076+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:26:59.886952781+05:30","level":"INFO","msg":"created new stream","id":"fjfgmepe"}
+{"time":"2024-10-11T03:26:59.886966913+05:30","level":"INFO","msg":"stream: started","id":"fjfgmepe"}
+{"time":"2024-10-11T03:26:59.886981282+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"fjfgmepe"}}
+{"time":"2024-10-11T03:26:59.886979082+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"fjfgmepe"}}
+{"time":"2024-10-11T03:26:59.886975136+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"fjfgmepe"}}
+{"time":"2024-10-11T03:27:00.273533806+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:27:00.273898179+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:27:10.251665187+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:27:10.251708121+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:27:12.33040814+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:27:13.738007616+05:30","level":"INFO","msg":"stream: closing","id":"fjfgmepe"}
+{"time":"2024-10-11T03:27:13.738017875+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"fjfgmepe"}}
+{"time":"2024-10-11T03:27:13.738036877+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"fjfgmepe"}}
+{"time":"2024-10-11T03:27:13.73809646+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"fjfgmepe"}}
+{"time":"2024-10-11T03:27:13.738124792+05:30","level":"INFO","msg":"stream: closed","id":"fjfgmepe"}

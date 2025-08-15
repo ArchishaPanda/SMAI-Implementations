@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:13:53.739854128+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:13:53.739874003+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_091353-4diwyruj/logs/debug-core.log"}
+{"time":"2024-10-31T09:13:53.856307605+05:30","level":"INFO","msg":"created new stream","id":"4diwyruj"}
+{"time":"2024-10-31T09:13:53.856385861+05:30","level":"INFO","msg":"stream: started","id":"4diwyruj"}
+{"time":"2024-10-31T09:13:53.856546197+05:30","level":"INFO","msg":"sender: started","stream_id":"4diwyruj"}
+{"time":"2024-10-31T09:13:53.856424751+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4diwyruj"}}
+{"time":"2024-10-31T09:13:53.856461093+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"4diwyruj"}}
+{"time":"2024-10-31T09:13:54.28143535+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:14:23.180335689+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:14:23.181485079+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:14:24.180992364+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.661078075},{"desc":"uploading config.yaml","runtime_seconds":0.334848985,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.334835421,"progress":"125B/125B"}],"total_operations":3}}
+{"time":"2024-10-31T09:14:24.42713273+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:14:25.811766499+05:30","level":"INFO","msg":"stream: closing","id":"4diwyruj"}
+{"time":"2024-10-31T09:14:25.811798152+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"4diwyruj"}}
+{"time":"2024-10-31T09:14:25.811821879+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4diwyruj"}}
+{"time":"2024-10-31T09:14:25.811865481+05:30","level":"INFO","msg":"sender: closed","stream_id":"4diwyruj"}
+{"time":"2024-10-31T09:14:25.812707747+05:30","level":"INFO","msg":"stream: closed","id":"4diwyruj"}

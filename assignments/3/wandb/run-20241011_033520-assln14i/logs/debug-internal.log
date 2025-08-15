@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:35:20.319714894+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:35:20.319731959+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_033520-assln14i/logs/debug-core.log"}
+{"time":"2024-10-11T03:35:20.326533274+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:35:20.332033203+05:30","level":"INFO","msg":"created new stream","id":"assln14i"}
+{"time":"2024-10-11T03:35:20.332063476+05:30","level":"INFO","msg":"stream: started","id":"assln14i"}
+{"time":"2024-10-11T03:35:20.332091388+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"assln14i"}}
+{"time":"2024-10-11T03:35:20.332079351+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"assln14i"}}
+{"time":"2024-10-11T03:35:20.332158275+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"assln14i"}}
+{"time":"2024-10-11T03:35:20.740768679+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:35:20.742337928+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:35:22.336865613+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:35:22.336915539+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:35:24.372325491+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:35:25.8851886+05:30","level":"INFO","msg":"stream: closing","id":"assln14i"}
+{"time":"2024-10-11T03:35:25.885210423+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"assln14i"}}
+{"time":"2024-10-11T03:35:25.885223422+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"assln14i"}}
+{"time":"2024-10-11T03:35:25.885265111+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"assln14i"}}
+{"time":"2024-10-11T03:35:25.885270351+05:30","level":"INFO","msg":"stream: closed","id":"assln14i"}

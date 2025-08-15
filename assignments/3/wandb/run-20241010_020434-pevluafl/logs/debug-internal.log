@@ -1,0 +1,18 @@
+{"time":"2024-10-10T02:04:34.602505623+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T02:04:34.602516792+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_020434-pevluafl/logs/debug-core.log"}
+{"time":"2024-10-10T02:04:34.602608193+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T02:04:34.604430573+05:30","level":"INFO","msg":"created new stream","id":"pevluafl"}
+{"time":"2024-10-10T02:04:34.604445986+05:30","level":"INFO","msg":"stream: started","id":"pevluafl"}
+{"time":"2024-10-10T02:04:34.604468228+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"pevluafl"}}
+{"time":"2024-10-10T02:04:34.604498978+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"pevluafl"}}
+{"time":"2024-10-10T02:04:34.604454336+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"pevluafl"}}
+{"time":"2024-10-10T02:04:36.116261774+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T02:04:36.116573999+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T02:04:44.907540793+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T02:04:44.907629188+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T02:04:46.828110556+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T02:04:48.283003303+05:30","level":"INFO","msg":"stream: closing","id":"pevluafl"}
+{"time":"2024-10-10T02:04:48.283018812+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"pevluafl"}}
+{"time":"2024-10-10T02:04:48.283033794+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"pevluafl"}}
+{"time":"2024-10-10T02:04:48.283078737+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"pevluafl"}}
+{"time":"2024-10-10T02:04:48.283085694+05:30","level":"INFO","msg":"stream: closed","id":"pevluafl"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T18:03:55.701728597+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T18:03:55.701738505+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_180355-smp8eghl/logs/debug-core.log"}
+{"time":"2024-10-11T18:03:57.702498343+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T18:03:57.705487282+05:30","level":"INFO","msg":"created new stream","id":"smp8eghl"}
+{"time":"2024-10-11T18:03:57.705500757+05:30","level":"INFO","msg":"stream: started","id":"smp8eghl"}
+{"time":"2024-10-11T18:03:57.705517165+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"smp8eghl"}}
+{"time":"2024-10-11T18:03:57.70551172+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"smp8eghl"}}
+{"time":"2024-10-11T18:03:57.705548229+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"smp8eghl"}}
+{"time":"2024-10-11T18:03:58.548431396+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T18:03:58.549534365+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T18:04:03.051405829+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T18:04:03.051461718+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T18:04:04.953219213+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T18:04:07.135943956+05:30","level":"INFO","msg":"stream: closing","id":"smp8eghl"}
+{"time":"2024-10-11T18:04:07.135954059+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"smp8eghl"}}
+{"time":"2024-10-11T18:04:07.135976372+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"smp8eghl"}}
+{"time":"2024-10-11T18:04:07.135981331+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"smp8eghl"}}
+{"time":"2024-10-11T18:04:07.136027303+05:30","level":"INFO","msg":"stream: closed","id":"smp8eghl"}

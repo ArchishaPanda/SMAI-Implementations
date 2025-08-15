@@ -1,0 +1,21 @@
+{"time":"2024-10-11T01:21:16.384613634+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:21:16.38463534+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_012116-esf9hk6w/logs/debug-core.log"}
+{"time":"2024-10-11T01:21:16.398673581+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:21:16.406995998+05:30","level":"INFO","msg":"created new stream","id":"esf9hk6w"}
+{"time":"2024-10-11T01:21:16.40708377+05:30","level":"INFO","msg":"stream: started","id":"esf9hk6w"}
+{"time":"2024-10-11T01:21:16.407161636+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"esf9hk6w"}}
+{"time":"2024-10-11T01:21:16.407161368+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"esf9hk6w"}}
+{"time":"2024-10-11T01:21:16.407254058+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"esf9hk6w"}}
+{"time":"2024-10-11T01:21:16.795421253+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:21:16.797474662+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:25:20.398518795+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Single_Label/esf9hk6w/file_stream\": dial tcp: lookup api.wandb.ai on 127.0.0.53:53: server misbehaving"}
+{"time":"2024-10-11T01:25:22.788901135+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Single_Label/esf9hk6w/file_stream\": dial tcp: lookup api.wandb.ai on 127.0.0.53:53: server misbehaving"}
+{"time":"2024-10-11T01:25:24.976325391+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:25:24.976506476+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:25:25.313419694+05:30","level":"ERROR","msg":"request failed","error":"Put \"https://storage.googleapis.com/wandb-production.appspot.com/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Single_Label/esf9hk6w/wandb-summary.json?Expires=1728676525&GoogleAccessId=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com&Signature=XV5kr93FlnSInITeEM8mgrexs%2B5Nl5wPNDXIgCKKZPmUaxw78tbihIfC49b%2F4W8FQ0w6bEdJGTfr1ggbQb%2FRJrGwGkRkbIcivOrKJa85Mi6ekinSGNkO4%2FS2EcwlqbM7NknUAb2PxxVClomUS8Ocdp%2BNLOo2hJRVYh0LID9YUL0zhPIp2knS8wDc9iNDEX3HEkfJO37JKw%2Bb21HGJsc2M%2FC6DHySewD78S1aWNzM8YsreK0GIIVrluQF1KIcSk8EFhywLU1qyu6eW7EghruCa5ed4TXqqg1E6PCGbVxFLkM%2BjYwwD3z8puB4iHOgydVS3d94Se4K1VPVHYWFKtnklg%3D%3D\": read tcp 10.2.136.217:59394->142.250.182.155:443: read: connection reset by peer","method":"PUT","url":"https://storage.googleapis.com/wandb-production.appspot.com/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Single_Label/esf9hk6w/wandb-summary.json?Expires=1728676525&GoogleAccessId=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com&Signature=XV5kr93FlnSInITeEM8mgrexs%2B5Nl5wPNDXIgCKKZPmUaxw78tbihIfC49b%2F4W8FQ0w6bEdJGTfr1ggbQb%2FRJrGwGkRkbIcivOrKJa85Mi6ekinSGNkO4%2FS2EcwlqbM7NknUAb2PxxVClomUS8Ocdp%2BNLOo2hJRVYh0LID9YUL0zhPIp2knS8wDc9iNDEX3HEkfJO37JKw%2Bb21HGJsc2M%2FC6DHySewD78S1aWNzM8YsreK0GIIVrluQF1KIcSk8EFhywLU1qyu6eW7EghruCa5ed4TXqqg1E6PCGbVxFLkM%2BjYwwD3z8puB4iHOgydVS3d94Se4K1VPVHYWFKtnklg%3D%3D"}
+{"time":"2024-10-11T01:25:27.817526852+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:25:29.254752401+05:30","level":"INFO","msg":"stream: closing","id":"esf9hk6w"}
+{"time":"2024-10-11T01:25:29.254872046+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"esf9hk6w"}}
+{"time":"2024-10-11T01:25:29.25500817+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"esf9hk6w"}}
+{"time":"2024-10-11T01:25:29.254973103+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"esf9hk6w"}}
+{"time":"2024-10-11T01:25:29.255213067+05:30","level":"INFO","msg":"stream: closed","id":"esf9hk6w"}

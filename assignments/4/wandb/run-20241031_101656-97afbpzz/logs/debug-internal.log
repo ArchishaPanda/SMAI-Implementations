@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:16:56.41496342+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:16:56.414983105+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_101656-97afbpzz/logs/debug-core.log"}
+{"time":"2024-10-31T10:16:56.530590934+05:30","level":"INFO","msg":"created new stream","id":"97afbpzz"}
+{"time":"2024-10-31T10:16:56.530665369+05:30","level":"INFO","msg":"stream: started","id":"97afbpzz"}
+{"time":"2024-10-31T10:16:56.530820763+05:30","level":"INFO","msg":"sender: started","stream_id":"97afbpzz"}
+{"time":"2024-10-31T10:16:56.530744179+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"97afbpzz"}}
+{"time":"2024-10-31T10:16:56.53083403+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"97afbpzz"}}
+{"time":"2024-10-31T10:16:56.936970041+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:17:54.275514026+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:17:54.276570916+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:17:55.276078262+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.694566297},{"desc":"uploading config.yaml","runtime_seconds":0.37233389,"progress":"703B/703B"}],"total_operations":2}}
+{"time":"2024-10-31T10:17:55.492874486+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:17:56.905744768+05:30","level":"INFO","msg":"stream: closing","id":"97afbpzz"}
+{"time":"2024-10-31T10:17:56.905783212+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"97afbpzz"}}
+{"time":"2024-10-31T10:17:56.905809985+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"97afbpzz"}}
+{"time":"2024-10-31T10:17:56.905831495+05:30","level":"INFO","msg":"sender: closed","stream_id":"97afbpzz"}
+{"time":"2024-10-31T10:17:56.906905439+05:30","level":"INFO","msg":"stream: closed","id":"97afbpzz"}

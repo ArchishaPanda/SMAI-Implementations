@@ -1,0 +1,17 @@
+{"time":"2024-11-02T14:59:00.690239147+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T14:59:00.690256407+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_145900-orswvadz/logs/debug-core.log"}
+{"time":"2024-11-02T14:59:00.805529096+05:30","level":"INFO","msg":"created new stream","id":"orswvadz"}
+{"time":"2024-11-02T14:59:00.805577529+05:30","level":"INFO","msg":"stream: started","id":"orswvadz"}
+{"time":"2024-11-02T14:59:00.805652321+05:30","level":"INFO","msg":"sender: started","stream_id":"orswvadz"}
+{"time":"2024-11-02T14:59:00.805658394+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"orswvadz"}}
+{"time":"2024-11-02T14:59:00.805620679+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"orswvadz"}}
+{"time":"2024-11-02T14:59:01.219079356+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T14:59:32.995138577+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T14:59:32.99609611+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T14:59:33.959834834+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.650225989},{"desc":"uploading config.yaml","runtime_seconds":0.323016618,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.322997605,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-11-02T14:59:34.238572001+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T14:59:35.629378568+05:30","level":"INFO","msg":"stream: closing","id":"orswvadz"}
+{"time":"2024-11-02T14:59:35.629412925+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"orswvadz"}}
+{"time":"2024-11-02T14:59:35.629446304+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"orswvadz"}}
+{"time":"2024-11-02T14:59:35.629479138+05:30","level":"INFO","msg":"sender: closed","stream_id":"orswvadz"}
+{"time":"2024-11-02T14:59:35.630213659+05:30","level":"INFO","msg":"stream: closed","id":"orswvadz"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T04:32:37.8598569+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T04:32:37.85987656+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_043237-dmy422kw/logs/debug-core.log"}
+{"time":"2024-10-11T04:32:37.866674214+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T04:32:37.868951272+05:30","level":"INFO","msg":"created new stream","id":"dmy422kw"}
+{"time":"2024-10-11T04:32:37.868962637+05:30","level":"INFO","msg":"stream: started","id":"dmy422kw"}
+{"time":"2024-10-11T04:32:37.868968448+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"dmy422kw"}}
+{"time":"2024-10-11T04:32:37.868975723+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"dmy422kw"}}
+{"time":"2024-10-11T04:32:37.868987435+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"dmy422kw"}}
+{"time":"2024-10-11T04:32:38.237731229+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T04:32:38.23814419+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T04:32:50.860097537+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T04:32:50.860140084+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T04:32:52.456547316+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T04:32:53.836407454+05:30","level":"INFO","msg":"stream: closing","id":"dmy422kw"}
+{"time":"2024-10-11T04:32:53.836438803+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"dmy422kw"}}
+{"time":"2024-10-11T04:32:53.836465763+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"dmy422kw"}}
+{"time":"2024-10-11T04:32:53.836507962+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"dmy422kw"}}
+{"time":"2024-10-11T04:32:53.836569838+05:30","level":"INFO","msg":"stream: closed","id":"dmy422kw"}

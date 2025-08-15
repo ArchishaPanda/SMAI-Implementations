@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:30:56.222900523+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:30:56.222934863+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_163056-qjpttiru/logs/debug-core.log"}
+{"time":"2024-11-02T16:30:56.337812506+05:30","level":"INFO","msg":"created new stream","id":"qjpttiru"}
+{"time":"2024-11-02T16:30:56.337881016+05:30","level":"INFO","msg":"stream: started","id":"qjpttiru"}
+{"time":"2024-11-02T16:30:56.33795128+05:30","level":"INFO","msg":"sender: started","stream_id":"qjpttiru"}
+{"time":"2024-11-02T16:30:56.337930956+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"qjpttiru"}}
+{"time":"2024-11-02T16:30:56.337909736+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"qjpttiru"}}
+{"time":"2024-11-02T16:30:56.747088914+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:31:24.702802807+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:31:24.703860427+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:31:25.703668182+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.465823529},{"desc":"uploading output.log","runtime_seconds":0.141323528,"progress":"123B/123B"},{"desc":"uploading config.yaml","runtime_seconds":0.141291925,"progress":"701B/701B"}],"total_operations":3}}
+{"time":"2024-11-02T16:31:26.863490883+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:31:28.261284147+05:30","level":"INFO","msg":"stream: closing","id":"qjpttiru"}
+{"time":"2024-11-02T16:31:28.261323437+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"qjpttiru"}}
+{"time":"2024-11-02T16:31:28.261357107+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"qjpttiru"}}
+{"time":"2024-11-02T16:31:28.261393284+05:30","level":"INFO","msg":"sender: closed","stream_id":"qjpttiru"}
+{"time":"2024-11-02T16:31:28.262135877+05:30","level":"INFO","msg":"stream: closed","id":"qjpttiru"}

@@ -1,0 +1,4 @@
+Running with config: {'activation': 'relu', 'layers': [13, 16, 32, 16, 1], 'learning_rate': 0.1, 'optimizer': 'sgd'}
+Cost at epoch 0: 0.08192864622793708
+Validation cost at epoch 0: 0.01598263475226809
+Early stopping at epoch 10

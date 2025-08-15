@@ -1,0 +1,17 @@
+{"time":"2024-10-30T20:19:54.671243478+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T20:19:54.671272794+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_201954-pix0nv73/logs/debug-core.log"}
+{"time":"2024-10-30T20:19:54.787333251+05:30","level":"INFO","msg":"created new stream","id":"pix0nv73"}
+{"time":"2024-10-30T20:19:54.787388383+05:30","level":"INFO","msg":"stream: started","id":"pix0nv73"}
+{"time":"2024-10-30T20:19:54.787521059+05:30","level":"INFO","msg":"sender: started","stream_id":"pix0nv73"}
+{"time":"2024-10-30T20:19:54.787489816+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"pix0nv73"}}
+{"time":"2024-10-30T20:19:54.787482616+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"pix0nv73"}}
+{"time":"2024-10-30T20:19:55.201384337+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T20:20:11.498339829+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T20:20:11.499474643+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T20:20:12.49893594+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.702757722},{"desc":"uploading output.log","runtime_seconds":0.383279819,"progress":"124B/124B"}],"total_operations":2}}
+{"time":"2024-10-30T20:20:12.730818079+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T20:20:14.123569993+05:30","level":"INFO","msg":"stream: closing","id":"pix0nv73"}
+{"time":"2024-10-30T20:20:14.123608539+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"pix0nv73"}}
+{"time":"2024-10-30T20:20:14.123643276+05:30","level":"INFO","msg":"sender: closed","stream_id":"pix0nv73"}
+{"time":"2024-10-30T20:20:14.123643553+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"pix0nv73"}}
+{"time":"2024-10-30T20:20:14.124404551+05:30","level":"INFO","msg":"stream: closed","id":"pix0nv73"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:21:11.065336759+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:21:11.065359226+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_102111-mmaw7zru/logs/debug-core.log"}
+{"time":"2024-10-31T10:21:11.181364619+05:30","level":"INFO","msg":"created new stream","id":"mmaw7zru"}
+{"time":"2024-10-31T10:21:11.181441702+05:30","level":"INFO","msg":"stream: started","id":"mmaw7zru"}
+{"time":"2024-10-31T10:21:11.181542299+05:30","level":"INFO","msg":"sender: started","stream_id":"mmaw7zru"}
+{"time":"2024-10-31T10:21:11.181528576+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mmaw7zru"}}
+{"time":"2024-10-31T10:21:11.181627349+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mmaw7zru"}}
+{"time":"2024-10-31T10:21:11.701206639+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:22:08.6522752+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:22:08.653381332+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:22:09.652826016+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.700989893},{"desc":"uploading output.log","runtime_seconds":0.383134244,"progress":"125B/125B"},{"desc":"uploading config.yaml","runtime_seconds":0.383121515,"progress":"703B/703B"}],"total_operations":3}}
+{"time":"2024-10-31T10:22:10.74181181+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:22:12.126089118+05:30","level":"INFO","msg":"stream: closing","id":"mmaw7zru"}
+{"time":"2024-10-31T10:22:12.126123551+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mmaw7zru"}}
+{"time":"2024-10-31T10:22:12.126151981+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mmaw7zru"}}
+{"time":"2024-10-31T10:22:12.126168441+05:30","level":"INFO","msg":"sender: closed","stream_id":"mmaw7zru"}
+{"time":"2024-10-31T10:22:12.127347256+05:30","level":"INFO","msg":"stream: closed","id":"mmaw7zru"}

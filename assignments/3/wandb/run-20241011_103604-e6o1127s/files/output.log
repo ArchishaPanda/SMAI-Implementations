@@ -1,0 +1,21 @@
+Running with config: {'activation': 'sigmoid', 'layers': [13, 16, 1], 'learning_rate': 0.01, 'optimizer': 'sgd'}
+Cost at epoch 0: 0.07963754345283268
+Validation cost at epoch 0: 0.03403307239001114
+Cost at epoch 10: 0.062194156217603803
+Validation cost at epoch 10: 0.03302489953639037
+Cost at epoch 20: 0.06158350142870615
+Validation cost at epoch 20: 0.032549746761619494
+Cost at epoch 30: 0.06368748459729677
+Validation cost at epoch 30: 0.032109285702428096
+Cost at epoch 40: 0.06558089894321113
+Validation cost at epoch 40: 0.03164863924430871
+Cost at epoch 50: 0.06693818698651602
+Validation cost at epoch 50: 0.031161835099418705
+Cost at epoch 60: 0.06787625260150038
+Validation cost at epoch 60: 0.030651007900812873
+Cost at epoch 70: 0.06853475511806605
+Validation cost at epoch 70: 0.030125954595854137
+Cost at epoch 80: 0.06901626278101972
+Validation cost at epoch 80: 0.029601113964263577
+Cost at epoch 90: 0.06938781920146847
+Validation cost at epoch 90: 0.029091516182674537

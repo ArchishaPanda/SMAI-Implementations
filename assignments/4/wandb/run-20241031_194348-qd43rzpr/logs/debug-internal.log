@@ -1,0 +1,17 @@
+{"time":"2024-10-31T19:43:48.553522627+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T19:43:48.553543911+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_194348-qd43rzpr/logs/debug-core.log"}
+{"time":"2024-10-31T19:43:48.668776906+05:30","level":"INFO","msg":"created new stream","id":"qd43rzpr"}
+{"time":"2024-10-31T19:43:48.668831371+05:30","level":"INFO","msg":"stream: started","id":"qd43rzpr"}
+{"time":"2024-10-31T19:43:48.668935831+05:30","level":"INFO","msg":"sender: started","stream_id":"qd43rzpr"}
+{"time":"2024-10-31T19:43:48.668916744+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"qd43rzpr"}}
+{"time":"2024-10-31T19:43:48.668975377+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"qd43rzpr"}}
+{"time":"2024-10-31T19:43:49.086803395+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T19:44:19.947080691+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T19:44:19.948312317+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T19:44:20.908723365+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.537681322},{"desc":"uploading config.yaml","runtime_seconds":0.213005133,"progress":"733B/733B"},{"desc":"uploading output.log","runtime_seconds":0.212993124,"progress":"129B/129B"}],"total_operations":3}}
+{"time":"2024-10-31T19:44:21.324303227+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T19:44:22.699534916+05:30","level":"INFO","msg":"stream: closing","id":"qd43rzpr"}
+{"time":"2024-10-31T19:44:22.699575386+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"qd43rzpr"}}
+{"time":"2024-10-31T19:44:22.699601223+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"qd43rzpr"}}
+{"time":"2024-10-31T19:44:22.699634803+05:30","level":"INFO","msg":"sender: closed","stream_id":"qd43rzpr"}
+{"time":"2024-10-31T19:44:22.700681816+05:30","level":"INFO","msg":"stream: closed","id":"qd43rzpr"}

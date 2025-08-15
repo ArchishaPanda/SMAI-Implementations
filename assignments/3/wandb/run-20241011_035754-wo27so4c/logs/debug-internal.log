@@ -1,0 +1,44 @@
+{"time":"2024-10-11T03:57:54.655402563+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:57:54.655415394+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_035754-wo27so4c/logs/debug-core.log"}
+{"time":"2024-10-11T03:57:54.662410922+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:57:54.665740581+05:30","level":"INFO","msg":"created new stream","id":"wo27so4c"}
+{"time":"2024-10-11T03:57:54.665762617+05:30","level":"INFO","msg":"stream: started","id":"wo27so4c"}
+{"time":"2024-10-11T03:57:54.665805201+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"wo27so4c"}}
+{"time":"2024-10-11T03:57:54.66580202+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"wo27so4c"}}
+{"time":"2024-10-11T03:57:54.665842845+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"wo27so4c"}}
+{"time":"2024-10-11T03:57:55.169517165+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:57:55.169985515+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T04:00:55.290717849+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T04:01:27.511248319+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T04:02:01.789015535+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T04:02:41.592342071+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-11T04:03:11.079873191+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Multi_Label/wo27so4c/file_stream\": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-11T04:03:31.411896761+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T04:04:38.578239897+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-11T04:06:08.579596592+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T04:07:38.581411341+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T04:09:08.583351947+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-11T04:10:25.290662208+05:30","level":"WARN","msg":"sender: taking a long time","seconds":600.000161208,"work":"WorkRecord(*service_go_proto.Request_StopStatus); Control(local:true  mailbox_slot:\"82t1vp8wnp59\"  connection_id:\"127.0.0.1:57336\")"}
+{"time":"2024-10-11T04:10:34.135162773+05:30","level":"WARN","msg":"runwork: taking a long time","seconds":600.000056925,"work":"WorkRecord(*service_go_proto.Request_PartialHistory); Control(local:true  connection_id:\"127.0.0.1:57336\")"}
+{"time":"2024-10-11T04:10:35.172203212+05:30","level":"WARN","msg":"runwork: taking a long time","seconds":600.000584421,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:10:35.172373922+05:30","level":"WARN","msg":"runwork: taking a long time","seconds":600.000815119,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:10:35.173513855+05:30","level":"WARN","msg":"runwork: taking a long time","seconds":600.000951508,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:10:35.174701879+05:30","level":"WARN","msg":"runwork: taking a long time","seconds":600.000534094,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:10:38.584478311+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-11T04:12:08.586404505+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-11T04:13:38.587954277+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-11T04:15:08.589869736+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-11T04:16:08.962429302+05:30","level":"INFO","msg":"sender: succeeded after taking longer than expected","seconds":943.671953656,"work":"WorkRecord(*service_go_proto.Request_StopStatus); Control(local:true  mailbox_slot:\"82t1vp8wnp59\"  connection_id:\"127.0.0.1:57336\")"}
+{"time":"2024-10-11T04:16:08.962533022+05:30","level":"INFO","msg":"runwork: succeeded after taking longer than expected","seconds":934.827487817,"work":"WorkRecord(*service_go_proto.Request_PartialHistory); Control(local:true  connection_id:\"127.0.0.1:57336\")"}
+{"time":"2024-10-11T04:16:08.962629571+05:30","level":"INFO","msg":"runwork: succeeded after taking longer than expected","seconds":933.790978664,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:16:08.962665403+05:30","level":"INFO","msg":"runwork: succeeded after taking longer than expected","seconds":933.790095465,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:16:08.962704145+05:30","level":"INFO","msg":"runwork: succeeded after taking longer than expected","seconds":933.791131868,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:16:08.962787172+05:30","level":"INFO","msg":"runwork: succeeded after taking longer than expected","seconds":933.788626861,"work":"WorkRecord(*service_go_proto.Record_Stats); Control(always_send:true)"}
+{"time":"2024-10-11T04:16:08.966760585+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T04:16:08.966837743+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T04:16:11.487832245+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T04:16:12.855374162+05:30","level":"INFO","msg":"stream: closing","id":"wo27so4c"}
+{"time":"2024-10-11T04:16:12.85538476+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"wo27so4c"}}
+{"time":"2024-10-11T04:16:12.855396336+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"wo27so4c"}}
+{"time":"2024-10-11T04:16:12.855437255+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"wo27so4c"}}
+{"time":"2024-10-11T04:16:12.855455086+05:30","level":"INFO","msg":"stream: closed","id":"wo27so4c"}

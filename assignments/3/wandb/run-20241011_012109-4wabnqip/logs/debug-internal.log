@@ -1,0 +1,19 @@
+{"time":"2024-10-11T01:21:09.285842882+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:21:09.285866512+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_012109-4wabnqip/logs/debug-core.log"}
+{"time":"2024-10-11T01:21:09.293301929+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:21:09.299405336+05:30","level":"INFO","msg":"created new stream","id":"4wabnqip"}
+{"time":"2024-10-11T01:21:09.299476578+05:30","level":"INFO","msg":"stream: started","id":"4wabnqip"}
+{"time":"2024-10-11T01:21:09.299511749+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"4wabnqip"}}
+{"time":"2024-10-11T01:21:09.299562206+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"4wabnqip"}}
+{"time":"2024-10-11T01:21:09.29960409+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4wabnqip"}}
+{"time":"2024-10-11T01:21:09.68575+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:21:09.687779103+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:25:28.413770787+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Multi_Label/4wabnqip/file_stream\": read tcp 10.2.136.217:38796->35.186.228.49:443: read: connection reset by peer"}
+{"time":"2024-10-11T01:27:39.288807121+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:27:39.288855829+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:27:40.875293569+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:27:42.462141898+05:30","level":"INFO","msg":"stream: closing","id":"4wabnqip"}
+{"time":"2024-10-11T01:27:42.462161668+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"4wabnqip"}}
+{"time":"2024-10-11T01:27:42.462190255+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4wabnqip"}}
+{"time":"2024-10-11T01:27:42.462265677+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"4wabnqip"}}
+{"time":"2024-10-11T01:27:42.462277479+05:30","level":"INFO","msg":"stream: closed","id":"4wabnqip"}

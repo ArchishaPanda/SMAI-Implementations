@@ -1,0 +1,17 @@
+{"time":"2024-11-02T15:06:04.507592333+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T15:06:04.507612351+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_150604-gfxpn5rg/logs/debug-core.log"}
+{"time":"2024-11-02T15:06:04.623960804+05:30","level":"INFO","msg":"created new stream","id":"gfxpn5rg"}
+{"time":"2024-11-02T15:06:04.62405951+05:30","level":"INFO","msg":"stream: started","id":"gfxpn5rg"}
+{"time":"2024-11-02T15:06:04.62413588+05:30","level":"INFO","msg":"sender: started","stream_id":"gfxpn5rg"}
+{"time":"2024-11-02T15:06:04.624074684+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"gfxpn5rg"}}
+{"time":"2024-11-02T15:06:04.624130455+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"gfxpn5rg"}}
+{"time":"2024-11-02T15:06:05.047653015+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T15:07:08.215050118+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T15:07:08.216248471+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T15:07:09.17813049+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.402426753},{"desc":"uploading wandb-summary.json","runtime_seconds":0.361547852,"progress":"334B/334B"},{"desc":"uploading config.yaml","runtime_seconds":0.081625878,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.081607459,"progress":"125B/125B"}],"total_operations":4}}
+{"time":"2024-11-02T15:07:09.730614052+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T15:07:11.248315046+05:30","level":"INFO","msg":"stream: closing","id":"gfxpn5rg"}
+{"time":"2024-11-02T15:07:11.24837064+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"gfxpn5rg"}}
+{"time":"2024-11-02T15:07:11.248445279+05:30","level":"INFO","msg":"sender: closed","stream_id":"gfxpn5rg"}
+{"time":"2024-11-02T15:07:11.248427019+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"gfxpn5rg"}}
+{"time":"2024-11-02T15:07:11.249569916+05:30","level":"INFO","msg":"stream: closed","id":"gfxpn5rg"}

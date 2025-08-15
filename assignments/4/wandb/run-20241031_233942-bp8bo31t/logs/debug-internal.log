@@ -1,0 +1,14 @@
+{"time":"2024-10-31T23:39:42.105695451+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T23:39:42.105716835+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_233942-bp8bo31t/logs/debug-core.log"}
+{"time":"2024-10-31T23:39:42.222082394+05:30","level":"INFO","msg":"created new stream","id":"bp8bo31t"}
+{"time":"2024-10-31T23:39:42.222148634+05:30","level":"INFO","msg":"stream: started","id":"bp8bo31t"}
+{"time":"2024-10-31T23:39:42.222294897+05:30","level":"INFO","msg":"sender: started","stream_id":"bp8bo31t"}
+{"time":"2024-10-31T23:39:42.222230354+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bp8bo31t"}}
+{"time":"2024-10-31T23:39:42.222236382+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bp8bo31t"}}
+{"time":"2024-10-31T23:39:42.661542252+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T23:39:50.493271033+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2024-10-31T23:39:52.850566776+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2024-10-31T23:40:25.298972891+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T23:40:25.299799797+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T23:40:26.261941623+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.680687943},{"desc":"uploading config.yaml","runtime_seconds":0.354037986,"progress":"734B/734B"},{"desc":"uploading output.log","runtime_seconds":0.35402135,"progress":"611B/611B"}],"total_operations":3}}
+{"time":"2024-10-31T23:40:27.211166362+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}

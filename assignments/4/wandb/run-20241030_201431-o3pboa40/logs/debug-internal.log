@@ -1,0 +1,17 @@
+{"time":"2024-10-30T20:14:31.926800292+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T20:14:31.926834182+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_201431-o3pboa40/logs/debug-core.log"}
+{"time":"2024-10-30T20:14:32.043027029+05:30","level":"INFO","msg":"created new stream","id":"o3pboa40"}
+{"time":"2024-10-30T20:14:32.043081054+05:30","level":"INFO","msg":"stream: started","id":"o3pboa40"}
+{"time":"2024-10-30T20:14:32.043181612+05:30","level":"INFO","msg":"sender: started","stream_id":"o3pboa40"}
+{"time":"2024-10-30T20:14:32.043116936+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"o3pboa40"}}
+{"time":"2024-10-30T20:14:32.04319459+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"o3pboa40"}}
+{"time":"2024-10-30T20:14:32.467311716+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T20:14:32.823298715+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T20:14:32.824167259+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T20:14:33.8078236+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.296105431}],"total_operations":1}}
+{"time":"2024-10-30T20:14:35.761571356+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T20:14:37.625618317+05:30","level":"INFO","msg":"stream: closing","id":"o3pboa40"}
+{"time":"2024-10-30T20:14:37.625659394+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"o3pboa40"}}
+{"time":"2024-10-30T20:14:37.625692104+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"o3pboa40"}}
+{"time":"2024-10-30T20:14:37.625727521+05:30","level":"INFO","msg":"sender: closed","stream_id":"o3pboa40"}
+{"time":"2024-10-30T20:14:37.626461347+05:30","level":"INFO","msg":"stream: closed","id":"o3pboa40"}

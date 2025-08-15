@@ -1,0 +1,28 @@
+Running with config: {'layers': [10, 16, 8], 'learning_rate': 0.01, 'epochs': 100, 'batch_size': 32, 'activation': 'relu', 'optimizer': 'sgd'}
+Validation cost at epoch 0: 124.61709766455097
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_multiclass.py", line 175, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_multiclass.py", line 143, in hyperparameter_tuning
+    costs = model.fit(X_train, y_train, X_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 421, in fit
+    self._sgd(X_train, y_train)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 486, in _sgd
+    dW, db = self.backpropagation(activations, zs, y_sample)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 405, in backpropagation
+    delta = np.dot(delta, self.weights[i+1].T) * self.activation_functions[self.activation][1](zs[i])
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_multiclass.py", line 175, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_multiclass.py", line 143, in hyperparameter_tuning
+    costs = model.fit(X_train, y_train, X_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 421, in fit
+    self._sgd(X_train, y_train)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 486, in _sgd
+    dW, db = self.backpropagation(activations, zs, y_sample)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 405, in backpropagation
+    delta = np.dot(delta, self.weights[i+1].T) * self.activation_functions[self.activation][1](zs[i])
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt

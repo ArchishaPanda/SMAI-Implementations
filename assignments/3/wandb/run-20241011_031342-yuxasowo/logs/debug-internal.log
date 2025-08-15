@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:13:42.726869814+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:13:42.726885015+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_031342-yuxasowo/logs/debug-core.log"}
+{"time":"2024-10-11T03:13:42.742146953+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:13:42.745898772+05:30","level":"INFO","msg":"created new stream","id":"yuxasowo"}
+{"time":"2024-10-11T03:13:42.745923111+05:30","level":"INFO","msg":"stream: started","id":"yuxasowo"}
+{"time":"2024-10-11T03:13:42.745946084+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"yuxasowo"}}
+{"time":"2024-10-11T03:13:42.745973638+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"yuxasowo"}}
+{"time":"2024-10-11T03:13:42.745967262+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"yuxasowo"}}
+{"time":"2024-10-11T03:13:43.095465601+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:13:43.096067626+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:13:44.792432341+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:13:44.79249321+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:13:46.68873727+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:13:48.046988958+05:30","level":"INFO","msg":"stream: closing","id":"yuxasowo"}
+{"time":"2024-10-11T03:13:48.04700573+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"yuxasowo"}}
+{"time":"2024-10-11T03:13:48.047025778+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"yuxasowo"}}
+{"time":"2024-10-11T03:13:48.047019941+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"yuxasowo"}}
+{"time":"2024-10-11T03:13:48.047091729+05:30","level":"INFO","msg":"stream: closed","id":"yuxasowo"}

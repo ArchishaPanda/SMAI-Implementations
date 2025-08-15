@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:26:04.132329013+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:26:04.132353166+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_162604-a4sncdbv/logs/debug-core.log"}
+{"time":"2024-11-02T16:26:04.249193889+05:30","level":"INFO","msg":"created new stream","id":"a4sncdbv"}
+{"time":"2024-11-02T16:26:04.249244742+05:30","level":"INFO","msg":"stream: started","id":"a4sncdbv"}
+{"time":"2024-11-02T16:26:04.249307604+05:30","level":"INFO","msg":"sender: started","stream_id":"a4sncdbv"}
+{"time":"2024-11-02T16:26:04.249297051+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"a4sncdbv"}}
+{"time":"2024-11-02T16:26:04.249353737+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"a4sncdbv"}}
+{"time":"2024-11-02T16:26:04.660478326+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:26:23.24158784+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:26:23.242569044+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:26:24.242239555+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.69460767},{"desc":"uploading wandb-summary.json","runtime_seconds":0.666746307,"progress":"317B/317B"},{"desc":"uploading config.yaml","runtime_seconds":0.372614646,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.372598433,"progress":"124B/124B"}],"total_operations":4}}
+{"time":"2024-11-02T16:26:25.171180842+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:26:26.580283142+05:30","level":"INFO","msg":"stream: closing","id":"a4sncdbv"}
+{"time":"2024-11-02T16:26:26.580321378+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"a4sncdbv"}}
+{"time":"2024-11-02T16:26:26.580364058+05:30","level":"INFO","msg":"sender: closed","stream_id":"a4sncdbv"}
+{"time":"2024-11-02T16:26:26.580354768+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"a4sncdbv"}}
+{"time":"2024-11-02T16:26:26.581099434+05:30","level":"INFO","msg":"stream: closed","id":"a4sncdbv"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T14:40:39.102734435+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T14:40:39.102754515+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_144039-suww3zme/logs/debug-core.log"}
+{"time":"2024-10-31T14:40:39.219079062+05:30","level":"INFO","msg":"created new stream","id":"suww3zme"}
+{"time":"2024-10-31T14:40:39.219160255+05:30","level":"INFO","msg":"stream: started","id":"suww3zme"}
+{"time":"2024-10-31T14:40:39.219208465+05:30","level":"INFO","msg":"sender: started","stream_id":"suww3zme"}
+{"time":"2024-10-31T14:40:39.219201952+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"suww3zme"}}
+{"time":"2024-10-31T14:40:39.219255665+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"suww3zme"}}
+{"time":"2024-10-31T14:40:39.667951214+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T14:41:36.922855543+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T14:41:36.924070104+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T14:41:37.923419305+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.66794607},{"desc":"uploading config.yaml","runtime_seconds":0.343650934,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.34363826,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T14:41:38.875459779+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T14:41:40.259469695+05:30","level":"INFO","msg":"stream: closing","id":"suww3zme"}
+{"time":"2024-10-31T14:41:40.259501332+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"suww3zme"}}
+{"time":"2024-10-31T14:41:40.259531861+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"suww3zme"}}
+{"time":"2024-10-31T14:41:40.259565018+05:30","level":"INFO","msg":"sender: closed","stream_id":"suww3zme"}
+{"time":"2024-10-31T14:41:40.260674892+05:30","level":"INFO","msg":"stream: closed","id":"suww3zme"}

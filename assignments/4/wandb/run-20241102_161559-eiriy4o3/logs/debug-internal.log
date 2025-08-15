@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:15:59.227021423+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:15:59.227040098+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_161559-eiriy4o3/logs/debug-core.log"}
+{"time":"2024-11-02T16:15:59.343151172+05:30","level":"INFO","msg":"created new stream","id":"eiriy4o3"}
+{"time":"2024-11-02T16:15:59.343243178+05:30","level":"INFO","msg":"stream: started","id":"eiriy4o3"}
+{"time":"2024-11-02T16:15:59.343431041+05:30","level":"INFO","msg":"sender: started","stream_id":"eiriy4o3"}
+{"time":"2024-11-02T16:15:59.343289051+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"eiriy4o3"}}
+{"time":"2024-11-02T16:15:59.343343754+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"eiriy4o3"}}
+{"time":"2024-11-02T16:15:59.751011147+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:16:55.003746713+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:16:55.004743711+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:16:56.004367121+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.626137278},{"desc":"uploading config.yaml","runtime_seconds":0.304781136,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.304765858,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-11-02T16:16:56.994285305+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:16:58.386296638+05:30","level":"INFO","msg":"stream: closing","id":"eiriy4o3"}
+{"time":"2024-11-02T16:16:58.386346685+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"eiriy4o3"}}
+{"time":"2024-11-02T16:16:58.386379514+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"eiriy4o3"}}
+{"time":"2024-11-02T16:16:58.386437897+05:30","level":"INFO","msg":"sender: closed","stream_id":"eiriy4o3"}
+{"time":"2024-11-02T16:16:58.38744144+05:30","level":"INFO","msg":"stream: closed","id":"eiriy4o3"}

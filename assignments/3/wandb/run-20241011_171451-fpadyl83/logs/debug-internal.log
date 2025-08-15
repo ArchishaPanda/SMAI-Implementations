@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:14:51.85132676+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:14:51.851340377+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_171451-fpadyl83/logs/debug-core.log"}
+{"time":"2024-10-11T17:14:52.008142782+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:14:52.010666666+05:30","level":"INFO","msg":"created new stream","id":"fpadyl83"}
+{"time":"2024-10-11T17:14:52.010681281+05:30","level":"INFO","msg":"stream: started","id":"fpadyl83"}
+{"time":"2024-10-11T17:14:52.010698898+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"fpadyl83"}}
+{"time":"2024-10-11T17:14:52.01069155+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"fpadyl83"}}
+{"time":"2024-10-11T17:14:52.010733366+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"fpadyl83"}}
+{"time":"2024-10-11T17:14:52.773411361+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:14:52.77404739+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:16:47.298054366+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:16:47.298130984+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:16:55.971938291+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:16:57.311161098+05:30","level":"INFO","msg":"stream: closing","id":"fpadyl83"}
+{"time":"2024-10-11T17:16:57.31118467+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"fpadyl83"}}
+{"time":"2024-10-11T17:16:57.311208843+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"fpadyl83"}}
+{"time":"2024-10-11T17:16:57.311256922+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"fpadyl83"}}
+{"time":"2024-10-11T17:16:57.311276096+05:30","level":"INFO","msg":"stream: closed","id":"fpadyl83"}

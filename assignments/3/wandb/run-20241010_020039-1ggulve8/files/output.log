@@ -1,0 +1,12 @@
+Running with config: {'layers': [10, 16, 8], 'learning_rate': 0.1, 'epochs': 1000, 'batch_size': 32, 'activation': 'sigmoid', 'optimizer': 'mini_batch_gd'}
+Validation cost at epoch 0: 126.03575139608951
+Validation cost at epoch 100: 123.47009178816941
+Validation cost at epoch 200: 123.2468206403311
+Validation cost at epoch 300: 122.93766908803704
+Validation cost at epoch 400: 122.5688186872902
+Validation cost at epoch 500: 122.16664863455345
+Validation cost at epoch 600: 121.73331746190566
+Validation cost at epoch 700: 121.36540421876408
+Validation cost at epoch 800: 121.14089834396333
+Validation cost at epoch 900: 121.04453530654907
+Early stopping at epoch 985

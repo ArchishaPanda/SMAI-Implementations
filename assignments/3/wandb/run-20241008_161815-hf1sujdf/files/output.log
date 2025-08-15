@@ -1,0 +1,22 @@
+Cost at epoch 0: 23.90172171965518
+Validation cost at epoch 0: 22.846981526267548
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 72, in <module>
+    MLP_on_Wine_Quality_dataset()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 63, in MLP_on_Wine_Quality_dataset
+    mlp.fit(x_train, y_train, x_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 189, in fit
+    val_f1 = metric_val.f1_score_macro()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/performance_measures/metrics.py", line 67, in f1_score_macro
+    tp = np.sum((self.y_true == c) & (self.y_pred == c))
+ValueError: operands could not be broadcast together with shapes (114,6) (114,)
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 72, in <module>
+    MLP_on_Wine_Quality_dataset()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 63, in MLP_on_Wine_Quality_dataset
+    mlp.fit(x_train, y_train, x_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 189, in fit
+    val_f1 = metric_val.f1_score_macro()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/performance_measures/metrics.py", line 67, in f1_score_macro
+    tp = np.sum((self.y_true == c) & (self.y_pred == c))
+ValueError: operands could not be broadcast together with shapes (114,6) (114,)

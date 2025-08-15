@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:01:51.405306995+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:01:51.40531523+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_170151-yi2lrrym/logs/debug-core.log"}
+{"time":"2024-10-11T17:01:51.42513299+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:01:51.42780863+05:30","level":"INFO","msg":"created new stream","id":"yi2lrrym"}
+{"time":"2024-10-11T17:01:51.427820077+05:30","level":"INFO","msg":"stream: started","id":"yi2lrrym"}
+{"time":"2024-10-11T17:01:51.427836013+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"yi2lrrym"}}
+{"time":"2024-10-11T17:01:51.427864738+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"yi2lrrym"}}
+{"time":"2024-10-11T17:01:51.427896334+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"yi2lrrym"}}
+{"time":"2024-10-11T17:01:51.931874901+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:01:51.933098339+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:01:56.777728958+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:01:56.782845099+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:01:58.872235038+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:02:00.294542946+05:30","level":"INFO","msg":"stream: closing","id":"yi2lrrym"}
+{"time":"2024-10-11T17:02:00.294564853+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"yi2lrrym"}}
+{"time":"2024-10-11T17:02:00.29459069+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"yi2lrrym"}}
+{"time":"2024-10-11T17:02:00.294644746+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"yi2lrrym"}}
+{"time":"2024-10-11T17:02:00.294682262+05:30","level":"INFO","msg":"stream: closed","id":"yi2lrrym"}

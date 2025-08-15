@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:14:55.654618646+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:14:55.654644214+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_161455-3k55ydxt/logs/debug-core.log"}
+{"time":"2024-11-02T16:14:55.770038979+05:30","level":"INFO","msg":"created new stream","id":"3k55ydxt"}
+{"time":"2024-11-02T16:14:55.770118402+05:30","level":"INFO","msg":"stream: started","id":"3k55ydxt"}
+{"time":"2024-11-02T16:14:55.770195212+05:30","level":"INFO","msg":"sender: started","stream_id":"3k55ydxt"}
+{"time":"2024-11-02T16:14:55.770217518+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"3k55ydxt"}}
+{"time":"2024-11-02T16:14:55.770187105+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"3k55ydxt"}}
+{"time":"2024-11-02T16:14:56.174248227+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:15:51.379034112+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:15:51.379937924+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:15:52.379783642+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.695048942}],"total_operations":1}}
+{"time":"2024-11-02T16:15:52.597440127+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:15:53.988273943+05:30","level":"INFO","msg":"stream: closing","id":"3k55ydxt"}
+{"time":"2024-11-02T16:15:53.988333866+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"3k55ydxt"}}
+{"time":"2024-11-02T16:15:53.988363209+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"3k55ydxt"}}
+{"time":"2024-11-02T16:15:53.988391672+05:30","level":"INFO","msg":"sender: closed","stream_id":"3k55ydxt"}
+{"time":"2024-11-02T16:15:53.989340918+05:30","level":"INFO","msg":"stream: closed","id":"3k55ydxt"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T17:25:06.553161498+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T17:25:06.553181043+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_172506-rpoc75en/logs/debug-core.log"}
+{"time":"2024-10-11T17:25:06.579272308+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T17:25:06.582066978+05:30","level":"INFO","msg":"created new stream","id":"rpoc75en"}
+{"time":"2024-10-11T17:25:06.582081399+05:30","level":"INFO","msg":"stream: started","id":"rpoc75en"}
+{"time":"2024-10-11T17:25:06.582099383+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"rpoc75en"}}
+{"time":"2024-10-11T17:25:06.582122244+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"rpoc75en"}}
+{"time":"2024-10-11T17:25:06.582090932+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"rpoc75en"}}
+{"time":"2024-10-11T17:25:06.944736096+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T17:25:06.945159371+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T17:27:54.302815651+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T17:27:54.302879347+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T17:27:56.624390009+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T17:27:58.095823311+05:30","level":"INFO","msg":"stream: closing","id":"rpoc75en"}
+{"time":"2024-10-11T17:27:58.095839235+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"rpoc75en"}}
+{"time":"2024-10-11T17:27:58.095861896+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"rpoc75en"}}
+{"time":"2024-10-11T17:27:58.095911031+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"rpoc75en"}}
+{"time":"2024-10-11T17:27:58.095919336+05:30","level":"INFO","msg":"stream: closed","id":"rpoc75en"}

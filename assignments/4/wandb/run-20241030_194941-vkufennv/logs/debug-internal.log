@@ -1,0 +1,17 @@
+{"time":"2024-10-30T19:49:41.978430338+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:49:41.978458726+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_194941-vkufennv/logs/debug-core.log"}
+{"time":"2024-10-30T19:49:42.095328499+05:30","level":"INFO","msg":"created new stream","id":"vkufennv"}
+{"time":"2024-10-30T19:49:42.095402705+05:30","level":"INFO","msg":"stream: started","id":"vkufennv"}
+{"time":"2024-10-30T19:49:42.095477102+05:30","level":"INFO","msg":"sender: started","stream_id":"vkufennv"}
+{"time":"2024-10-30T19:49:42.095434835+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vkufennv"}}
+{"time":"2024-10-30T19:49:42.095550502+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vkufennv"}}
+{"time":"2024-10-30T19:49:42.521376869+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:50:11.369513076+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:50:11.370444191+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:50:12.370169031+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.712994035}],"total_operations":1}}
+{"time":"2024-10-30T19:50:12.579798302+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:50:14.247751857+05:30","level":"INFO","msg":"stream: closing","id":"vkufennv"}
+{"time":"2024-10-30T19:50:14.247786513+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vkufennv"}}
+{"time":"2024-10-30T19:50:14.247814027+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vkufennv"}}
+{"time":"2024-10-30T19:50:14.247835003+05:30","level":"INFO","msg":"sender: closed","stream_id":"vkufennv"}
+{"time":"2024-10-30T19:50:14.248606202+05:30","level":"INFO","msg":"stream: closed","id":"vkufennv"}

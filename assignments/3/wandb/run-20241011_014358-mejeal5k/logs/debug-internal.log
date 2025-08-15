@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:43:58.481611603+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:43:58.481625627+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_014358-mejeal5k/logs/debug-core.log"}
+{"time":"2024-10-11T01:43:58.495413783+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:43:58.498765936+05:30","level":"INFO","msg":"created new stream","id":"mejeal5k"}
+{"time":"2024-10-11T01:43:58.498781754+05:30","level":"INFO","msg":"stream: started","id":"mejeal5k"}
+{"time":"2024-10-11T01:43:58.49880192+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mejeal5k"}}
+{"time":"2024-10-11T01:43:58.49883648+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mejeal5k"}}
+{"time":"2024-10-11T01:43:58.498849088+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mejeal5k"}}
+{"time":"2024-10-11T01:43:59.001575353+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:43:59.002808512+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:44:00.859365382+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:44:00.859424363+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:44:02.958599716+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:44:04.495408099+05:30","level":"INFO","msg":"stream: closing","id":"mejeal5k"}
+{"time":"2024-10-11T01:44:04.495417749+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mejeal5k"}}
+{"time":"2024-10-11T01:44:04.495429275+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mejeal5k"}}
+{"time":"2024-10-11T01:44:04.49547595+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mejeal5k"}}
+{"time":"2024-10-11T01:44:04.495479368+05:30","level":"INFO","msg":"stream: closed","id":"mejeal5k"}

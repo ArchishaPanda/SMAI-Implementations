@@ -1,0 +1,17 @@
+{"time":"2024-10-31T19:44:26.409543189+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T19:44:26.409564678+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_194426-lahvfgmv/logs/debug-core.log"}
+{"time":"2024-10-31T19:44:26.527228721+05:30","level":"INFO","msg":"created new stream","id":"lahvfgmv"}
+{"time":"2024-10-31T19:44:26.527313881+05:30","level":"INFO","msg":"stream: started","id":"lahvfgmv"}
+{"time":"2024-10-31T19:44:26.527539137+05:30","level":"INFO","msg":"sender: started","stream_id":"lahvfgmv"}
+{"time":"2024-10-31T19:44:26.527392248+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lahvfgmv"}}
+{"time":"2024-10-31T19:44:26.527428067+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lahvfgmv"}}
+{"time":"2024-10-31T19:44:26.965475961+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T19:45:00.599032515+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T19:45:00.600155051+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T19:45:01.562356129+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.668418231},{"desc":"uploading config.yaml","runtime_seconds":0.301421324,"progress":"732B/732B"},{"desc":"uploading output.log","runtime_seconds":0.301409246,"progress":"128B/128B"}],"total_operations":3}}
+{"time":"2024-10-31T19:45:01.950115607+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T19:45:03.343751316+05:30","level":"INFO","msg":"stream: closing","id":"lahvfgmv"}
+{"time":"2024-10-31T19:45:03.343793982+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lahvfgmv"}}
+{"time":"2024-10-31T19:45:03.343820236+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lahvfgmv"}}
+{"time":"2024-10-31T19:45:03.343861582+05:30","level":"INFO","msg":"sender: closed","stream_id":"lahvfgmv"}
+{"time":"2024-10-31T19:45:03.344652009+05:30","level":"INFO","msg":"stream: closed","id":"lahvfgmv"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:39:32.598347491+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:39:32.598369869+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_103932-xmv48vjp/logs/debug-core.log"}
+{"time":"2024-10-31T10:39:32.713574067+05:30","level":"INFO","msg":"created new stream","id":"xmv48vjp"}
+{"time":"2024-10-31T10:39:32.713637751+05:30","level":"INFO","msg":"stream: started","id":"xmv48vjp"}
+{"time":"2024-10-31T10:39:32.713744796+05:30","level":"INFO","msg":"sender: started","stream_id":"xmv48vjp"}
+{"time":"2024-10-31T10:39:32.713723231+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"xmv48vjp"}}
+{"time":"2024-10-31T10:39:32.71371298+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"xmv48vjp"}}
+{"time":"2024-10-31T10:39:33.14137224+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:40:30.464734414+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:40:30.465817924+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:40:31.465265265+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.698312273},{"desc":"uploading config.yaml","runtime_seconds":0.377233537,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.377221353,"progress":"125B/125B"}],"total_operations":3}}
+{"time":"2024-10-31T10:40:31.806798289+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:40:33.185713985+05:30","level":"INFO","msg":"stream: closing","id":"xmv48vjp"}
+{"time":"2024-10-31T10:40:33.18574686+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"xmv48vjp"}}
+{"time":"2024-10-31T10:40:33.185781497+05:30","level":"INFO","msg":"sender: closed","stream_id":"xmv48vjp"}
+{"time":"2024-10-31T10:40:33.185773705+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"xmv48vjp"}}
+{"time":"2024-10-31T10:40:33.186851932+05:30","level":"INFO","msg":"stream: closed","id":"xmv48vjp"}

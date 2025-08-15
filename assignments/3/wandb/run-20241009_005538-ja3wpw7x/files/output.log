@@ -1,0 +1,5 @@
+Validation cost at epoch 0: 17.093362838232018
+Cost at epoch 0: 18.455361913989602
+Validation cost at epoch 100: 15.59273397596085
+Cost at epoch 100: 14.985609927005088
+Early stopping at epoch 137

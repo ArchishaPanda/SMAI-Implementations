@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:33:35.364298049+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:33:35.364315758+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_163335-5zaun5gk/logs/debug-core.log"}
+{"time":"2024-11-02T16:33:35.479008205+05:30","level":"INFO","msg":"created new stream","id":"5zaun5gk"}
+{"time":"2024-11-02T16:33:35.479055779+05:30","level":"INFO","msg":"stream: started","id":"5zaun5gk"}
+{"time":"2024-11-02T16:33:35.479103337+05:30","level":"INFO","msg":"sender: started","stream_id":"5zaun5gk"}
+{"time":"2024-11-02T16:33:35.479107154+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"5zaun5gk"}}
+{"time":"2024-11-02T16:33:35.47909689+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"5zaun5gk"}}
+{"time":"2024-11-02T16:33:36.069015433+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:34:14.383632496+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:34:14.384591293+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:34:15.384302748+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.688987944},{"desc":"uploading config.yaml","runtime_seconds":0.360257648,"progress":"702B/702B"}],"total_operations":2}}
+{"time":"2024-11-02T16:34:15.608850282+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:34:17.010856074+05:30","level":"INFO","msg":"stream: closing","id":"5zaun5gk"}
+{"time":"2024-11-02T16:34:17.010896124+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"5zaun5gk"}}
+{"time":"2024-11-02T16:34:17.010948011+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"5zaun5gk"}}
+{"time":"2024-11-02T16:34:17.011044584+05:30","level":"INFO","msg":"sender: closed","stream_id":"5zaun5gk"}
+{"time":"2024-11-02T16:34:17.011850148+05:30","level":"INFO","msg":"stream: closed","id":"5zaun5gk"}

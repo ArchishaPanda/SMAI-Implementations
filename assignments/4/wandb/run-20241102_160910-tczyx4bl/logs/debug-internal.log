@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:09:10.87459499+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:09:10.874620275+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_160910-tczyx4bl/logs/debug-core.log"}
+{"time":"2024-11-02T16:09:10.989420619+05:30","level":"INFO","msg":"created new stream","id":"tczyx4bl"}
+{"time":"2024-11-02T16:09:10.989494002+05:30","level":"INFO","msg":"stream: started","id":"tczyx4bl"}
+{"time":"2024-11-02T16:09:10.989616667+05:30","level":"INFO","msg":"sender: started","stream_id":"tczyx4bl"}
+{"time":"2024-11-02T16:09:10.989522272+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"tczyx4bl"}}
+{"time":"2024-11-02T16:09:10.989591801+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"tczyx4bl"}}
+{"time":"2024-11-02T16:09:11.430823918+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:09:45.508299906+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:09:45.509536251+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:09:46.508900656+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.701730777},{"desc":"uploading output.log","runtime_seconds":0.376760307,"progress":"124B/124B"}],"total_operations":2}}
+{"time":"2024-11-02T16:09:46.785179029+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:09:48.176436851+05:30","level":"INFO","msg":"stream: closing","id":"tczyx4bl"}
+{"time":"2024-11-02T16:09:48.176488154+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"tczyx4bl"}}
+{"time":"2024-11-02T16:09:48.176537022+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"tczyx4bl"}}
+{"time":"2024-11-02T16:09:48.176566683+05:30","level":"INFO","msg":"sender: closed","stream_id":"tczyx4bl"}
+{"time":"2024-11-02T16:09:48.177217912+05:30","level":"INFO","msg":"stream: closed","id":"tczyx4bl"}

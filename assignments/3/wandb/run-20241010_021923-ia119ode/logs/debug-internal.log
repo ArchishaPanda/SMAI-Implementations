@@ -1,0 +1,18 @@
+{"time":"2024-10-10T02:19:23.416353932+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T02:19:23.416374157+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_021923-ia119ode/logs/debug-core.log"}
+{"time":"2024-10-10T02:19:23.416550698+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T02:19:23.419364723+05:30","level":"INFO","msg":"created new stream","id":"ia119ode"}
+{"time":"2024-10-10T02:19:23.419392704+05:30","level":"INFO","msg":"stream: started","id":"ia119ode"}
+{"time":"2024-10-10T02:19:23.419428687+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ia119ode"}}
+{"time":"2024-10-10T02:19:23.419405376+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ia119ode"}}
+{"time":"2024-10-10T02:19:23.419454873+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ia119ode"}}
+{"time":"2024-10-10T02:19:23.787045426+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T02:19:23.787208348+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T02:20:19.845584824+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T02:20:19.845621018+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T02:20:21.873209356+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T02:20:23.298542642+05:30","level":"INFO","msg":"stream: closing","id":"ia119ode"}
+{"time":"2024-10-10T02:20:23.298585448+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ia119ode"}}
+{"time":"2024-10-10T02:20:23.298625408+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ia119ode"}}
+{"time":"2024-10-10T02:20:23.298752747+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ia119ode"}}
+{"time":"2024-10-10T02:20:23.298816718+05:30","level":"INFO","msg":"stream: closed","id":"ia119ode"}

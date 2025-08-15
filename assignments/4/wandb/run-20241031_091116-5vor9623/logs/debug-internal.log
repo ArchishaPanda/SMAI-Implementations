@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:11:16.108368894+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:11:16.108396649+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_091116-5vor9623/logs/debug-core.log"}
+{"time":"2024-10-31T09:11:16.225200195+05:30","level":"INFO","msg":"created new stream","id":"5vor9623"}
+{"time":"2024-10-31T09:11:16.22526339+05:30","level":"INFO","msg":"stream: started","id":"5vor9623"}
+{"time":"2024-10-31T09:11:16.2253352+05:30","level":"INFO","msg":"sender: started","stream_id":"5vor9623"}
+{"time":"2024-10-31T09:11:16.225347341+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"5vor9623"}}
+{"time":"2024-10-31T09:11:16.225318588+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"5vor9623"}}
+{"time":"2024-10-31T09:11:16.658127494+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:11:17.047271743+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:11:17.04817036+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:11:18.033245246+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":0.083350039}],"total_operations":1}}
+{"time":"2024-10-31T09:11:19.179611598+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:11:20.562953373+05:30","level":"INFO","msg":"stream: closing","id":"5vor9623"}
+{"time":"2024-10-31T09:11:20.562997156+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"5vor9623"}}
+{"time":"2024-10-31T09:11:20.563037736+05:30","level":"INFO","msg":"sender: closed","stream_id":"5vor9623"}
+{"time":"2024-10-31T09:11:20.563035886+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"5vor9623"}}
+{"time":"2024-10-31T09:11:20.563799484+05:30","level":"INFO","msg":"stream: closed","id":"5vor9623"}

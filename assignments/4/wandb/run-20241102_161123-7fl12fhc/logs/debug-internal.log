@@ -1,0 +1,17 @@
+{"time":"2024-11-02T16:11:23.476876232+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T16:11:23.476906052+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_161123-7fl12fhc/logs/debug-core.log"}
+{"time":"2024-11-02T16:11:23.592879153+05:30","level":"INFO","msg":"created new stream","id":"7fl12fhc"}
+{"time":"2024-11-02T16:11:23.592960902+05:30","level":"INFO","msg":"stream: started","id":"7fl12fhc"}
+{"time":"2024-11-02T16:11:23.593072835+05:30","level":"INFO","msg":"sender: started","stream_id":"7fl12fhc"}
+{"time":"2024-11-02T16:11:23.593009387+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"7fl12fhc"}}
+{"time":"2024-11-02T16:11:23.593072272+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"7fl12fhc"}}
+{"time":"2024-11-02T16:11:24.023889765+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T16:11:51.612456681+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T16:11:51.613642416+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T16:11:52.6130817+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.710400995},{"desc":"uploading output.log","runtime_seconds":0.389405405,"progress":"123B/123B"},{"desc":"uploading config.yaml","runtime_seconds":0.389386245,"progress":"701B/701B"}],"total_operations":3}}
+{"time":"2024-11-02T16:11:52.838955164+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T16:11:54.219924864+05:30","level":"INFO","msg":"stream: closing","id":"7fl12fhc"}
+{"time":"2024-11-02T16:11:54.219961419+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"7fl12fhc"}}
+{"time":"2024-11-02T16:11:54.220012719+05:30","level":"INFO","msg":"sender: closed","stream_id":"7fl12fhc"}
+{"time":"2024-11-02T16:11:54.219999052+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"7fl12fhc"}}
+{"time":"2024-11-02T16:11:54.220759096+05:30","level":"INFO","msg":"stream: closed","id":"7fl12fhc"}

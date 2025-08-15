@@ -1,0 +1,4 @@
+Running with config: {'activation': 'sigmoid', 'batch_size': 32, 'epochs': 1000, 'layers': [10, 64, 32, 8], 'learning_rate': 0.1, 'optimizer': 'mini_batch_gd'}
+Cost at epoch 0: 126.37710256916134
+Cost at epoch 100: 123.9718837346766
+[34m[1mwandb[0m: Ctrl + C detected. Stopping sweep.

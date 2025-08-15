@@ -1,0 +1,56 @@
+{"time":"2024-10-31T09:28:33.59813905+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:28:33.598171867+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_092833-4l4t1fkf/logs/debug-core.log"}
+{"time":"2024-10-31T09:28:33.714396593+05:30","level":"INFO","msg":"created new stream","id":"4l4t1fkf"}
+{"time":"2024-10-31T09:28:33.714479759+05:30","level":"INFO","msg":"stream: started","id":"4l4t1fkf"}
+{"time":"2024-10-31T09:28:33.714582886+05:30","level":"INFO","msg":"sender: started","stream_id":"4l4t1fkf"}
+{"time":"2024-10-31T09:28:33.714561503+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4l4t1fkf"}}
+{"time":"2024-10-31T09:28:33.714635589+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"4l4t1fkf"}}
+{"time":"2024-10-31T09:28:34.145549648+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:29:22.319009777+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2024-10-31T09:29:31.858925981+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:29:31.860122171+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:29:32.138880196+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:29:32.178564789+05:30","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:29:32.178622932+05:30","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: returned error 404 Not Found: {\"errors\":[{\"message\":\"run CNN_Multi_Label_Classification/4l4t1fkf not found during createRunFiles\",\"path\":[\"createRunFiles\"]}],\"data\":{\"createRunFiles\":null}}"}
+{"time":"2024-10-31T09:29:32.859440098+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":0.997736496,"error_status":"retrying HTTP 409 Conflict"}],"total_operations":1}}
+{"time":"2024-10-31T09:29:34.890374133+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:29:35.238426138+05:30","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/4l4t1fkf/file_stream"}
+{"time":"2024-10-31T09:29:35.238502771+05:30","level":"ERROR+4","msg":"filestream: fatal error: filestream: failed to upload: 404 Not Found path=files/panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/4l4t1fkf/file_stream: {\"error\":\"run CNN_Multi_Label_Classification/4l4t1fkf not found while streaming file\"}"}
+{"time":"2024-10-31T09:29:39.595351334+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:29:48.574000686+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:30:05.556091632+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:30:32.889698221+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":61.027988522,"error_status":"retrying HTTP 409 Conflict"}],"total_operations":1}}
+{"time":"2024-10-31T09:30:43.808777221+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:31:32.921102829+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":121.059393758,"error_status":"retrying HTTP 409 Conflict"}],"total_operations":1}}
+{"time":"2024-10-31T09:31:44.084109404+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:32:32.953581027+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":181.091870995,"error_status":"retrying HTTP 409 Conflict"}],"total_operations":1}}
+{"time":"2024-10-31T09:32:44.384660557+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:33:32.985197779+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run config","runtime_seconds":241.123491754,"error_status":"retrying HTTP 409 Conflict"}],"total_operations":1}}
+{"time":"2024-10-31T09:33:44.663105536+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:33:55.057966534+05:30","level":"INFO","msg":"stream: closing","id":"4l4t1fkf"}
+{"time":"2024-10-31T09:34:44.937339681+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:35:45.225214708+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:36:45.508751206+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:37:45.792658854+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:38:46.067718151+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:39:31.862946821+05:30","level":"WARN","msg":"sender: taking a long time","seconds":600.001121702,"work":"WorkRecord(*service_go_proto.Request_Defer); Control(local:true  always_send:true)"}
+{"time":"2024-10-31T09:39:46.35157608+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:40:46.625010516+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:41:46.911921992+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:42:47.196655926+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:43:47.473590912+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:44:47.74362962+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:45:48.031745513+05:30","level":"INFO","msg":"api: retrying HTTP error","status":409,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:45:48.032266745+05:30","level":"ERROR","msg":"sender: sendConfig:","error":"api: failed sending: POST https://api.wandb.ai/graphql giving up after 21 attempt(s)"}
+{"time":"2024-10-31T09:45:48.034906661+05:30","level":"ERROR","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2024-10-31T09:45:48.035134248+05:30","level":"INFO","msg":"sender: succeeded after taking longer than expected","seconds":976.173337268,"work":"WorkRecord(*service_go_proto.Request_Defer); Control(local:true  always_send:true)"}
+{"time":"2024-10-31T09:45:48.355996865+05:30","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:45:48.356083125+05:30","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: returned error 404 Not Found: {\"errors\":[{\"message\":\"run CNN_Multi_Label_Classification/4l4t1fkf not found during createRunFiles\",\"path\":[\"createRunFiles\"]}],\"data\":{\"createRunFiles\":null}}"}
+{"time":"2024-10-31T09:45:48.871924573+05:30","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-31T09:45:48.87310204+05:30","level":"ERROR","msg":"sender: failed to save job artifact: gql.UseArtifact: returned error 404 Not Found: {\"errors\":[{\"message\":\"failed to find run CNN_Multi_Label_Classification/4l4t1fkf\",\"path\":[\"useArtifact\"]}],\"data\":{\"useArtifact\":null}}"}
+{"time":"2024-10-31T09:45:48.924457349+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:45:48.92464252+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"4l4t1fkf"}}
+{"time":"2024-10-31T09:45:48.92469478+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4l4t1fkf"}}
+{"time":"2024-10-31T09:45:48.924719752+05:30","level":"INFO","msg":"sender: closed","stream_id":"4l4t1fkf"}
+{"time":"2024-10-31T09:45:48.924753109+05:30","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: api: failed sending: POST https://api.wandb.ai/graphql giving up after 1 attempt(s): context canceled"}
+{"time":"2024-10-31T09:45:48.925748214+05:30","level":"INFO","msg":"stream: closed","id":"4l4t1fkf"}

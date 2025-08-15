@@ -1,0 +1,18 @@
+{"time":"2024-10-08T16:16:07.917107008+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T16:16:07.917132846+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241008_161607-mwdheq18/logs/debug-core.log"}
+{"time":"2024-10-08T16:16:07.928134471+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T16:16:07.932264727+05:30","level":"INFO","msg":"created new stream","id":"mwdheq18"}
+{"time":"2024-10-08T16:16:07.932299243+05:30","level":"INFO","msg":"stream: started","id":"mwdheq18"}
+{"time":"2024-10-08T16:16:07.932335911+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mwdheq18"}}
+{"time":"2024-10-08T16:16:07.93231336+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mwdheq18"}}
+{"time":"2024-10-08T16:16:07.932367597+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mwdheq18"}}
+{"time":"2024-10-08T16:16:08.440783637+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T16:16:08.442493483+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T16:16:08.619470884+05:30","level":"INFO","msg":"stream: closing","id":"mwdheq18"}
+{"time":"2024-10-08T16:16:08.619573217+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T16:16:08.61965022+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T16:16:13.47333341+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T16:16:13.84376375+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mwdheq18"}}
+{"time":"2024-10-08T16:16:13.84390814+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mwdheq18"}}
+{"time":"2024-10-08T16:16:13.843898693+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mwdheq18"}}
+{"time":"2024-10-08T16:16:13.844214808+05:30","level":"INFO","msg":"stream: closed","id":"mwdheq18"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-09T02:40:55.342320741+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T02:40:55.342328661+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_024055-qummrasj/logs/debug-core.log"}
+{"time":"2024-10-09T02:40:55.342397573+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T02:40:55.343623468+05:30","level":"INFO","msg":"created new stream","id":"qummrasj"}
+{"time":"2024-10-09T02:40:55.343633094+05:30","level":"INFO","msg":"stream: started","id":"qummrasj"}
+{"time":"2024-10-09T02:40:55.343646424+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"qummrasj"}}
+{"time":"2024-10-09T02:40:55.343663638+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"qummrasj"}}
+{"time":"2024-10-09T02:40:55.34368658+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"qummrasj"}}
+{"time":"2024-10-09T02:40:55.751226639+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T02:40:55.751350297+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T02:40:56.598449695+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T02:40:56.598524316+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T02:40:58.659689048+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T02:41:00.003792209+05:30","level":"INFO","msg":"stream: closing","id":"qummrasj"}
+{"time":"2024-10-09T02:41:00.003802031+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"qummrasj"}}
+{"time":"2024-10-09T02:41:00.003818125+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"qummrasj"}}
+{"time":"2024-10-09T02:41:00.003856647+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"qummrasj"}}
+{"time":"2024-10-09T02:41:00.003859926+05:30","level":"INFO","msg":"stream: closed","id":"qummrasj"}

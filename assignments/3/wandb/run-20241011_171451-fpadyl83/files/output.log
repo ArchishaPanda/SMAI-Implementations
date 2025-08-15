@@ -1,0 +1,11 @@
+Running with config: {'activation': 'relu', 'epochs': 1000, 'layers': [11, 16, 32, 16, 6], 'learning_rate': 0.1, 'optimizer': 'batch_gd'}
+Cost at epoch 0: 20.216898655664348
+Cost at epoch 100: 1.2654258018853173
+Cost at epoch 200: 1.220033454419929
+Cost at epoch 300: 1.2066059402135538
+Cost at epoch 400: 1.2007265630405244
+Cost at epoch 500: 1.1976074907003194
+Cost at epoch 600: 1.1957182161081514
+Cost at epoch 700: 1.19446000784335
+Cost at epoch 800: 1.193563614087472
+Early stopping at epoch 826

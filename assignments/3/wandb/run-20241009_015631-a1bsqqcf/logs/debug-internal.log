@@ -1,0 +1,19 @@
+{"time":"2024-10-09T01:56:31.600236031+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T01:56:31.600242779+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_015631-a1bsqqcf/logs/debug-core.log"}
+{"time":"2024-10-09T01:56:31.600314218+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T01:56:31.601739706+05:30","level":"INFO","msg":"created new stream","id":"a1bsqqcf"}
+{"time":"2024-10-09T01:56:31.601749167+05:30","level":"INFO","msg":"stream: started","id":"a1bsqqcf"}
+{"time":"2024-10-09T01:56:31.60175889+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"a1bsqqcf"}}
+{"time":"2024-10-09T01:56:31.601777815+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"a1bsqqcf"}}
+{"time":"2024-10-09T01:56:31.601816459+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"a1bsqqcf"}}
+{"time":"2024-10-09T01:56:32.026431262+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T01:56:32.026589486+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T01:56:32.329790197+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T01:56:32.329809966+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T01:56:34.257680526+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T01:56:37.173461747+05:30","level":"INFO","msg":"stream: closing","id":"a1bsqqcf"}
+{"time":"2024-10-09T01:56:37.173477393+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"a1bsqqcf"}}
+{"time":"2024-10-09T01:56:37.173489677+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"a1bsqqcf"}}
+{"time":"2024-10-09T01:56:37.17357694+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"a1bsqqcf"}}
+{"time":"2024-10-09T01:56:37.173584554+05:30","level":"INFO","msg":"stream: closed","id":"a1bsqqcf"}
+{"time":"2024-10-09T01:56:37.173594942+05:30","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: api: failed sending: POST https://api.wandb.ai/graphql giving up after 1 attempt(s): context canceled"}

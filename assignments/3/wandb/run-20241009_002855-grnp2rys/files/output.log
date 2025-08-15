@@ -1,0 +1,32 @@
+Cost at epoch 0: 17.86570290374306
+Cost at epoch 0: 17.86570290374306
+Cost at epoch 100: 15.656017995391487
+Cost at epoch 100: 15.656017995391487
+Cost at epoch 200: 14.570037637573797
+Cost at epoch 200: 14.570037637573797
+Cost at epoch 300: 13.767242337287124
+Cost at epoch 300: 13.767242337287124
+Cost at epoch 400: 13.070064719923165
+Cost at epoch 400: 13.070064719923165
+Cost at epoch 500: 12.399304427500299
+Cost at epoch 500: 12.399304427500299
+Cost at epoch 600: 11.880391577619879
+Cost at epoch 600: 11.880391577619879
+Cost at epoch 700: 11.34052315758312
+Cost at epoch 700: 11.34052315758312
+Cost at epoch 800: 10.870821187127236
+Cost at epoch 800: 10.870821187127236
+Cost at epoch 900: 10.446164973235668
+Cost at epoch 900: 10.446164973235668
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 121, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 105, in hyperparameter_tuning
+    y_test = np.argmax(y_test, axis=1) + 3
+UnboundLocalError: local variable 'y_test' referenced before assignment
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 121, in <module>
+    hyperparameter_tuning()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 105, in hyperparameter_tuning
+    y_test = np.argmax(y_test, axis=1) + 3
+UnboundLocalError: local variable 'y_test' referenced before assignment

@@ -1,0 +1,9 @@
+Running with config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.0001, 'num_conv_layers': 1, 'optimizer': 'sgd'}
+[1;34mwandb[0m: 🚀 View run [33mfiery-sweep-21[0m at: [34mhttps://wandb.ai/panda-archisha-iiit-hyderabad/CNN_Multi_Label_Classification/runs/4l4t1fkf[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20241031_092833-4l4t1fkf/logs[0m
+[34m[1mwandb[0m: Agent Starting Run: 963wu6oy with config:
+[34m[1mwandb[0m: 	dropout_rate: 0.2
+[34m[1mwandb[0m: 	epochs: 10
+[34m[1mwandb[0m: 	learning_rate: 0.0001
+[34m[1mwandb[0m: 	num_conv_layers: 1
+[34m[1mwandb[0m: 	optimizer: adam

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:16:22.630591815+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:16:22.630612623+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_091622-ngwzlf7m/logs/debug-core.log"}
+{"time":"2024-10-31T09:16:22.744800413+05:30","level":"INFO","msg":"created new stream","id":"ngwzlf7m"}
+{"time":"2024-10-31T09:16:22.744876962+05:30","level":"INFO","msg":"stream: started","id":"ngwzlf7m"}
+{"time":"2024-10-31T09:16:22.745083935+05:30","level":"INFO","msg":"sender: started","stream_id":"ngwzlf7m"}
+{"time":"2024-10-31T09:16:22.744954569+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ngwzlf7m"}}
+{"time":"2024-10-31T09:16:22.745019819+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ngwzlf7m"}}
+{"time":"2024-10-31T09:16:23.171868152+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:16:52.088284595+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:16:52.089396553+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:16:53.088827934+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.694689873},{"desc":"uploading output.log","runtime_seconds":0.368288502,"progress":"124B/124B"}],"total_operations":2}}
+{"time":"2024-10-31T09:16:53.323941107+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:16:54.735915591+05:30","level":"INFO","msg":"stream: closing","id":"ngwzlf7m"}
+{"time":"2024-10-31T09:16:54.735946718+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ngwzlf7m"}}
+{"time":"2024-10-31T09:16:54.735972957+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ngwzlf7m"}}
+{"time":"2024-10-31T09:16:54.736015946+05:30","level":"INFO","msg":"sender: closed","stream_id":"ngwzlf7m"}
+{"time":"2024-10-31T09:16:54.736787561+05:30","level":"INFO","msg":"stream: closed","id":"ngwzlf7m"}

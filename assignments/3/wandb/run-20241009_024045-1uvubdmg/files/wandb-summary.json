@@ -1,0 +1,1 @@
+{"train_loss":NaN,"accuracy":0.008771929824561403,"_runtime":1.330690699,"f1":0.002898550724637681,"_wandb":{"runtime":1},"_step":10,"epoch":10,"precision":0.0014619883040935672,"_timestamp":1.7284218468860838e+09,"recall":0.16666666666666666,"val_loss":NaN}

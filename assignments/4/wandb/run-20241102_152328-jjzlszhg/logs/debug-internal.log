@@ -1,0 +1,17 @@
+{"time":"2024-11-02T15:23:28.215536087+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-11-02T15:23:28.215562044+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241102_152328-jjzlszhg/logs/debug-core.log"}
+{"time":"2024-11-02T15:23:28.332086232+05:30","level":"INFO","msg":"created new stream","id":"jjzlszhg"}
+{"time":"2024-11-02T15:23:28.332171202+05:30","level":"INFO","msg":"stream: started","id":"jjzlszhg"}
+{"time":"2024-11-02T15:23:28.332296598+05:30","level":"INFO","msg":"sender: started","stream_id":"jjzlszhg"}
+{"time":"2024-11-02T15:23:28.332268427+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"jjzlszhg"}}
+{"time":"2024-11-02T15:23:28.332243615+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"jjzlszhg"}}
+{"time":"2024-11-02T15:23:28.828825541+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-11-02T15:24:31.199031255+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-11-02T15:24:31.20004629+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-11-02T15:24:32.16187116+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.206704526},{"desc":"uploading wandb-summary.json","runtime_seconds":0.182758072,"progress":"328B/328B"}],"total_operations":2}}
+{"time":"2024-11-02T15:24:33.579634411+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-11-02T15:24:34.957771455+05:30","level":"INFO","msg":"stream: closing","id":"jjzlszhg"}
+{"time":"2024-11-02T15:24:34.957827298+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"jjzlszhg"}}
+{"time":"2024-11-02T15:24:34.957859748+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"jjzlszhg"}}
+{"time":"2024-11-02T15:24:34.957883328+05:30","level":"INFO","msg":"sender: closed","stream_id":"jjzlszhg"}
+{"time":"2024-11-02T15:24:34.958965798+05:30","level":"INFO","msg":"stream: closed","id":"jjzlszhg"}

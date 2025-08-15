@@ -1,0 +1,17 @@
+{"time":"2024-10-31T14:35:37.127881831+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T14:35:37.127902719+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_143537-90fc73tt/logs/debug-core.log"}
+{"time":"2024-10-31T14:35:37.24469539+05:30","level":"INFO","msg":"created new stream","id":"90fc73tt"}
+{"time":"2024-10-31T14:35:37.24477736+05:30","level":"INFO","msg":"stream: started","id":"90fc73tt"}
+{"time":"2024-10-31T14:35:37.244886366+05:30","level":"INFO","msg":"sender: started","stream_id":"90fc73tt"}
+{"time":"2024-10-31T14:35:37.24485796+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"90fc73tt"}}
+{"time":"2024-10-31T14:35:37.244876413+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"90fc73tt"}}
+{"time":"2024-10-31T14:35:37.686972224+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T14:36:06.327119081+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T14:36:06.328310931+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T14:36:07.327627828+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.697308374},{"desc":"uploading output.log","runtime_seconds":0.375998626,"progress":"123B/123B"}],"total_operations":2}}
+{"time":"2024-10-31T14:36:07.645418642+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T14:36:09.041370505+05:30","level":"INFO","msg":"stream: closing","id":"90fc73tt"}
+{"time":"2024-10-31T14:36:09.041410355+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"90fc73tt"}}
+{"time":"2024-10-31T14:36:09.041447038+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"90fc73tt"}}
+{"time":"2024-10-31T14:36:09.041471222+05:30","level":"INFO","msg":"sender: closed","stream_id":"90fc73tt"}
+{"time":"2024-10-31T14:36:09.042284358+05:30","level":"INFO","msg":"stream: closed","id":"90fc73tt"}

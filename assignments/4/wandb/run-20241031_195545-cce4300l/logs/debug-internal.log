@@ -1,0 +1,17 @@
+{"time":"2024-10-31T19:55:45.277692977+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T19:55:45.27771388+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_195545-cce4300l/logs/debug-core.log"}
+{"time":"2024-10-31T19:55:45.394075882+05:30","level":"INFO","msg":"created new stream","id":"cce4300l"}
+{"time":"2024-10-31T19:55:45.394156678+05:30","level":"INFO","msg":"stream: started","id":"cce4300l"}
+{"time":"2024-10-31T19:55:45.394271698+05:30","level":"INFO","msg":"sender: started","stream_id":"cce4300l"}
+{"time":"2024-10-31T19:55:45.394233948+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cce4300l"}}
+{"time":"2024-10-31T19:55:45.394275465+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cce4300l"}}
+{"time":"2024-10-31T19:55:45.817652968+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T19:56:27.011042242+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T19:56:27.013736541+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T19:56:27.970886588+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.61416702},{"desc":"uploading config.yaml","runtime_seconds":0.275226565,"progress":"732B/732B"},{"desc":"uploading output.log","runtime_seconds":0.275206406,"progress":"128B/128B"}],"total_operations":3}}
+{"time":"2024-10-31T19:56:28.981913842+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T19:56:30.526743683+05:30","level":"INFO","msg":"stream: closing","id":"cce4300l"}
+{"time":"2024-10-31T19:56:30.526799143+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cce4300l"}}
+{"time":"2024-10-31T19:56:30.526831547+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cce4300l"}}
+{"time":"2024-10-31T19:56:30.526851533+05:30","level":"INFO","msg":"sender: closed","stream_id":"cce4300l"}
+{"time":"2024-10-31T19:56:30.527865585+05:30","level":"INFO","msg":"stream: closed","id":"cce4300l"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T00:40:01.241250016+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T00:40:01.241265637+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_004001-zeh059wk/logs/debug-core.log"}
+{"time":"2024-10-11T00:40:01.250301453+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T00:40:01.257651714+05:30","level":"INFO","msg":"created new stream","id":"zeh059wk"}
+{"time":"2024-10-11T00:40:01.257684886+05:30","level":"INFO","msg":"stream: started","id":"zeh059wk"}
+{"time":"2024-10-11T00:40:01.257709455+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zeh059wk"}}
+{"time":"2024-10-11T00:40:01.257800121+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zeh059wk"}}
+{"time":"2024-10-11T00:40:01.257743941+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zeh059wk"}}
+{"time":"2024-10-11T00:40:01.654265151+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T00:40:01.654661332+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T00:40:03.356016181+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T00:40:03.356067265+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T00:40:05.340052954+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T00:40:06.939555115+05:30","level":"INFO","msg":"stream: closing","id":"zeh059wk"}
+{"time":"2024-10-11T00:40:06.939565941+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zeh059wk"}}
+{"time":"2024-10-11T00:40:06.939580553+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zeh059wk"}}
+{"time":"2024-10-11T00:40:06.93959713+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zeh059wk"}}
+{"time":"2024-10-11T00:40:06.939626648+05:30","level":"INFO","msg":"stream: closed","id":"zeh059wk"}

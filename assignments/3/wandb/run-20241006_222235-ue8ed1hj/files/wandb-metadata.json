@@ -1,0 +1,140 @@
+{
+    "os": "Linux-6.8.0-45-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "heartbeatAt": "2024-10-06T16:52:36.204727",
+    "startedAt": "2024-10-06T16:52:35.291903",
+    "docker": null,
+    "cuda": null,
+    "args": [],
+    "state": "running",
+    "program": "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py",
+    "codePathLocal": "a3_MLP.py",
+    "codePath": "assignments/3/a3_MLP.py",
+    "git": {
+        "remote": "https://github.com/smai-monsoon-24/smai-m24-assignments-ArchishaPanda.git",
+        "commit": "a23e4f1ade4056ecb453745ff05982b8fd5d9cdc"
+    },
+    "email": "panda.archisha@gmail.com",
+    "root": "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda",
+    "host": "archijr",
+    "username": "archisha",
+    "executable": "/usr/bin/python3",
+    "cpu_count": 14,
+    "cpu_count_logical": 20,
+    "cpu_freq": {
+        "current": 970.1254000000001,
+        "min": 400.0,
+        "max": 4180.0
+    },
+    "cpu_freq_per_core": [
+        {
+            "current": 400.195,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 742.123,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 1328.917,
+            "min": 400.0,
+            "max": 4700.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 4700.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 4700.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 4700.0
+        },
+        {
+            "current": 1791.509,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 1551.576,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 911.485,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 4600.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 3500.0
+        },
+        {
+            "current": 1435.881,
+            "min": 400.0,
+            "max": 3500.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 3500.0
+        },
+        {
+            "current": 559.084,
+            "min": 400.0,
+            "max": 3500.0
+        },
+        {
+            "current": 399.967,
+            "min": 400.0,
+            "max": 3500.0
+        },
+        {
+            "current": 1683.604,
+            "min": 400.0,
+            "max": 3500.0
+        },
+        {
+            "current": 399.454,
+            "min": 400.0,
+            "max": 3500.0
+        },
+        {
+            "current": 400.0,
+            "min": 400.0,
+            "max": 3500.0
+        }
+    ],
+    "disk": {
+        "/": {
+            "total": 72.78396224975586,
+            "used": 20.806331634521484
+        }
+    },
+    "memory": {
+        "total": 15.333633422851562
+    }
+}

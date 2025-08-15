@@ -1,0 +1,18 @@
+{"time":"2024-10-11T03:20:18.910621909+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T03:20:18.910635553+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_032018-0912icjp/logs/debug-core.log"}
+{"time":"2024-10-11T03:20:18.916638739+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T03:20:18.922594144+05:30","level":"INFO","msg":"created new stream","id":"0912icjp"}
+{"time":"2024-10-11T03:20:18.922647518+05:30","level":"INFO","msg":"stream: started","id":"0912icjp"}
+{"time":"2024-10-11T03:20:18.922706509+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"0912icjp"}}
+{"time":"2024-10-11T03:20:18.92280164+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"0912icjp"}}
+{"time":"2024-10-11T03:20:18.922880667+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"0912icjp"}}
+{"time":"2024-10-11T03:20:19.336885512+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T03:20:19.338284549+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T03:20:22.82873842+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T03:20:22.828780946+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T03:20:24.449751251+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T03:20:25.866290336+05:30","level":"INFO","msg":"stream: closing","id":"0912icjp"}
+{"time":"2024-10-11T03:20:25.866300839+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"0912icjp"}}
+{"time":"2024-10-11T03:20:25.866313743+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"0912icjp"}}
+{"time":"2024-10-11T03:20:25.866340993+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"0912icjp"}}
+{"time":"2024-10-11T03:20:25.866358898+05:30","level":"INFO","msg":"stream: closed","id":"0912icjp"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T09:21:08.839163895+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:21:08.83918565+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_092108-mj2zhuwy/logs/debug-core.log"}
+{"time":"2024-10-31T09:21:08.955688582+05:30","level":"INFO","msg":"created new stream","id":"mj2zhuwy"}
+{"time":"2024-10-31T09:21:08.955765602+05:30","level":"INFO","msg":"stream: started","id":"mj2zhuwy"}
+{"time":"2024-10-31T09:21:08.955908422+05:30","level":"INFO","msg":"sender: started","stream_id":"mj2zhuwy"}
+{"time":"2024-10-31T09:21:08.955848379+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mj2zhuwy"}}
+{"time":"2024-10-31T09:21:08.955799489+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mj2zhuwy"}}
+{"time":"2024-10-31T09:21:09.528664171+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:22:06.81277443+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:22:06.813956274+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:22:07.813290277+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.693244781},{"desc":"uploading config.yaml","runtime_seconds":0.364890657,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.364874577,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T09:22:08.151007681+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T09:22:09.549033302+05:30","level":"INFO","msg":"stream: closing","id":"mj2zhuwy"}
+{"time":"2024-10-31T09:22:09.549074382+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mj2zhuwy"}}
+{"time":"2024-10-31T09:22:09.549100722+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mj2zhuwy"}}
+{"time":"2024-10-31T09:22:09.549112265+05:30","level":"INFO","msg":"sender: closed","stream_id":"mj2zhuwy"}
+{"time":"2024-10-31T09:22:09.55012733+05:30","level":"INFO","msg":"stream: closed","id":"mj2zhuwy"}

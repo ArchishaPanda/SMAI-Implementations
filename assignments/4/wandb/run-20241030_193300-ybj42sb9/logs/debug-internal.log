@@ -1,0 +1,20 @@
+{"time":"2024-10-30T19:33:00.302540582+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:33:00.302572779+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_193300-ybj42sb9/logs/debug-core.log"}
+{"time":"2024-10-30T19:33:00.538673485+05:30","level":"INFO","msg":"created new stream","id":"ybj42sb9"}
+{"time":"2024-10-30T19:33:00.538749878+05:30","level":"INFO","msg":"stream: started","id":"ybj42sb9"}
+{"time":"2024-10-30T19:33:00.538855305+05:30","level":"INFO","msg":"sender: started","stream_id":"ybj42sb9"}
+{"time":"2024-10-30T19:33:00.538798752+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ybj42sb9"}}
+{"time":"2024-10-30T19:33:00.538898738+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ybj42sb9"}}
+{"time":"2024-10-30T19:33:01.04966607+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:33:01.934168247+05:30","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2024-10-30T19:34:13.210008903+05:30","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2024-10-30T19:34:13.251022179+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:34:13.251810708+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:34:14.241614196+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.419285377},{"desc":"uploading config.yaml","runtime_seconds":0.081979578,"progress":"541B/541B"},{"desc":"uploading output.log","runtime_seconds":0.081965182}],"total_operations":3}}
+{"time":"2024-10-30T19:34:18.221153008+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:36:23.852742683+05:30","level":"INFO","msg":"stream: closing","id":"ybj42sb9"}
+{"time":"2024-10-30T19:36:23.852858476+05:30","level":"ERROR","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2024-10-30T19:36:23.853055026+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ybj42sb9"}}
+{"time":"2024-10-30T19:36:23.853091959+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ybj42sb9"}}
+{"time":"2024-10-30T19:36:23.855294446+05:30","level":"INFO","msg":"sender: closed","stream_id":"ybj42sb9"}
+{"time":"2024-10-30T19:36:23.855330783+05:30","level":"INFO","msg":"stream: closed","id":"ybj42sb9"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-30T20:30:53.986261299+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T20:30:53.986291692+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_203053-u91ht2cp/logs/debug-core.log"}
+{"time":"2024-10-30T20:30:54.102922583+05:30","level":"INFO","msg":"created new stream","id":"u91ht2cp"}
+{"time":"2024-10-30T20:30:54.10299817+05:30","level":"INFO","msg":"stream: started","id":"u91ht2cp"}
+{"time":"2024-10-30T20:30:54.103033861+05:30","level":"INFO","msg":"sender: started","stream_id":"u91ht2cp"}
+{"time":"2024-10-30T20:30:54.10308103+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"u91ht2cp"}}
+{"time":"2024-10-30T20:30:54.103029883+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"u91ht2cp"}}
+{"time":"2024-10-30T20:30:54.530660642+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T20:31:23.088742726+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T20:31:23.089722348+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T20:31:24.089383142+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.695059929},{"desc":"uploading wandb-summary.json","runtime_seconds":0.674985663,"progress":"172B/172B"},{"desc":"uploading config.yaml","runtime_seconds":0.372711964,"progress":"703B/703B"},{"desc":"uploading output.log","runtime_seconds":0.372697024,"progress":"125B/125B"}],"total_operations":4}}
+{"time":"2024-10-30T20:31:25.009739293+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T20:31:26.407301895+05:30","level":"INFO","msg":"stream: closing","id":"u91ht2cp"}
+{"time":"2024-10-30T20:31:26.407357595+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"u91ht2cp"}}
+{"time":"2024-10-30T20:31:26.407396672+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"u91ht2cp"}}
+{"time":"2024-10-30T20:31:26.407434335+05:30","level":"INFO","msg":"sender: closed","stream_id":"u91ht2cp"}
+{"time":"2024-10-30T20:31:26.408274864+05:30","level":"INFO","msg":"stream: closed","id":"u91ht2cp"}

@@ -1,0 +1,15 @@
+wandb_version: 1
+
+activation:
+  value: tanh
+layers:
+  value:
+  - 13
+  - 16
+  - 32
+  - 16
+  - 1
+learning_rate:
+  value: 0.1
+optimizer:
+  value: mini_batch_gd

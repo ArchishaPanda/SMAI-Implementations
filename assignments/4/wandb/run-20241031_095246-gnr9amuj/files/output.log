@@ -1,0 +1,5 @@
+Running with config: {'dropout_rate': 0.2, 'epochs': 20, 'learning_rate': 0.001, 'num_conv_layers': 2, 'optimizer': 'sgd'}
+[34m[1mwandb[0m: Ctrl + C detected. Stopping sweep.
+Error in callback <bound method _WandbInit._pause_backend of <wandb.sdk.wandb_init._WandbInit object at 0x7fa3787fb7a0>> (for post_run_cell), with arguments args (<ExecutionResult object at 7fa3781260c0, execution_count=28 error_before_exec=None error_in_exec=None info=<ExecutionInfo object at 7fa3781254f0, raw_cell="import wandb
+# Define hyperparameters to tune
+swee.." store_history=True silent=False shell_futures=True cell_id=vscode-notebook-cell://ssh-remote%2Bgnode055/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/CNN.ipynb#Y113sdnNjb2RlLXJlbW90ZQ%3D%3D> result=None>,),kwargs {}:

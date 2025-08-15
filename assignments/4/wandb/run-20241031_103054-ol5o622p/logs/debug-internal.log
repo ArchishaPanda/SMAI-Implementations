@@ -1,0 +1,17 @@
+{"time":"2024-10-31T10:30:54.581505024+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T10:30:54.581526504+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_103054-ol5o622p/logs/debug-core.log"}
+{"time":"2024-10-31T10:30:54.69791515+05:30","level":"INFO","msg":"created new stream","id":"ol5o622p"}
+{"time":"2024-10-31T10:30:54.697992556+05:30","level":"INFO","msg":"stream: started","id":"ol5o622p"}
+{"time":"2024-10-31T10:30:54.698139589+05:30","level":"INFO","msg":"sender: started","stream_id":"ol5o622p"}
+{"time":"2024-10-31T10:30:54.698070503+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ol5o622p"}}
+{"time":"2024-10-31T10:30:54.698088303+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ol5o622p"}}
+{"time":"2024-10-31T10:30:55.104467187+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T10:31:23.844276949+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T10:31:23.845513723+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T10:31:24.844776164+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.712732186},{"desc":"uploading output.log","runtime_seconds":0.3761774,"progress":"125B/125B"}],"total_operations":2}}
+{"time":"2024-10-31T10:31:25.034040609+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T10:31:26.431809754+05:30","level":"INFO","msg":"stream: closing","id":"ol5o622p"}
+{"time":"2024-10-31T10:31:26.431848311+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ol5o622p"}}
+{"time":"2024-10-31T10:31:26.43189881+05:30","level":"INFO","msg":"sender: closed","stream_id":"ol5o622p"}
+{"time":"2024-10-31T10:31:26.431879607+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ol5o622p"}}
+{"time":"2024-10-31T10:31:26.43283202+05:30","level":"INFO","msg":"stream: closed","id":"ol5o622p"}

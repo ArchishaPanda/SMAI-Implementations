@@ -1,0 +1,12 @@
+{"time":"2024-10-31T09:55:50.95722908+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T09:55:50.95725011+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_095550-yeysnks4/logs/debug-core.log"}
+{"time":"2024-10-31T09:55:51.074480618+05:30","level":"INFO","msg":"created new stream","id":"yeysnks4"}
+{"time":"2024-10-31T09:55:51.074542072+05:30","level":"INFO","msg":"stream: started","id":"yeysnks4"}
+{"time":"2024-10-31T09:55:51.074684512+05:30","level":"INFO","msg":"sender: started","stream_id":"yeysnks4"}
+{"time":"2024-10-31T09:55:51.074619635+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"yeysnks4"}}
+{"time":"2024-10-31T09:55:51.074682682+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"yeysnks4"}}
+{"time":"2024-10-31T09:55:51.498626395+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T09:56:20.705046227+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T09:56:20.706188903+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T09:56:21.705707279+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.226847759}],"total_operations":1}}
+{"time":"2024-10-31T09:56:23.129933744+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}

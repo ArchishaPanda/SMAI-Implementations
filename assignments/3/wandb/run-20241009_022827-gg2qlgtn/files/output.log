@@ -1,0 +1,4 @@
+Running with config: {'layers': [11, 16, 32, 16, 6], 'learning_rate': 0.1, 'epochs': 100, 'batch_size': 32, 'activation': 'linear', 'optimizer': 'mini_batch_gd'}
+Validation cost at epoch 0: nan
+Cost at epoch 0: nan
+Early stopping at epoch 9

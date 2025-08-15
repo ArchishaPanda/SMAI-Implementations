@@ -1,0 +1,19 @@
+{"time":"2024-10-11T01:59:40.562112081+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:59:40.562143607+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_015940-pk3zzp26/logs/debug-core.log"}
+{"time":"2024-10-11T01:59:40.57931728+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:59:40.590139713+05:30","level":"INFO","msg":"created new stream","id":"pk3zzp26"}
+{"time":"2024-10-11T01:59:40.590167337+05:30","level":"INFO","msg":"stream: started","id":"pk3zzp26"}
+{"time":"2024-10-11T01:59:40.590197539+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"pk3zzp26"}}
+{"time":"2024-10-11T01:59:40.590292884+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"pk3zzp26"}}
+{"time":"2024-10-11T01:59:40.590440304+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"pk3zzp26"}}
+{"time":"2024-10-11T01:59:41.027494408+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:59:41.029394304+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:59:43.84044557+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:59:43.840489536+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:59:45.140132833+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T02:01:58.671280851+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/panda-archisha-iiit-hyderabad/MLP_Hyperparameter_Tuning_Single_Label/pk3zzp26/file_stream\": dial tcp 35.186.228.49:443: connect: connection timed out"}
+{"time":"2024-10-11T02:02:02.208492143+05:30","level":"INFO","msg":"stream: closing","id":"pk3zzp26"}
+{"time":"2024-10-11T02:02:02.208509282+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"pk3zzp26"}}
+{"time":"2024-10-11T02:02:02.208540822+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"pk3zzp26"}}
+{"time":"2024-10-11T02:02:02.208777711+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"pk3zzp26"}}
+{"time":"2024-10-11T02:02:02.208845547+05:30","level":"INFO","msg":"stream: closed","id":"pk3zzp26"}

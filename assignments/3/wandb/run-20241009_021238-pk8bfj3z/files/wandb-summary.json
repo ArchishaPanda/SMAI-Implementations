@@ -1,0 +1,1 @@
+{"epoch":9,"recall":0.16666666666666666,"_timestamp":1.7284201593400311e+09,"_step":9,"precision":0.0014619883040935672,"_runtime":1.259457656,"_wandb":{"runtime":1},"val_loss":NaN,"f1":0.002898550724637681,"train_loss":NaN,"accuracy":0.008771929824561403}

@@ -1,0 +1,247 @@
+{
+    "os": "Linux-4.15.0-213-generic-x86_64-with-glibc2.27",
+    "python": "3.12.2",
+    "heartbeatAt": "2024-10-31T04:15:54.866749",
+    "startedAt": "2024-10-31T04:15:48.946438",
+    "docker": null,
+    "cuda": null,
+    "args": [],
+    "state": "running",
+    "program": "/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/CNN.ipynb",
+    "codePathLocal": "CNN.ipynb",
+    "root": "/home2/archisha.panda/smai-m24-assignments-ArchishaPanda",
+    "git": {
+        "remote": "https://github.com/smai-monsoon-24/smai-m24-assignments-ArchishaPanda.git",
+        "commit": "ea17a03a754294324ce5b0d10a3d3ffe589d5324"
+    },
+    "email": null,
+    "host": "gnode055",
+    "username": "archisha.panda",
+    "executable": "/home2/archisha.panda/miniconda3/bin/python",
+    "cpu_count": 20,
+    "cpu_count_logical": 40,
+    "cpu_freq": {
+        "current": 1388.4259749999999,
+        "min": 1200.0,
+        "max": 3400.0
+    },
+    "cpu_freq_per_core": [
+        {
+            "current": 1306.578,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1333.663,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1307.679,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1406.879,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 3334.972,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1200.433,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.791,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.863,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.937,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.892,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.54,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.864,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.756,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1203.027,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.444,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.628,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.951,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1203.088,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1202.803,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1203.292,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1263.348,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1372.352,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1300.255,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1397.237,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 3007.379,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1200.973,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.238,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1200.986,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.068,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1200.683,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.253,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.144,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.275,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.007,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.015,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.273,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.907,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1200.601,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1201.398,
+            "min": 1200.0,
+            "max": 3400.0
+        },
+        {
+            "current": 1200.797,
+            "min": 1200.0,
+            "max": 3400.0
+        }
+    ],
+    "disk": {
+        "/": {
+            "total": 219.00129318237305,
+            "used": 89.09320068359375
+        }
+    },
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_count": 1,
+    "gpu_devices": [
+        {
+            "name": "NVIDIA GeForce RTX 2080 Ti",
+            "memory_total": 11811160064
+        }
+    ],
+    "memory": {
+        "total": 125.78239440917969
+    }
+}

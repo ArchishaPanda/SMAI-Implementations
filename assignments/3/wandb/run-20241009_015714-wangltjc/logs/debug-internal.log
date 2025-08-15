@@ -1,0 +1,18 @@
+{"time":"2024-10-09T01:57:14.092841133+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T01:57:14.092852669+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241009_015714-wangltjc/logs/debug-core.log"}
+{"time":"2024-10-09T01:57:14.092949049+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T01:57:14.09482128+05:30","level":"INFO","msg":"created new stream","id":"wangltjc"}
+{"time":"2024-10-09T01:57:14.094838981+05:30","level":"INFO","msg":"stream: started","id":"wangltjc"}
+{"time":"2024-10-09T01:57:14.094855919+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"wangltjc"}}
+{"time":"2024-10-09T01:57:14.09488063+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"wangltjc"}}
+{"time":"2024-10-09T01:57:14.094906731+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"wangltjc"}}
+{"time":"2024-10-09T01:57:14.452333509+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T01:57:14.452508314+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T01:57:14.751837236+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T01:57:14.751895817+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T01:57:17.36686571+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T01:57:18.84408087+05:30","level":"INFO","msg":"stream: closing","id":"wangltjc"}
+{"time":"2024-10-09T01:57:18.844090937+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"wangltjc"}}
+{"time":"2024-10-09T01:57:18.844107776+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"wangltjc"}}
+{"time":"2024-10-09T01:57:18.844145643+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"wangltjc"}}
+{"time":"2024-10-09T01:57:18.844148607+05:30","level":"INFO","msg":"stream: closed","id":"wangltjc"}

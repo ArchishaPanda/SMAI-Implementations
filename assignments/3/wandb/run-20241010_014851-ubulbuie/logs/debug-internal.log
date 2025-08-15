@@ -1,0 +1,18 @@
+{"time":"2024-10-10T01:48:51.472000496+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T01:48:51.472014603+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241010_014851-ubulbuie/logs/debug-core.log"}
+{"time":"2024-10-10T01:48:51.47211+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T01:48:51.473836473+05:30","level":"INFO","msg":"created new stream","id":"ubulbuie"}
+{"time":"2024-10-10T01:48:51.473850511+05:30","level":"INFO","msg":"stream: started","id":"ubulbuie"}
+{"time":"2024-10-10T01:48:51.473867945+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ubulbuie"}}
+{"time":"2024-10-10T01:48:51.473891376+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ubulbuie"}}
+{"time":"2024-10-10T01:48:51.473893189+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ubulbuie"}}
+{"time":"2024-10-10T01:48:51.887874595+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T01:48:51.888020061+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T01:48:53.002590557+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T01:48:53.002672494+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T01:48:54.946972221+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T01:48:56.371975136+05:30","level":"INFO","msg":"stream: closing","id":"ubulbuie"}
+{"time":"2024-10-10T01:48:56.371988711+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ubulbuie"}}
+{"time":"2024-10-10T01:48:56.372001241+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ubulbuie"}}
+{"time":"2024-10-10T01:48:56.372059903+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ubulbuie"}}
+{"time":"2024-10-10T01:48:56.37206348+05:30","level":"INFO","msg":"stream: closed","id":"ubulbuie"}

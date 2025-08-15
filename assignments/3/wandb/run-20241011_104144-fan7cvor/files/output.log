@@ -1,0 +1,8 @@
+Running with config: {'activation': 'tanh', 'layers': [13, 64, 32, 1], 'learning_rate': 0.1, 'optimizer': 'batch_gd'}
+Cost at epoch 0: 2.361945049584995
+Validation cost at epoch 0: 3.6409418667552336
+Cost at epoch 10: 0.05315245349815403
+Validation cost at epoch 10: 0.01766960062334768
+Cost at epoch 20: 0.05013520599602582
+Validation cost at epoch 20: 0.015912768669449913
+Early stopping at epoch 26

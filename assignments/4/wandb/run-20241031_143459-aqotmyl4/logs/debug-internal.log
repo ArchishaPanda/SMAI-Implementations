@@ -1,0 +1,17 @@
+{"time":"2024-10-31T14:34:59.86505558+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T14:34:59.86507515+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_143459-aqotmyl4/logs/debug-core.log"}
+{"time":"2024-10-31T14:34:59.98201895+05:30","level":"INFO","msg":"created new stream","id":"aqotmyl4"}
+{"time":"2024-10-31T14:34:59.982114493+05:30","level":"INFO","msg":"stream: started","id":"aqotmyl4"}
+{"time":"2024-10-31T14:34:59.982254086+05:30","level":"INFO","msg":"sender: started","stream_id":"aqotmyl4"}
+{"time":"2024-10-31T14:34:59.98219121+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"aqotmyl4"}}
+{"time":"2024-10-31T14:34:59.982294573+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"aqotmyl4"}}
+{"time":"2024-10-31T14:35:00.710622778+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T14:35:29.496419407+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T14:35:29.497614397+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T14:35:30.496962416+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.630126023},{"desc":"uploading config.yaml","runtime_seconds":0.303696033,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.303671866,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-31T14:35:31.488556175+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T14:35:33.093534415+05:30","level":"INFO","msg":"stream: closing","id":"aqotmyl4"}
+{"time":"2024-10-31T14:35:33.093573565+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"aqotmyl4"}}
+{"time":"2024-10-31T14:35:33.093620227+05:30","level":"INFO","msg":"sender: closed","stream_id":"aqotmyl4"}
+{"time":"2024-10-31T14:35:33.093604115+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"aqotmyl4"}}
+{"time":"2024-10-31T14:35:33.094441786+05:30","level":"INFO","msg":"stream: closed","id":"aqotmyl4"}

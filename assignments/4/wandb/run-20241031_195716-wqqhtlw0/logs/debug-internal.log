@@ -1,0 +1,17 @@
+{"time":"2024-10-31T19:57:16.485781826+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T19:57:16.485803546+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_195716-wqqhtlw0/logs/debug-core.log"}
+{"time":"2024-10-31T19:57:16.601399588+05:30","level":"INFO","msg":"created new stream","id":"wqqhtlw0"}
+{"time":"2024-10-31T19:57:16.601501931+05:30","level":"INFO","msg":"stream: started","id":"wqqhtlw0"}
+{"time":"2024-10-31T19:57:16.601611198+05:30","level":"INFO","msg":"sender: started","stream_id":"wqqhtlw0"}
+{"time":"2024-10-31T19:57:16.601536448+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"wqqhtlw0"}}
+{"time":"2024-10-31T19:57:16.601601471+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"wqqhtlw0"}}
+{"time":"2024-10-31T19:57:17.02274593+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T19:57:52.550875549+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T19:57:52.552085094+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T19:57:53.551353979+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.713167057}],"total_operations":1}}
+{"time":"2024-10-31T19:57:53.76592083+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T19:57:55.166638583+05:30","level":"INFO","msg":"stream: closing","id":"wqqhtlw0"}
+{"time":"2024-10-31T19:57:55.16667202+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"wqqhtlw0"}}
+{"time":"2024-10-31T19:57:55.166706477+05:30","level":"INFO","msg":"sender: closed","stream_id":"wqqhtlw0"}
+{"time":"2024-10-31T19:57:55.1667004+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"wqqhtlw0"}}
+{"time":"2024-10-31T19:57:55.167614052+05:30","level":"INFO","msg":"stream: closed","id":"wqqhtlw0"}

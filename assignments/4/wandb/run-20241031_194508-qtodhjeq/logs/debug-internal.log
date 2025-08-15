@@ -1,0 +1,17 @@
+{"time":"2024-10-31T19:45:08.733149092+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T19:45:08.733181828+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_194508-qtodhjeq/logs/debug-core.log"}
+{"time":"2024-10-31T19:45:08.849599309+05:30","level":"INFO","msg":"created new stream","id":"qtodhjeq"}
+{"time":"2024-10-31T19:45:08.849700886+05:30","level":"INFO","msg":"stream: started","id":"qtodhjeq"}
+{"time":"2024-10-31T19:45:08.849856892+05:30","level":"INFO","msg":"sender: started","stream_id":"qtodhjeq"}
+{"time":"2024-10-31T19:45:08.849780856+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"qtodhjeq"}}
+{"time":"2024-10-31T19:45:08.849845172+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"qtodhjeq"}}
+{"time":"2024-10-31T19:45:09.309163458+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T19:45:39.367986307+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T19:45:39.3686686+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T19:45:40.368532415+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.222789958}],"total_operations":1}}
+{"time":"2024-10-31T19:45:41.18527332+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T19:45:42.546979368+05:30","level":"INFO","msg":"stream: closing","id":"qtodhjeq"}
+{"time":"2024-10-31T19:45:42.547014397+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"qtodhjeq"}}
+{"time":"2024-10-31T19:45:42.547040527+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"qtodhjeq"}}
+{"time":"2024-10-31T19:45:42.547055061+05:30","level":"INFO","msg":"sender: closed","stream_id":"qtodhjeq"}
+{"time":"2024-10-31T19:45:42.547854772+05:30","level":"INFO","msg":"stream: closed","id":"qtodhjeq"}

@@ -1,0 +1,17 @@
+{"time":"2024-10-31T14:31:17.212538877+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-31T14:31:17.212559499+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241031_143117-9i98pv0v/logs/debug-core.log"}
+{"time":"2024-10-31T14:31:17.329298107+05:30","level":"INFO","msg":"created new stream","id":"9i98pv0v"}
+{"time":"2024-10-31T14:31:17.329385837+05:30","level":"INFO","msg":"stream: started","id":"9i98pv0v"}
+{"time":"2024-10-31T14:31:17.329519426+05:30","level":"INFO","msg":"sender: started","stream_id":"9i98pv0v"}
+{"time":"2024-10-31T14:31:17.32946281+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"9i98pv0v"}}
+{"time":"2024-10-31T14:31:17.329518466+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"9i98pv0v"}}
+{"time":"2024-10-31T14:31:17.758075903+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-31T14:31:46.500326148+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-31T14:31:46.501288748+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-31T14:31:47.50086739+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.695971278},{"desc":"uploading config.yaml","runtime_seconds":0.368221638,"progress":"703B/703B"}],"total_operations":2}}
+{"time":"2024-10-31T14:31:47.727136204+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-31T14:31:49.095481851+05:30","level":"INFO","msg":"stream: closing","id":"9i98pv0v"}
+{"time":"2024-10-31T14:31:49.095520994+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"9i98pv0v"}}
+{"time":"2024-10-31T14:31:49.09554992+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"9i98pv0v"}}
+{"time":"2024-10-31T14:31:49.095564944+05:30","level":"INFO","msg":"sender: closed","stream_id":"9i98pv0v"}
+{"time":"2024-10-31T14:31:49.096219594+05:30","level":"INFO","msg":"stream: closed","id":"9i98pv0v"}

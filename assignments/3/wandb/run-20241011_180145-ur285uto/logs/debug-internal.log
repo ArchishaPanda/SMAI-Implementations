@@ -1,0 +1,18 @@
+{"time":"2024-10-11T18:01:45.128536994+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T18:01:45.128553702+05:30","level":"INFO","msg":"created symlink","path":"/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/wandb/run-20241011_180145-ur285uto/logs/debug-core.log"}
+{"time":"2024-10-11T18:01:45.135385543+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T18:01:45.139004089+05:30","level":"INFO","msg":"created new stream","id":"ur285uto"}
+{"time":"2024-10-11T18:01:45.139019994+05:30","level":"INFO","msg":"stream: started","id":"ur285uto"}
+{"time":"2024-10-11T18:01:45.139028752+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ur285uto"}}
+{"time":"2024-10-11T18:01:45.139038841+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ur285uto"}}
+{"time":"2024-10-11T18:01:45.139061096+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ur285uto"}}
+{"time":"2024-10-11T18:01:45.567813691+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T18:01:45.56831184+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T18:02:01.984799317+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T18:02:01.984843668+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T18:02:03.600369783+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T18:02:05.047095136+05:30","level":"INFO","msg":"stream: closing","id":"ur285uto"}
+{"time":"2024-10-11T18:02:05.047111259+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ur285uto"}}
+{"time":"2024-10-11T18:02:05.04713167+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ur285uto"}}
+{"time":"2024-10-11T18:02:05.047138344+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ur285uto"}}
+{"time":"2024-10-11T18:02:05.047192931+05:30","level":"INFO","msg":"stream: closed","id":"ur285uto"}

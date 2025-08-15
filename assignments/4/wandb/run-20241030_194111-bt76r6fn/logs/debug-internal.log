@@ -1,0 +1,17 @@
+{"time":"2024-10-30T19:41:11.373276398+05:30","level":"INFO","msg":"using version","core version":"0.18.5"}
+{"time":"2024-10-30T19:41:11.373309125+05:30","level":"INFO","msg":"created symlink","path":"/home2/archisha.panda/smai-m24-assignments-ArchishaPanda/assignments/4/wandb/run-20241030_194111-bt76r6fn/logs/debug-core.log"}
+{"time":"2024-10-30T19:41:11.489534658+05:30","level":"INFO","msg":"created new stream","id":"bt76r6fn"}
+{"time":"2024-10-30T19:41:11.489628465+05:30","level":"INFO","msg":"stream: started","id":"bt76r6fn"}
+{"time":"2024-10-30T19:41:11.489729541+05:30","level":"INFO","msg":"sender: started","stream_id":"bt76r6fn"}
+{"time":"2024-10-30T19:41:11.489681373+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bt76r6fn"}}
+{"time":"2024-10-30T19:41:11.489739215+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bt76r6fn"}}
+{"time":"2024-10-30T19:41:12.093261837+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-30T19:41:28.718223212+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-30T19:41:28.719314466+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-30T19:41:29.71881996+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"saving job artifact","runtime_seconds":0.649790436},{"desc":"uploading config.yaml","runtime_seconds":0.324144347,"progress":"702B/702B"},{"desc":"uploading output.log","runtime_seconds":0.324124341,"progress":"124B/124B"}],"total_operations":3}}
+{"time":"2024-10-30T19:41:30.680882085+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-30T19:41:32.060321939+05:30","level":"INFO","msg":"stream: closing","id":"bt76r6fn"}
+{"time":"2024-10-30T19:41:32.060365219+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"bt76r6fn"}}
+{"time":"2024-10-30T19:41:32.060389822+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"bt76r6fn"}}
+{"time":"2024-10-30T19:41:32.060403139+05:30","level":"INFO","msg":"sender: closed","stream_id":"bt76r6fn"}
+{"time":"2024-10-30T19:41:32.061159911+05:30","level":"INFO","msg":"stream: closed","id":"bt76r6fn"}

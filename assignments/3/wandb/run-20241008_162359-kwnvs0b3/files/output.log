@@ -1,0 +1,26 @@
+Cost at epoch 0: 23.90172171965518
+Validation cost at epoch 0: 22.846981526267548
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 72, in <module>
+    MLP_on_Wine_Quality_dataset()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 63, in MLP_on_Wine_Quality_dataset
+    mlp.fit(x_train, y_train, x_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 161, in fit
+    val_cost = self._cost(X_val,y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 295, in _cost
+    return cross_entropy_loss(activations[-1],y)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 61, in cross_entropy_loss
+    return -np.sum(y_true * np.log(y_pred)) / y_true.shape[0]
+ValueError: operands could not be broadcast together with shapes (114,6) (114,)
+Traceback (most recent call last):
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 72, in <module>
+    MLP_on_Wine_Quality_dataset()
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/assignments/3/a3_MLP.py", line 63, in MLP_on_Wine_Quality_dataset
+    mlp.fit(x_train, y_train, x_val, y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 161, in fit
+    val_cost = self._cost(X_val,y_val)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 295, in _cost
+    return cross_entropy_loss(activations[-1],y)
+  File "/home/archisha/Sem5/SMAI/Assignments/smai-m24-assignments-ArchishaPanda/models/MLP/MLP.py", line 61, in cross_entropy_loss
+    return -np.sum(y_true * np.log(y_pred)) / y_true.shape[0]
+ValueError: operands could not be broadcast together with shapes (114,6) (114,)
